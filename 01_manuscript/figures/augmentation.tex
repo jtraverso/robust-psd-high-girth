@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1cm,y=1cm,
+  pt/.style={circle,fill=white,draw=black,inner sep=2.8pt},
+  missing/.style={circle,fill=white,draw=warmred,line width=1pt,inner sep=3.1pt}]
+\begin{scope}
+\node[font=\small\bfseries] at (1.5,1.8) {Before};
+\node[missing,label=above:\(a\)] (a) at (0,1) {};
+\node[missing,label=above:\(b\)] (b) at (3,1) {};
+\node[pt,label=below:\(w\)] (w) at (0,-0.2) {};
+\node[pt,label=below:\(y\)] (y) at (3,-0.2) {};
+\draw[inkblue,dashed,line width=1.3pt] (w)--(y)
+ node[midway,below=4pt,font=\small] {remove \(wy\in R\)};
+\end{scope}
+\draw[-{Latex[length=2.5mm]},gray!75,line width=0.8pt] (3.8,0.4)--(4.8,0.4);
+\begin{scope}[xshift=5.8cm]
+\node[font=\small\bfseries] at (1.5,1.8) {After};
+\node[pt,label=above:\(a\)] (aa) at (0,1) {};
+\node[pt,label=above:\(b\)] (bb) at (3,1) {};
+\node[pt,label=below:\(w\)] (ww) at (0,-0.2) {};
+\node[pt,label=below:\(y\)] (yy) at (3,-0.2) {};
+\draw[warmred,line width=1.5pt] (aa)--(ww);
+\draw[warmred,line width=1.5pt] (bb)--(yy);
+\node[font=\small] at (1.5,-0.8) {add \(aw,by\)};
+\end{scope}
+\node[font=\small,align=center] at (4.4,-1.45)
+ {\(\operatorname{dist}_J(a,w)\ge g-1\qquad
+    \operatorname{dist}_J(b,y)\ge g-1\)};
+\end{tikzpicture}

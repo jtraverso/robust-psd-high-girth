@@ -1,0 +1,29 @@
+\section{Preguntas posteriores}\label{sec:discussion}
+
+La completación aditiva hace que el costo de exigir grado exactamente tres
+sea independiente del número de déficits del núcleo. El costo de tamaño
+restante de la construcción presente es el orden del selector
+\(N_0=\Theta(n^2g)\). En cintura logarítmica, este costo produce el factor
+\(\sqrt{\log N}\) en el denominador del exponente principal.
+La Proposición~\ref{prop:parameter-ceiling} explica por qué cambiar solo
+el parámetro de equilibrio no elimina ese factor dentro del sistema actual
+de selectores y tests. Eliminar la pérdida por esta vía exigiría una
+codificación de selectores diferente u otros tests válidos; reequilibrar
+los mismos selectores equiespaciados es insuficiente.
+
+La escala de precisión es una segunda pregunta. Los
+Teoremas~\ref{thm:accuracy} y~\ref{thm:common} establecen dificultad
+para todo error inversamente polinomial fijo. La
+Proposición~\ref{prop:degree} da una relajación de tamaño lineal a error
+\(O(1/\log N)\) en los mismos anfitriones. El comportamiento entre
+estas escalas sigue abierto. En particular, este artículo no determina
+el umbral de aproximación preciso ni demuestra una cota inferior
+a error constante.
+
+Finalmente, el Teorema~\ref{thm:fast-common} mejora la tasa de la
+familia común ralentizando el crecimiento del parámetro de cintura.
+La elección cuadrática del Teorema~\ref{thm:common} permanece como
+ejemplo más simple. No se afirma que ninguna tasa sea óptima entre
+las familias de grafos elegidas antes del exponente de precisión.
+Esta pregunta de cuantificadores es distinta de optimizar una familia
+para un valor fijo de \(a\).

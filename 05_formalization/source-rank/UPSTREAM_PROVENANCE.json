@@ -1,0 +1,438 @@
+{
+  "repository": "https://github.com/openai/math",
+  "pinned_commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "main_head_observed": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "selected_matching_psd_module_count": 66,
+  "extra_materialized_module_count": 6,
+  "files": [
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AdmissiblePoints.lean",
+      "blob_sha": "5eeb79db7080158b6e50e66f016d12b747d0932e",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AdmissiblePoints.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AdmissibleTables.lean",
+      "blob_sha": "1f73682eaeb1d7fc78a713f632e8f1f7330beb42",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AdmissibleTables.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineCertificate.lean",
+      "blob_sha": "3d2f4f7ad939f35110ea73b2529eed718164923f",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineCertificate.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineFactorization.lean",
+      "blob_sha": "9ea579a2b9c680634ae5823a5b4dff7e419f19a6",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineFactorization.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineLift.lean",
+      "blob_sha": "b7d2bde728912655ba2dde4eda5c576d3eb4ac01",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineLift.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineModel.lean",
+      "blob_sha": "b430adde00c2940e015d368128ae8993a5b23328",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineModel.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineSlacks.lean",
+      "blob_sha": "b118e8178f30f7c9372a81f01a50a913c7ce319f",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineSlacks.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/AffineSums.lean",
+      "blob_sha": "0277250880d0e42c80c99ee7f004c0ba088688ba",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/AffineSums.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/BitTests.lean",
+      "blob_sha": "522e1bfdd3df135228279d0fb4590b19d303a7d8",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/BitTests.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CellAverages.lean",
+      "blob_sha": "ee58c42d1e7418c7bd71423cf5bc5fb5cf22310d",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CellAverages.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CellDecoder.lean",
+      "blob_sha": "27162cfd387bcc77832a05067ae498c9af120e1e",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CellDecoder.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CellLowerBound.lean",
+      "blob_sha": "9f12e76f17140c82203aa7ae150461ae5c5d4db6",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CellLowerBound.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/ColorPolynomials.lean",
+      "blob_sha": "9854ec1b74ed9d925ddd9f2115492548ccc03e15",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/ColorPolynomials.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/ColoringCounts.lean",
+      "blob_sha": "a112afab918470834f7518e4dc9b260d7120459f",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/ColoringCounts.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CommonSelection.lean",
+      "blob_sha": "5ebfb8590477ccc28100e3f30dac5cd921ac2846",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CommonSelection.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CrossSelection.lean",
+      "blob_sha": "023ea6a3c9fc7db59df8c21451b0f274bfbff551",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CrossSelection.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/CutGeometry.lean",
+      "blob_sha": "76a64dc1465f33d55330a9f18c9f3ec9c407cd77",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/CutGeometry.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/DeterminantNormalization.lean",
+      "blob_sha": "3ef7acca1d25314884a857fb6db36209b3125745",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/DeterminantNormalization.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/DiagonalCone.lean",
+      "blob_sha": "9fe21d2f3bcb212c19dd728c7bbcf7f2be1a00a7",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/DiagonalCone.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/DominationDecoder.lean",
+      "blob_sha": "b532d047aa453ef5b7edd80e5618ddbbb7367def",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/DominationDecoder.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/EdgeMonomials.lean",
+      "blob_sha": "6c32d73c549c13ac956a304f94a13e6f263b86dc",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/EdgeMonomials.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/EdgeProducts.lean",
+      "blob_sha": "b5cd36ce9f558fbc3e60f9519fc6dbe970676f14",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/EdgeProducts.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/EquivariantCompression.lean",
+      "blob_sha": "c070d6c37b58eb3299701f4ff6abed4a58df216c",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/EquivariantCompression.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/FiberAverages.lean",
+      "blob_sha": "220b679cf5da76f681fcf505bd2564ac9cc58024",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/FiberAverages.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/FiniteFactorization.lean",
+      "blob_sha": "06652f62df57d6c161335202281198b36cc26e02",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/FiniteFactorization.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/GlobalGeometry.lean",
+      "blob_sha": "01635bf7fc9b47c3e58fbca56e430643a9de48bb",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/GlobalGeometry.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/GoodCells.lean",
+      "blob_sha": "0772eff7148aa54ad3fa33283a5210ba5d81e149",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/GoodCells.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/IncidenceKernels.lean",
+      "blob_sha": "8d112e77fb0d39a5c41f4a454a2a7d8d6b53c168",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/IncidenceKernels.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Involutions.lean",
+      "blob_sha": "e0fc90ee98658e87f3d7a035e4aea536ab3fd0c4",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Involutions.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Main.lean",
+      "blob_sha": "8b876ebcb629b1aa3b67879c512f086446382336",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Main.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatchingConversion.lean",
+      "blob_sha": "d2a6be4ac0226339a0b5b195be1d7ec4cad86816",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingConversion.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatchingFibers.lean",
+      "blob_sha": "af6f010dadfc4698400ac6ecf7f6e2486ea6c819",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingFibers.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatchingIncidence.lean",
+      "blob_sha": "6e4161edb9d99cb958749f066a2fb760e1636d34",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingIncidence.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatrixAverages.lean",
+      "blob_sha": "26ff774f38425b2c9b09855c68dc09efe1055f27",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixAverages.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatrixBounds.lean",
+      "blob_sha": "f29cdf19ae4a84f6d2230e7854067dcc520a7758",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixBounds.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/MatrixInterpolation.lean",
+      "blob_sha": "4536a9f9a8f1ea818e573080f8541225270e0e2e",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixInterpolation.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Model.lean",
+      "blob_sha": "0f774147fff4c88ba5ca52c33c9cbd79385fda88",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Model.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/NormalizedFactors.lean",
+      "blob_sha": "be47fd04dfe14c4e81a873df6c28e17878b6facb",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/NormalizedFactors.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/NumericalBounds.lean",
+      "blob_sha": "da1db97a5969109dea713460f6cdddec95cc6b00",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/NumericalBounds.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/OrthogonalCone.lean",
+      "blob_sha": "8809d618f4142e0c7b21394d5428850f495fe115",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/OrthogonalCone.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PSDCompression.lean",
+      "blob_sha": "ee6236049750fbcd10879bebf1e17c607ac5f00d",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PSDCompression.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PSDDuality.lean",
+      "blob_sha": "7e845f2ce13b7fb8932085b38757a0d2f747e7ab",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PSDDuality.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PSDEvaluation.lean",
+      "blob_sha": "847077bbd3f71df5582623c01e25272747d358ab",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PSDEvaluation.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PSDTopology.lean",
+      "blob_sha": "a9b74271b08eed86c4c43c814676e1f074ea5090",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PSDTopology.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Padding.lean",
+      "blob_sha": "d7a5fc2046a7b7290a713c557cd360a973e49752",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Padding.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Pairings.lean",
+      "blob_sha": "2afc95833958decf37f293e28d68dca15b3dad17",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Pairings.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/Parameters.lean",
+      "blob_sha": "2ba2f7c888d7f0f9497e0ceebc12bdb68bafa974",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/Parameters.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PartialColorings.lean",
+      "blob_sha": "042144def37b03c3716cfea944773247f3a01dd8",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PartialColorings.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PermutationSmoothing.lean",
+      "blob_sha": "c24103d366ba0d2287dc65dcf40a528b821c3b19",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PermutationSmoothing.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PolynomialInterpolation.lean",
+      "blob_sha": "67ba3bfe876836c137960c9322c9bb52e69a3f26",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PolynomialInterpolation.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/PolynomialSpaces.lean",
+      "blob_sha": "06c38b99635aa09a997fb52f34f3d90c276b4722",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/PolynomialSpaces.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/RepresentationDimension.lean",
+      "blob_sha": "7064241ca81bde733091b383d8ad9d50960006e1",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/RepresentationDimension.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/ScalarSmoothing.lean",
+      "blob_sha": "5a25c195c21b1bbca7a0e16cb2a82a6137db44ff",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/ScalarSmoothing.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/SequentialTests.lean",
+      "blob_sha": "d271f9dda5686b4a4179880045c716d6e9a0fa42",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/SequentialTests.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/SimultaneousSmoothing.lean",
+      "blob_sha": "1f75bec095bf5ca9a4e5ce2d800c782b1e270fb2",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/SimultaneousSmoothing.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/SpectralContraction.lean",
+      "blob_sha": "26054c0793baeee0fa1d6d3eb887a1f269e025c5",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/SpectralContraction.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/SpectralMultiplicity.lean",
+      "blob_sha": "bfebfa7e74a4f529cd5b0463748e99206bc07b69",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/SpectralMultiplicity.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/SquareRootDisturbance.lean",
+      "blob_sha": "d1c8e364de9fdb61c36db32946fae7fb1930e65a",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/SquareRootDisturbance.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TableCoordinates.lean",
+      "blob_sha": "deaa0a59db9143728568d9aaf2846122cf9f3e7a",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TableCoordinates.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TableGeometry.lean",
+      "blob_sha": "6f1294e8da925e52b719dc33394e1d40191ba888",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TableGeometry.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TableMoments.lean",
+      "blob_sha": "27fec9abfee80eaae7d5c1f4193b32ceb7ae942b",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TableMoments.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TablePolynomials.lean",
+      "blob_sha": "b49ee31f74431d971991cab559c7072842ce655a",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TablePolynomials.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TensorBounds.lean",
+      "blob_sha": "083ccdc954bd447764a1ffa88298fec657b231c2",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TensorBounds.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TightMatchings.lean",
+      "blob_sha": "73f133bd5f76c0aff4864e8a7cefa2f51a8d5c56",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TightMatchings.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TransitionMatrices.lean",
+      "blob_sha": "405a787a7f9c05320ee689a8a518463b09520d6a",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TransitionMatrices.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/MatchingPSD/TypeProbabilities.lean",
+      "blob_sha": "1455eae0c0d9b760635660f8be784fb9e52ed9ad",
+      "local_path": "upstream/OAI/Combinatorics/MatchingPSD/TypeProbabilities.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PortMatching/Basic.lean",
+      "blob_sha": "0ce20fc8cbcfde9c49bd716c210f4e8e3780167c",
+      "local_path": "upstream/OAI/Combinatorics/PortMatching/Basic.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PortMatching/Extension.lean",
+      "blob_sha": "a64373129d4acb684ab65ea3a06d461586b42b62",
+      "local_path": "upstream/OAI/Combinatorics/PortMatching/Extension.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PortMatching/Decoding.lean",
+      "blob_sha": "8625b8489ef524990eb804cb112857755a96e765",
+      "local_path": "upstream/OAI/Combinatorics/PortMatching/Decoding.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PortMatching/Reduction.lean",
+      "blob_sha": "d7eb5b209635033d0f22f74880e2a934182928ef",
+      "local_path": "upstream/OAI/Combinatorics/PortMatching/Reduction.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PortMatching/Size.lean",
+      "blob_sha": "457abb1adc9c49e9f41eebf2fec2461b0e1553e7",
+      "local_path": "upstream/OAI/Combinatorics/PortMatching/Size.lean"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/BooleanFunctions/Walsh.lean",
+      "blob_sha": "ab975ed7f937d84c75d2a0ca17f4fc55d0db0eba",
+      "local_path": "upstream/OAI/Combinatorics/BooleanFunctions/Walsh.lean"
+    }
+  ],
+  "mathematical_source": [
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/introduction.tex",
+      "blob_sha": "fec5073a33fa19ef8045378ca681c8f80352883d",
+      "local_path": "mathematical-source/introduction.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/local-averaging.tex",
+      "blob_sha": "5d387ec03ce903fce5de647b290c9c2d7568c343",
+      "local_path": "mathematical-source/local-averaging.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/splitting.tex",
+      "blob_sha": "aa7aa7c342a79abbe8e6aaed6572fb4d17f32551",
+      "local_path": "mathematical-source/splitting.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/fourier-smoothing.tex",
+      "blob_sha": "67b1b95a7aef4ecfd0b5b3b37892d5e178f9eae3",
+      "local_path": "mathematical-source/fourier-smoothing.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/parity.tex",
+      "blob_sha": "9646f8bd953a84db17b598ddebcaef00324ae37a",
+      "local_path": "mathematical-source/parity.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/matching.tex",
+      "blob_sha": "d470559dcc7ced19207e83f32a4d9310ee780b9d",
+      "local_path": "mathematical-source/matching.tex"
+    },
+    {
+      "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/build/source/sections/matching-smoothing.tex",
+      "blob_sha": "04aa2f56b99c5aebcbddf150fd1d562bdfce1ace",
+      "local_path": "mathematical-source/matching-smoothing.tex"
+    }
+  ],
+  "additional_read_candidates": [
+    {
+      "path": "lean/OAI/Combinatorics/BooleanFunctions/Main.lean",
+      "blob_sha": "d84d3a69c248573fbb19fdd42789918e77ac8424",
+      "materialized": false
+    },
+    {
+      "path": "lean/OAI/Combinatorics/ParityLifts/Main.lean",
+      "blob_sha": "b199a12418a6f4dd4c658b8fefc06a403d9281dd",
+      "materialized": false
+    },
+    {
+      "path": "lean/OAI/Combinatorics/ParityLifts/Model.lean",
+      "blob_sha": "22eaa32415141a80b4970f1644f87b5940eb82dc",
+      "materialized": false
+    },
+    {
+      "path": "lean/OAI/Combinatorics/SparsestCut/Main.lean",
+      "blob_sha": "ad60be7a89d0c9442500beaa8eaa77127042fabd",
+      "materialized": false
+    },
+    {
+      "path": "lean/OAI/Combinatorics/SparsestCut/Model.lean",
+      "blob_sha": "f62ebd6021060d9e261d596a6f67be487f9c6303",
+      "materialized": false
+    }
+  ],
+  "documentation": {
+    "path": "lean/docs/126.md",
+    "blob_sha": "e64c42eb6358254a54f8c3e869f3b2a1995db75c",
+    "local_path": "UPSTREAM_126.md"
+  }
+}

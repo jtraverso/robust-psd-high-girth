@@ -1,0 +1,406 @@
+{
+  "status": "PASS",
+  "reason": "The initial connector materialization appended one final LF. Removing exactly that byte restores the pinned Git blob in every affected archived file. No source tokens changed. Active compatibility copies were aligned to the original trailing newline convention.",
+  "files": [
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AdmissiblePoints.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "5eeb79db7080158b6e50e66f016d12b747d0932e"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AdmissibleTables.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "1f73682eaeb1d7fc78a713f632e8f1f7330beb42"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineCertificate.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "3d2f4f7ad939f35110ea73b2529eed718164923f"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineFactorization.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "9ea579a2b9c680634ae5823a5b4dff7e419f19a6"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineLift.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b7d2bde728912655ba2dde4eda5c576d3eb4ac01"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineModel.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b430adde00c2940e015d368128ae8993a5b23328"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineSlacks.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b118e8178f30f7c9372a81f01a50a913c7ce319f"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/AffineSums.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "0277250880d0e42c80c99ee7f004c0ba088688ba"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/BitTests.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "522e1bfdd3df135228279d0fb4590b19d303a7d8"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CellAverages.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "ee58c42d1e7418c7bd71423cf5bc5fb5cf22310d"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CellDecoder.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "27162cfd387bcc77832a05067ae498c9af120e1e"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CellLowerBound.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "9f12e76f17140c82203aa7ae150461ae5c5d4db6"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/ColorPolynomials.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "9854ec1b74ed9d925ddd9f2115492548ccc03e15"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/ColoringCounts.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "a112afab918470834f7518e4dc9b260d7120459f"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CommonSelection.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "5ebfb8590477ccc28100e3f30dac5cd921ac2846"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CrossSelection.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "023ea6a3c9fc7db59df8c21451b0f274bfbff551"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/CutGeometry.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "76a64dc1465f33d55330a9f18c9f3ec9c407cd77"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/DeterminantNormalization.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "3ef7acca1d25314884a857fb6db36209b3125745"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/DiagonalCone.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "9fe21d2f3bcb212c19dd728c7bbcf7f2be1a00a7"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/DominationDecoder.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b532d047aa453ef5b7edd80e5618ddbbb7367def"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/EdgeMonomials.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "6c32d73c549c13ac956a304f94a13e6f263b86dc"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/EdgeProducts.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b5cd36ce9f558fbc3e60f9519fc6dbe970676f14"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/EquivariantCompression.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "c070d6c37b58eb3299701f4ff6abed4a58df216c"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/FiberAverages.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "220b679cf5da76f681fcf505bd2564ac9cc58024"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/FiniteFactorization.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "06652f62df57d6c161335202281198b36cc26e02"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/GlobalGeometry.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "01635bf7fc9b47c3e58fbca56e430643a9de48bb"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/GoodCells.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "0772eff7148aa54ad3fa33283a5210ba5d81e149"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/IncidenceKernels.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "8d112e77fb0d39a5c41f4a454a2a7d8d6b53c168"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Involutions.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "e0fc90ee98658e87f3d7a035e4aea536ab3fd0c4"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Main.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "8b876ebcb629b1aa3b67879c512f086446382336"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingConversion.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d2a6be4ac0226339a0b5b195be1d7ec4cad86816"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingFibers.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "af6f010dadfc4698400ac6ecf7f6e2486ea6c819"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatchingIncidence.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "6e4161edb9d99cb958749f066a2fb760e1636d34"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixAverages.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "26ff774f38425b2c9b09855c68dc09efe1055f27"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixBounds.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "f29cdf19ae4a84f6d2230e7854067dcc520a7758"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/MatrixInterpolation.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "4536a9f9a8f1ea818e573080f8541225270e0e2e"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Model.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "0f774147fff4c88ba5ca52c33c9cbd79385fda88"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/NormalizedFactors.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "be47fd04dfe14c4e81a873df6c28e17878b6facb"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/NumericalBounds.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "da1db97a5969109dea713460f6cdddec95cc6b00"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/OrthogonalCone.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "8809d618f4142e0c7b21394d5428850f495fe115"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PSDCompression.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "ee6236049750fbcd10879bebf1e17c607ac5f00d"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PSDDuality.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "7e845f2ce13b7fb8932085b38757a0d2f747e7ab"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PSDEvaluation.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "847077bbd3f71df5582623c01e25272747d358ab"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PSDTopology.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "a9b74271b08eed86c4c43c814676e1f074ea5090"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Padding.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d7a5fc2046a7b7290a713c557cd360a973e49752"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Pairings.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "2afc95833958decf37f293e28d68dca15b3dad17"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/Parameters.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "2ba2f7c888d7f0f9497e0ceebc12bdb68bafa974"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PartialColorings.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "042144def37b03c3716cfea944773247f3a01dd8"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PermutationSmoothing.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "c24103d366ba0d2287dc65dcf40a528b821c3b19"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PolynomialInterpolation.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "67ba3bfe876836c137960c9322c9bb52e69a3f26"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/PolynomialSpaces.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "06c38b99635aa09a997fb52f34f3d90c276b4722"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/RepresentationDimension.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "7064241ca81bde733091b383d8ad9d50960006e1"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/ScalarSmoothing.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "5a25c195c21b1bbca7a0e16cb2a82a6137db44ff"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/SequentialTests.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d271f9dda5686b4a4179880045c716d6e9a0fa42"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/SimultaneousSmoothing.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "1f75bec095bf5ca9a4e5ce2d800c782b1e270fb2"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/SpectralContraction.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "26054c0793baeee0fa1d6d3eb887a1f269e025c5"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/SpectralMultiplicity.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "bfebfa7e74a4f529cd5b0463748e99206bc07b69"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/SquareRootDisturbance.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d1c8e364de9fdb61c36db32946fae7fb1930e65a"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TableCoordinates.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "deaa0a59db9143728568d9aaf2846122cf9f3e7a"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TableGeometry.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "6f1294e8da925e52b719dc33394e1d40191ba888"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TableMoments.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "27fec9abfee80eaae7d5c1f4193b32ceb7ae942b"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TablePolynomials.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "b49ee31f74431d971991cab559c7072842ce655a"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TensorBounds.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "083ccdc954bd447764a1ffa88298fec657b231c2"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TightMatchings.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "73f133bd5f76c0aff4864e8a7cefa2f51a8d5c56"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TransitionMatrices.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "405a787a7f9c05320ee689a8a518463b09520d6a"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/MatchingPSD/TypeProbabilities.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "1455eae0c0d9b760635660f8be784fb9e52ed9ad"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/PortMatching/Basic.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "0ce20fc8cbcfde9c49bd716c210f4e8e3780167c"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/PortMatching/Extension.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "a64373129d4acb684ab65ea3a06d461586b42b62"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/PortMatching/Decoding.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "8625b8489ef524990eb804cb112857755a96e765"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/PortMatching/Reduction.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d7eb5b209635033d0f22f74880e2a934182928ef"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/PortMatching/Size.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "457abb1adc9c49e9f41eebf2fec2461b0e1553e7"
+    },
+    {
+      "path": "upstream/OAI/Combinatorics/BooleanFunctions/Walsh.lean",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "ab975ed7f937d84c75d2a0ca17f4fc55d0db0eba"
+    },
+    {
+      "path": "mathematical-source/introduction.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "fec5073a33fa19ef8045378ca681c8f80352883d"
+    },
+    {
+      "path": "mathematical-source/local-averaging.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "5d387ec03ce903fce5de647b290c9c2d7568c343"
+    },
+    {
+      "path": "mathematical-source/splitting.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "aa7aa7c342a79abbe8e6aaed6572fb4d17f32551"
+    },
+    {
+      "path": "mathematical-source/fourier-smoothing.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "67b1b95a7aef4ecfd0b5b3b37892d5e178f9eae3"
+    },
+    {
+      "path": "mathematical-source/parity.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "9646f8bd953a84db17b598ddebcaef00324ae37a"
+    },
+    {
+      "path": "mathematical-source/matching.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "d470559dcc7ced19207e83f32a4d9310ee780b9d"
+    },
+    {
+      "path": "mathematical-source/matching-smoothing.tex",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "04aa2f56b99c5aebcbddf150fd1d562bdfce1ace"
+    },
+    {
+      "path": "UPSTREAM_126.md",
+      "repair": "Removed one transport-added final LF; resulting Git blob exactly matches the pinned source.",
+      "git_blob": "e64c42eb6358254a54f8c3e869f3b2a1995db75c"
+    }
+  ]
+}

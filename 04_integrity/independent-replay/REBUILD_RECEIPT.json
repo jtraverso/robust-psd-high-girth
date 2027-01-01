@@ -1,0 +1,73 @@
+{
+  "scope": "Source reconstruction, aggregate compilation, and declared axiom audits.",
+  "semantic_manuscript_correspondence_checked": false,
+  "project_cache_reused": false,
+  "dependency_cache_reused": false,
+  "compiler_pin": "leanprover/lean4:v4.35.0-rc3",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "source-integrity",
+      "command": [
+        "python3",
+        "/home/runner/work/_temp/psd-lean/05_formalization/scripts/verify_sources.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.095,
+      "log": "logs/source-integrity.log",
+      "sha256": "4eae11a6c013dc42f6c0979e80f023393fab6e916fec6eb64024b6356b05b0b8"
+    },
+    {
+      "name": "dependency-cache",
+      "command": [
+        "/home/runner/work/_temp/psd-lean/05_formalization/formal/lakew",
+        "exe",
+        "cache",
+        "get"
+      ],
+      "exit_code": 0,
+      "seconds": 180.278,
+      "log": "logs/dependency-cache.log",
+      "sha256": "4b543bb456601d9b261730fbff24faffdb924fcd66df15fbfb10017eb828bd49"
+    },
+    {
+      "name": "compiler-version",
+      "command": [
+        "/home/runner/work/_temp/psd-lean/05_formalization/formal/lakew",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 2.63,
+      "log": "logs/compiler-version.log",
+      "sha256": "948624fc4eacf0eb148f98d864af4814b3e60174b0a53f6817afc937e41279d3"
+    },
+    {
+      "name": "aggregate-build",
+      "command": [
+        "/home/runner/work/_temp/psd-lean/05_formalization/formal/lakew",
+        "build",
+        "PSDHighGirth"
+      ],
+      "exit_code": 0,
+      "seconds": 325.666,
+      "log": "logs/aggregate-build.log",
+      "sha256": "133aab5bc89c2ff473f201aa990ab32d8cdb84880640e440dace9e1ca4c5ad04"
+    },
+    {
+      "name": "axiom-audit-1",
+      "command": [
+        "/home/runner/work/_temp/psd-lean/05_formalization/formal/lakew",
+        "env",
+        "lean",
+        "Audit.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 4.182,
+      "log": "logs/axiom-audit-1.log",
+      "sha256": "d534f6bfd5733ba178837832b58ba8fc81762173ac78192cb7e4d8aa319c0345"
+    }
+  ],
+  "publication_status": "UNRELEASED; no publication action performed."
+}

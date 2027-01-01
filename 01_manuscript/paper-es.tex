@@ -1,0 +1,133 @@
+\input{series_es.tex}
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\usepackage{amsthm,enumitem,tikz,tabularx}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.2em,parsep=0pt}
+\raggedbottom
+\widowpenalty=7000
+\clubpenalty=7000
+\newtheoremstyle{traverso}{0.6\baselineskip}{0.4\baselineskip}
+  {\normalfont}{}{\bfseries}{.}{0.45em}{}
+\theoremstyle{traverso}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{proposition}[theorem]{Proposición}
+\newtheorem{corollary}[theorem]{Corolario}
+\newtheorem{remark}[theorem]{Observación}
+\renewcommand{\proofname}{Demostración}
+\makeatletter
+\renewenvironment{proof}[1][\proofname]{\par
+  \pushQED{\qed}\normalfont
+  \topsep6\p@\@plus6\p@\relax
+  \trivlist\item[\hskip\labelsep\normalfont\bfseries
+    #1\@addpunct{.}]\ignorespaces
+}{\popQED\endtrivlist\@endpefalse}
+\makeatother
+\numberwithin{equation}{section}
+\DeclareMathOperator{\conv}{conv}
+\DeclareMathOperator{\girth}{girth}
+\DeclareMathOperator{\rankpsd}{rank_{\mathrm{psd}}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\xc}{xc}
+\newcommand{\PM}{P_{\mathrm{PM}}}
+\newcommand{\MM}{P_M}
+\newcommand{\Splus}{\mathbb S_+}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\definecolor{inkblue}{RGB}{38,74,108}
+\definecolor{warmred}{RGB}{156,74,42}
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,
+  pdfauthor={Juan Pablo Traverso Gianini},
+  pdftitle={Complejidad PSD robusta en grafos cúbicos de cintura grande},
+  pdfsubject={Preprint 1.0}}
+\hyphenation{OpenAI}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Complejidad PSD robusta en grafos cúbicos de cintura grande\par}
+\vspace{2mm}
+\textbf{Juan Pablo Traverso Gianini}\\
+Investigador independiente, Santiago, Chile\\
+\href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}}
+\(\,\cdot\,\)
+\href{https://orcid.org/0009-0003-6068-4096}{ORCID: 0009-0003-6068-4096}\\[2mm]
+\textbf{Preprint 1.0 \(\,\cdot\,\) 1 de enero de 2027}\\[1mm]
+{\footnotesize\url{https://doi.org/10.5281/zenodo.25880075}\quad\url{https://github.com/jtraverso/robust-psd-high-girth}}
+\end{center}
+
+\section*{Resumen}
+Existen grafos simples, cúbicos y 2-conexos por vértices, de orden \(N\) y
+cintura al menos \(\log_2N-1\), cuyos politopos de emparejamientos siguen
+siendo difíciles de representar mediante levantamientos semidefinidos
+bajo aproximación multiplicativa. Con error relativo \(1/N\), todo
+levantamiento afín semidefinido positivo real tiene orden matricial al menos
+\(2^{\Omega(\sqrt{N/\log N})}\). Más generalmente, para cada \(a>0\) fijo
+puede elegirse una familia con cota inferior
+\(2^{\Omega(N^{\min\{a,1\}/2}/\sqrt{\log N})}\) a error \(N^{-a}\).
+La construcción principal completa un grafo 2-conexo de grados dos o tres
+y orden \(N_0\) hasta un grafo cúbico de orden exactamente \(N_0+2^g\),
+preservando cintura al menos \(g\) y una copia expuesta de su politopo de
+emparejamientos perfectos. Las filas de cortes impares complementarios
+dan un presupuesto exacto de aproximación, y un lema de tests afines
+finitos trata levantamientos arbitrarios sin hipótesis de factibilidad
+estricta. La cota inferior utiliza el teorema de OpenAI sobre matrices de
+emparejamientos con desplazamiento positivo. Una segunda familia, independiente
+de \(a\), da una cota superpolinomial para toda precisión inversamente
+polinomial fija; una familia común más rápida alcanza
+\(2^{N^{1/(2\log_2\log_2N)}}\).
+Las conclusiones se transfieren a las imágenes PSD dispersas potenciadas
+mediante su identidad con el politopo de emparejamientos. Una relajación
+lineal de tamaño lineal y error \(O(1/\log N)\) permite comparar a una
+precisión más gruesa. El complemento Lean verifica los enunciados demostrados,
+incluido el teorema fuente para el desplazamiento requerido y su consecuencia,
+atribuida a OpenAI, de orden matricial exponencial para levantamientos
+PSD afines exactos del politopo ordinario de emparejamientos perfectos del
+grafo completo.
+
+\textbf{Clasificación Matemática 2020.}
+Primarias 90C22, 05C70; secundarias 05C38, 52B12, 68V20.
+
+\textbf{Palabras clave.}
+Rango semidefinido positivo; complejidad de extensión; politopo de emparejamientos;
+grafo cúbico; cintura; aproximación; Lean.
+
+\input{sections-es/01-introduction.tex}
+\input{sections-es/02-preliminaries.tex}
+\input{sections-es/03-selectors.tex}
+\input{sections-es/04-completion.tex}
+\input{sections-es/05-transfer.tex}
+\input{sections-es/06-parameters.tex}
+\input{sections-es/07-consequences.tex}
+\input{sections-es/08-formalization.tex}
+\input{sections-es/09-discussion.tex}
+\input{sections-es/10-source-appendix.tex}
+
+\section*{Agradecimientos}
+El autor agradece profundamente a su esposa María Paz y a sus hijos Lucas,
+Juan Cristóbal, Francisca, Raimundo y Benjamín por su amor, paciencia y apoyo.
+
+\section*{Uso de inteligencia artificial y herramientas computacionales}
+ChatGPT/Codex (OpenAI) asistió en el desarrollo y la comprobación de argumentos,
+la formalización en Lean, la preparación del manuscrito y revisiones adicionales
+de demostraciones y fuentes. El autor también aportó observaciones de revisión
+de Claude y Gemini, examinadas durante la revisión. Se utilizó Python para
+comprobaciones finitas exactas de grafos y holguras, y Certo Math 0.41.0 para
+obligaciones algebraicas y de optimización auxiliares, con reproducción separada
+de sus certificados. Estas comprobaciones se documentan en la
+Sección~\ref{sec:formalization}; no constituyen hipótesis adicionales de
+las demostraciones Lean. El autor conserva la responsabilidad sobre los
+argumentos, referencias, código y presentación. Ningún sistema de IA figura
+como autor.
+
+\begingroup\small
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+\end{document}

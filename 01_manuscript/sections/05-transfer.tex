@@ -1,0 +1,259 @@
+\section{Robust transfer through affine tests}\label{sec:transfer}
+
+This section separates two issues. First, a PSD lift converts valid affine
+tests at finitely many points into a PSD factorization. Second, the
+completed graph supplies tests that remain valid under approximation and
+evaluate to the shifted matching matrix.
+
+Positive shifts of matching slack already occur in Braun and Pokutta's
+linear-programming approximation lower bounds
+\cite[Section 2.2.3]{BraunPokutta2015}. Their matrix agrees with the
+shifted matrix used here, up to a transpose and a positive scalar.
+The present argument uses PSD factors and verifies each selected test
+on the entire approximating set, with the exact budget proved below.
+
+\subsection{A finite factorization lemma}
+
+\begin{lemma}[PSD evaluations]\label{lem:evaluation}
+Let \(B_1,\ldots,B_s\in\Splus^r\). A vector \(y\in\R^s\) has the form
+\[
+y_j=\tr(AB_j)\quad(1\le j\le s)
+\qquad\text{for some }A\in\Splus^r
+\]
+if and only if, for every \(c\in\R^s\),
+\begin{equation}\label{eq:evaluation-dual}
+\sum_jc_jB_j\succeq0
+\quad\Longrightarrow\quad
+\sum_jc_jy_j\ge0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Necessity follows from self-duality of the PSD cone. For sufficiency,
+consider the convex cone
+\[
+\mathcal E=\{(\tr(AB_j))_{j=1}^s:A\succeq0\}.
+\]
+This particular evaluation cone is closed. Put \(S=\sum_jB_j\) and
+\(U=\operatorname{im}S\). Since all \(B_j\) are PSD, each vanishes on
+\(\ker S\). Compressing \(A\) to \(U\) therefore preserves positivity and
+all evaluations. If \(U=\{0\}\), then \(\mathcal E=\{0\}\).
+Otherwise \(S\) is positive definite on \(U\). If a sequence of
+evaluation vectors converges, the sums of its coordinates are bounded.
+For the compressed witnesses \(A_\ell\succeq0\),
+\[
+\lambda_{\min}(S|_U)\tr(A_\ell)
+\le \tr(A_\ell S)=\sum_j\tr(A_\ell B_j).
+\]
+Their traces, and hence their norms, are bounded. A subsequence
+converges to a PSD witness for the limiting evaluation vector.
+
+If \(y\notin\mathcal E\), separation of the closed convex cone gives a
+vector \(c\) with
+\[
+\sum_jc_jy_j<0,\qquad
+\tr\!\left(A\sum_jc_jB_j\right)\ge0
+\quad\text{for every }A\succeq0.
+\]
+Self-duality implies \(\sum_jc_jB_j\succeq0\), contradicting
+\eqref{eq:evaluation-dual}.
+\end{proof}
+
+The positivity of the matrices \(B_j\) is essential to this closedness
+argument. No claim is being made that an arbitrary linear image of a
+PSD cone is closed.
+
+\begin{lemma}[Finite affine tests]\label{lem:affine-tests}
+Suppose \(K\) has an affine PSD lift of order \(q\).
+Let \(v_1,\ldots,v_s\in K\), with \(s\ge1\), and let
+\(\ell_1,\ldots,\ell_h\) be affine functions nonnegative on \(K\).
+Then
+\begin{equation}\label{eq:affine-test-rank}
+\rankpsd\bigl((\ell_i(v_j))_{i,j}\bigr)\le q+1.
+\end{equation}
+No strict-feasibility, closedness, or tight-row assumption is required.
+\end{lemma}
+
+\begin{proof}
+Write \(K=\pi(\mathcal L\cap\Splus^q)\), and choose
+\(X_j\in\mathcal L\cap\Splus^q\) with \(\pi(X_j)=v_j\).
+Use the common column factors
+\[
+B_j=\operatorname{diag}(X_j,1)\in\Splus^{q+1}.
+\]
+Fix a row and put \(f=\ell_i\circ\pi\), \(y_j=f(X_j)\).
+By Lemma~\ref{lem:evaluation}, it suffices to verify
+\eqref{eq:evaluation-dual}.
+
+If \(\sum_jc_jB_j\succeq0\), then
+\[
+Q:=\sum_jc_jX_j\succeq0,\qquad s_0:=\sum_jc_j\ge0.
+\]
+When \(s_0>0\), the coefficients \(c_j/s_0\) sum to one, so
+\(Q/s_0\in\mathcal L\cap\Splus^q\). Affinity gives
+\[
+0\le f(Q/s_0)=\frac1{s_0}\sum_jc_jf(X_j).
+\]
+When \(s_0=0\), fix one index \(j_0\). For all \(u\ge0\),
+\[
+X_{j_0}+uQ\in\mathcal L\cap\Splus^q.
+\]
+Indeed, the coefficients of its expression in the \(X_j\) sum to one,
+and it is a sum of PSD matrices. Thus
+\[
+0\le f(X_{j_0}+uQ)
+=f(X_{j_0})+u\sum_jc_jf(X_j).
+\]
+The slope must be nonnegative. Lemma~\ref{lem:evaluation} supplies the
+row factor \(A_i\succeq0\). The common \(B_j\), together with these row
+factors, prove \eqref{eq:affine-test-rank}.
+\end{proof}
+
+\subsection{Complementary rows}
+
+For even \(n\), an odd set \(S\subseteq V(K_n)\) has an odd complement,
+and its cut is unchanged by complementation. Hence
+\begin{equation}\label{eq:complement}
+A_n(\rho)_{S,m}=A_n(\rho)_{S^c,m}.
+\end{equation}
+Let \(A_n^{\mathrm{sm}}(\rho)\) retain only rows with \(|S|\le n/2\).
+
+\begin{lemma}[Small rows suffice]\label{lem:small-rows}
+For every even \(n\), \(0<\rho<1\), and factor order \(r\), the matrix
+\(A_n(\rho)\) has a PSD factorization of order \(r\) if and only if
+\(A_n^{\mathrm{sm}}(\rho)\) does. In particular, their PSD ranks are equal.
+\end{lemma}
+
+\begin{proof}
+Restricting a factorization proves one direction. For the other,
+every omitted row is equal to its retained complement row by
+\eqref{eq:complement}. Reuse that row factor to extend the factorization.
+\end{proof}
+
+The largest odd cardinality retained is
+\begin{equation}\label{eq:s-star}
+s_*=\frac n2-\ind_{\{4\mid n\}}.
+\end{equation}
+For the selector length \(L=L(g)\), set
+\begin{equation}\label{eq:budget-D}
+D=Ls_*-1\le N_0/2-1.
+\end{equation}
+
+\subsection{Exact evaluations on the completed host}
+
+Fix a completed host \(H=H_{n,g}\) from Corollary~\ref{cor:host}.
+For a retained odd set \(S\), let \(U_S\) be the union of its entire
+selector paths. It contains no exterior vertex and has odd cardinality
+\(|U_S|=L|S|\). Define
+\begin{equation}\label{eq:test}
+f_S(x)=|U_S|-1+\rho-2x(E_H[U_S]).
+\end{equation}
+The edge set in this expression is taken in the completed graph.
+It includes any new core-to-core edges inside \(U_S\).
+
+\begin{proposition}[Robust shifted transfer]\label{prop:transfer}
+Let \(0<\rho<1\) and \(\eps\ge0\). If
+\[
+\MM(H)\subseteq K\subseteq(1+\eps)\MM(H),
+\qquad \eps D\le\rho,
+\]
+then
+\begin{equation}\label{eq:robust-bound}
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge\rankpsd A_n(\rho)-1.}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For \(x\in K\), the odd-set inequality \eqref{eq:odd-valid} and the
+outer inclusion give
+\[
+2x(E_H[U_S])\le(1+\eps)(|U_S|-1).
+\]
+Consequently
+\begin{equation}\label{eq:valid-test}
+f_S(x)\ge \rho-\eps(|U_S|-1)\ge\rho-\eps D\ge0.
+\end{equation}
+
+Let \(\widehat m\) be the distinguished embedded perfect matching
+associated with a base perfect matching \(m\). It uses no attachment
+edge and no additional completion edge. Since \(U_S\) is a union of
+whole selectors,
+\[
+|\widehat m\cap\delta_H(U_S)|
+=|m\cap\delta_{K_n}(S)|.
+\]
+Using \eqref{eq:perfect-count} in \eqref{eq:test} gives the exact identity
+\begin{equation}\label{eq:exact-evaluation}
+f_S(\chi^{\widehat m})
+=|m\cap\delta_{K_n}(S)|-1+\rho
+=A_n(\rho)_{S,m}.
+\end{equation}
+The shift is the same in every row. The approximation error enters
+only in the validity estimate \eqref{eq:valid-test}.
+
+If \(K\) has a lift of order \(q\), Lemma~\ref{lem:affine-tests}
+applied to these tests and columns gives
+\[
+\rankpsd A_n^{\mathrm{sm}}(\rho)\le q+1.
+\]
+Lemma~\ref{lem:small-rows} proves \eqref{eq:robust-bound}. If \(K\) has
+no finite lift, the conclusion holds by definition.
+\end{proof}
+
+The argument works on all of \(K\). It does not assume that the
+approximate body preserves the exposed face constructed in
+Theorem~\ref{thm:completion}.
+
+\begin{proposition}[Exact budget for these tests]\label{prop:exact-budget}
+Let \(\eps\ge0\) and \(0<\rho<1\).
+For the retained affine tests \eqref{eq:test}, all tests are nonnegative
+on the full outer body \((1+\eps)\MM(H)\) if and only if
+\begin{equation}\label{eq:exact-budget}
+\eps(Ls_*-1)\le\rho.
+\end{equation}
+At \(\rho=1/2\), the choice \(\eps=1/N_0\) is sufficient.
+\end{proposition}
+
+\begin{proof}
+Sufficiency is \eqref{eq:valid-test}. For necessity, choose \(S\) of
+odd size \(s_*\). There is a base perfect matching crossing its cut
+exactly once: match one vertex of \(S\) to one vertex of \(S^c\), then
+match the remaining even number of vertices within each side.
+For its extension,
+\[
+2\chi^{\widehat m}(E_H[U_S])=Ls_*-1=D.
+\]
+Evaluating the corresponding test at the scaled point gives
+\[
+f_S\bigl((1+\eps)\chi^{\widehat m}\bigr)=\rho-\eps D.
+\]
+Nonnegativity forces \eqref{eq:exact-budget}. Finally,
+\[
+\frac{D}{N_0}\le\frac12-\frac1{N_0}<\frac12.
+\]
+\end{proof}
+
+This necessity statement concerns the specified tests on the entire
+outer body. It does not rule out another family of valid tests or
+another transfer argument.
+
+\begin{corollary}[A host-level exponential bound]\label{cor:host-exponential}
+For sufficiently large even \(n\), every integer \(g\ge4\), every
+\(\eps\ge0\), and every set \(K\) satisfying
+\[
+\MM(H_{n,g})\subseteq K\subseteq(1+\eps)\MM(H_{n,g}),
+\qquad \eps N_0(g)\le1,
+\]
+obey
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1,
+\]
+where \(\beta>0\) is the source constant in Theorem~\ref{thm:source}.
+\end{corollary}
+
+\begin{proof}
+The budget implies \(\eps D\le1/2\). Apply
+Proposition~\ref{prop:transfer} at \(\rho=1/2\), followed by
+Theorem~\ref{thm:source}.
+\end{proof}

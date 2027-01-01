@@ -1,0 +1,390 @@
+\section{Balancing the parameters}\label{sec:parameters}
+
+The graph construction has two costs: the selector core has order
+\(N_0(g)=\Theta(n^2g)\), and the exterior cycle has order \(2^g\).
+The source lower bound is exponential in \(n\). This section chooses
+\(g\) so that the approximation budget permits the largest source size
+at the required logarithmic girth.
+
+\subsection{A family for each prescribed accuracy}
+
+Fix \(a>0\), and put
+\[
+b=\min\{a,1\}.
+\]
+For each even \(n\ge4\), let \(g=g(n,b)\) be the smallest integer
+\(g\ge4\) for which
+\begin{equation}\label{eq:balance-choice}
+2^{bg}\ge N_0(g).
+\end{equation}
+Such an integer exists: with \(n\) fixed, Lemma~\ref{lem:selector-size}
+bounds \(N_0(g)\) by a linear function of \(g\), whereas \(2^{bg}\)
+grows exponentially.
+
+\begin{lemma}[The balanced size]\label{lem:balance}
+For this choice of \(g\), write \(X=2^g\) and \(N=N_0(g)+X\).
+Then
+\begin{equation}\label{eq:balance-bounds}
+N_0(g)\le X^b<2N_0(g),
+\qquad
+X<N\le2X.
+\end{equation}
+Moreover,
+\begin{equation}\label{eq:balance-budget}
+g\ge\log_2N-1,
+\qquad
+N^{-a}N_0(g)\le1.
+\end{equation}
+As \(n\) tends to infinity through even integers,
+\begin{equation}\label{eq:source-size}
+n=\Theta_b\!\left(\frac{N^{b/2}}{\sqrt{\log N}}\right).
+\end{equation}
+One explicit direction of this estimate is
+\begin{equation}\label{eq:source-size-explicit}
+n\ge
+\sqrt{\frac{\log 2}{2}}\,
+\frac{N^{b/2}}{\sqrt{\log N}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+At \(g=4\), the core has order \(n(2n-3)\ge20\), whereas
+\(2^{4b}\le16\). Thus the minimizing \(g\) is greater than four.
+Minimality and monotonicity of the core order give
+\[
+N_0(g)\le2^{bg}
+<2^bN_0(g-1)\le2N_0(g).
+\]
+Since \(b\le1\), this also gives \(N_0(g)\le X^b\le X\).
+The order bounds in \eqref{eq:balance-bounds} follow. In particular,
+\(N\le2^{g+1}\), which proves the girth-scale inequality.
+Since \(a\ge b\) and \(N\ge X\ge1\),
+\[
+N^a\ge X^a\ge X^b\ge N_0(g).
+\]
+This is the required approximation budget.
+
+The first pair of bounds implies
+\[
+N^b=\Theta_b(N_0(g))=\Theta_b(n^2g).
+\]
+The second pair gives \(g=\log_2N+O(1)\). These two estimates prove
+\eqref{eq:source-size}. For the explicit lower estimate, use
+\(2^b\le2\) and Lemma~\ref{lem:selector-size}:
+\[
+N^b\le2^bX^b<4N_0(g)\le2n^2g
+<\frac{2}{\log 2}\,n^2\log N.
+\]
+Rearranging proves \eqref{eq:source-size-explicit}.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{thm:accuracy} and~\ref{thm:central}]
+For each sufficiently large even \(n\), choose the host \(H_{n,g(n,b)}\)
+from Corollary~\ref{cor:host}. It is simple, cubic, and 2-connected.
+Its girth is at least \(g\ge\log_2N-1\), by
+Lemma~\ref{lem:balance}. Its order tends to infinity because
+\(N\ge N_0(g)\ge n\).
+
+Take \(\eps=N^{-a}\). The budget in \eqref{eq:balance-budget} allows
+Corollary~\ref{cor:host-exponential} to be applied to every body in the
+stated sandwich. With \(\beta>0\) from Theorem~\ref{thm:source},
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1.
+\]
+For sufficiently large \(n\), the right side is at least
+\(2^{\beta n/2}\). Equation~\eqref{eq:source-size-explicit} therefore
+gives
+\begin{equation}\label{eq:balanced-final}
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge
+2^{\,c\,N^{b/2}/\sqrt{\log N}},
+\qquad
+c=\frac{\beta}{2}\sqrt{\frac{\log 2}{2}}>0.
+\end{equation}
+This proves Theorem~\ref{thm:accuracy}. The displayed constant can be
+chosen independently of \(a\); the family is chosen using \(b\).
+For all \(a\ge1\), \(b=1\), so this construction uses the same family.
+Equivalently, its guarantee at error \(1/N\) applies to every smaller
+error \(N^{-a}\).
+
+Finally, setting \(a=1\) in \eqref{eq:balanced-final} gives
+\(N^{1/2}/\sqrt{\log N}=\sqrt{N/\log N}\), proving
+Theorem~\ref{thm:central}.
+\end{proof}
+
+The balance also determines the target girth more precisely.
+
+\begin{proposition}[Critical scale]\label{prop:critical-scale}
+For fixed \(0<b\le1\), the minimal choice in
+\eqref{eq:balance-choice} satisfies
+\begin{equation}\label{eq:critical-girth}
+g=\frac{2}{b}\log_2 n+
+  \frac{1}{b}\log_2\log_2 n+O_b(1).
+\end{equation}
+Its completed order satisfies
+\begin{equation}\label{eq:critical-order}
+N=\Theta_b\!\bigl(n^{2/b}(\log n)^{1/b}\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:balance-bounds} and Lemma~\ref{lem:selector-size},
+\(2^{bg}=\Theta(n^2g)\). Taking logarithms to base two gives
+\begin{equation}\label{eq:critical-log}
+bg=2\log_2n+\log_2g+O(1).
+\end{equation}
+This first implies \(g=\Omega_b(\log n)\), since \(g\ge4\).
+For an upper estimate, use
+\(\log_2g\le (b/2)g+C_b\), where \(C_b\) is a constant depending
+only on \(b\). Substitution into \eqref{eq:critical-log} yields
+\(g=O_b(\log n)\). Hence
+\[
+\log_2g=\log_2\log_2n+O_b(1).
+\]
+Substitution back into \eqref{eq:critical-log} proves
+\eqref{eq:critical-girth}. Exponentiating this estimate and using
+\(2^g<N\le2^{g+1}\) proves \eqref{eq:critical-order}.
+\end{proof}
+
+\subsection{Fixed target girth}
+
+\begin{corollary}[Fixed target girth]\label{cor:fixed-girth}
+For every integer \(g\ge4\), there are a constant \(c_g>0\) and arbitrarily
+large finite simple cubic, 2-connected graphs \(H\), of order \(N\) and
+girth at least \(g\), such that
+\[
+\MM(H)\subseteq K\subseteq(1+N^{-1})\MM(H)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{c_g\sqrt N}.
+\]
+\end{corollary}
+
+\begin{proof}
+Keep \(g\) fixed and let the even source order \(n\) tend to infinity.
+The selector and additive completion give
+\[
+N=N_0(n,g)+2^g,
+\qquad N_0(n,g)\le n^2g/2,
+\qquad N\le(g+2^g)n^2.
+\]
+For \(\eps=1/N\), the budget \(\eps N_0\le1\) is automatic.
+Corollary~\ref{cor:host-exponential} gives
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1\), which is
+at least \(2^{\beta n/2}\) eventually. Thus it suffices to take
+\[
+c_g=\frac{\beta}{2\sqrt{g+2^g}}>0.
+\]
+The host orders are unbounded because \(N\ge n\).
+\end{proof}
+
+The corollary isolates the cost of requiring logarithmic girth in this
+construction. For fixed \(g\), the selector order is \(\Theta_g(n^2)\);
+choosing \(g=\Theta(\log N)\) introduces the factor \(\sqrt{\log N}\)
+in the denominator of the source-size bound. Taking \(g=4\) already
+makes these hosts triangle-free, as required for the Paper II identity.
+
+\subsection{One family for all fixed accuracies}
+
+A larger exterior cycle permits the graph family to be fixed before
+the accuracy exponent is selected. For \(k\ge0\), set
+\begin{equation}\label{eq:common-parameters}
+h=k+4,\qquad n_k=2^h,\qquad g_k=h^2,
+\end{equation}
+and let \(J_k=H_{n_k,g_k}\). Write
+\[
+C_k=N_0(g_k),\qquad V_k=C_k+2^{h^2}.
+\]
+Here \(C_k\) is evaluated with the source size \(n_k\).
+These choices do not depend on \(a\).
+
+\begin{lemma}[Common-family estimates]\label{lem:common-limits}
+For every \(k\ge0\),
+\begin{equation}\label{eq:common-order}
+2^{h^2}<V_k\le2^{h^2+1},
+\qquad
+g_k\ge\log_2V_k-1.
+\end{equation}
+As \(k\) tends to infinity,
+\begin{equation}\label{eq:common-limits}
+\frac{C_k}{2^{h^2}}\longrightarrow0,
+\qquad
+\log_2V_k-h^2\longrightarrow0.
+\end{equation}
+For every fixed \(a>0\),
+\begin{equation}\label{eq:common-budget-limit}
+V_k^{-a}C_k\longrightarrow0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Lemma~\ref{lem:selector-size} gives
+\[
+\frac{1}{9}\,2^{2h}h^2\le C_k
+\le\frac{1}{2}\,2^{2h}h^2.
+\]
+For integers \(h\ge4\), the elementary inequality
+\(h^2/2\le2^h\) gives
+\[
+C_k\le2^{3h}\le2^{h^2}.
+\]
+This proves \eqref{eq:common-order}. For the limits, the sharper
+core bound gives
+\[
+0\le\frac{C_k}{2^{h^2}}
+\le\frac{h^2}{2}\,2^{2h-h^2}\longrightarrow0.
+\]
+The logarithmic remainder is
+\[
+\log_2V_k-h^2
+=\log_2\!\left(1+\frac{C_k}{2^{h^2}}\right),
+\]
+which tends to zero by continuity. Finally, \(V_k\ge2^{h^2}\)
+implies, for fixed \(a>0\),
+\[
+0\le V_k^{-a}C_k
+\le\frac{h^2}{2}\,2^{2h-ah^2}\longrightarrow0.
+\]
+The negative quadratic term dominates the linear and logarithmic
+terms in the exponent.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:common}]
+The hosts \(J_k\) are simple, cubic, and 2-connected. Their orders
+tend to infinity, and \eqref{eq:common-order} gives the asserted
+girth bound. Fix \(a>0\) only after this family has been chosen.
+Equation~\eqref{eq:common-budget-limit} gives
+\(V_k^{-a}C_k\le1\) for all sufficiently large \(k\).
+Since \(n_k\) also tends to infinity,
+Corollary~\ref{cor:host-exponential} gives
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge2^{\beta 2^h}-1
+\ge2^{(\beta/2)2^h}
+\]
+eventually. On the other hand, \eqref{eq:common-order} implies
+\[
+2^{\sqrt{\log_2V_k}}
+\le2^{\sqrt{h^2+1}}\le2^{h+1}.
+\]
+Thus
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge2^{\,c_0\,2^{\sqrt{\log_2V_k}}},
+\qquad c_0=\beta/4>0.
+\]
+The constant \(c_0\) is independent of \(a\). Only the eventual
+threshold for \(k\) depends on the accuracy exponent.
+\end{proof}
+
+\begin{corollary}[Superpolynomial complexity]\label{cor:superpolynomial}
+For every fixed \(a>0\) and \(d>0\), all sufficiently large members of
+the common family satisfy
+\[
+\MM(J_k)\subseteq K\subseteq(1+V_k^{-a})\MM(J_k)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge V_k^d.
+\]
+\end{corollary}
+
+\begin{proof}
+Put \(u=\sqrt{\log_2V_k}\), so \(u\) tends to infinity.
+The desired comparison of logarithms is
+\(c_0 2^u\ge d u^2\). It holds eventually because
+\(2^u/u^2\) tends to infinity. Apply Theorem~\ref{thm:common}.
+\end{proof}
+
+\subsection{A faster common family}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fast-common}]
+For \(h=k+8\), choose source order \(n_h=2^h\), target girth
+\(g_h=h\lceil\log_2h\rceil\), and a completed host \(F_k\) before
+fixing the precision exponent. Write \(W_k=C_h+2^{g_h}\), where
+\(C_h=N_0(n_h,g_h)\). Since
+\(g_h\le h^2\le2^h\) for \(h\ge8\), the core estimate gives
+\[
+C_h\le 2^{3h}.
+\]
+Also \(g_h\ge3h\), so
+\[
+2^{g_h}<W_k\le2^{g_h+1}.
+\]
+This gives the required logarithmic girth and \(W_k\to\infty\).
+For any fixed \(a>0\), eventually
+\(a\lceil\log_2h\rceil\ge3\), and then
+\[
+W_k^{-a}C_h\le2^{3h-ag_h}\le1.
+\]
+Corollary~\ref{cor:host-exponential} therefore gives
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{c2^h}\) eventually,
+with a fixed \(c>0\).
+
+It remains to express the exponent in terms of the host order. Put
+\(M=\log_2W_k\). For \(h\ge8\),
+\[
+h\le g_h\le M\le h(\log_2h+1)+1
+\le\tfrac32h\log_2h.
+\]
+Since \(\log_2M\ge\log_2h>0\),
+\[
+\frac{M}{2\log_2M}\le\frac34h,
+\qquad
+W_k^{1/(2\log_2\log_2W_k)}\le2^{3h/4}.
+\]
+Finally \(2^{3h/4}\le c2^h\) for all sufficiently large \(h\);
+for example, \(h\ge4\log_2(1/c)\) suffices. Substitution in the
+transfer bound proves the stated rate. The host sequence was chosen
+before \(a\); only its eventual threshold depends on \(a\).
+\end{proof}
+
+\subsection{The limit of the present parameter choice}
+
+The logarithmic loss has a precise interpretation for this construction.
+The following statement concerns the source size accessible through the
+specified selectors and affine tests.
+
+\begin{proposition}[A ceiling for the present parameters]\label{prop:parameter-ceiling}
+Let \(a>0\), \(b=\min\{a,1\}\), and let \(H_{n,g}\) be a completed
+selector host with even \(n\ge4\), \(g\ge4\), and order \(N\).
+Suppose
+\[
+g\ge\log_2N-1
+\]
+and all the tests \eqref{eq:test} with \(\rho=1/2\) are nonnegative
+on \((1+N^{-a})\MM(H_{n,g})\). Then
+\begin{equation}\label{eq:parameter-ceiling}
+N_0(g)\le\frac52N^b,
+\qquad
+n\le\sqrt{45\log 2}\,
+       \frac{N^{b/2}}{\sqrt{\log N}}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The maximal retained odd cardinality satisfies \(s_*\ge n/4\).
+Also \(L\ge5\) and \(s_*\ge1\), so \(Ls_*\ge5\). Consequently,
+\[
+N_0=nL\le4Ls_*\le5(Ls_*-1)=5D.
+\]
+By Proposition~\ref{prop:exact-budget}, test validity forces
+\(N^{-a}D\le1/2\). Hence \(N_0\le(5/2)N^a\).
+Combining this with \(N_0\le N\) proves the first inequality
+in \eqref{eq:parameter-ceiling}.
+
+The core lower bound gives
+\[
+n^2g\le9N_0\le\frac{45}{2}N^b.
+\]
+Here \(N\ge2^g\ge16\). Thus the assumed logarithmic scale implies
+\[
+g\ge\log_2N-1\ge\frac{\log N}{2\log 2}.
+\]
+Combining the last two displays and taking square roots proves
+the second inequality.
+\end{proof}
+
+Together, \eqref{eq:source-size} and \eqref{eq:parameter-ceiling}
+show that the balanced choice attains the available source-size scale
+within constant factors. This is a restriction of the present selector
+and test argument. It is not an upper bound on PSD extension complexity,
+and it does not exclude a stronger lower bound from different selectors
+or different valid tests.

@@ -1,0 +1,167 @@
+\section{Formalización y reproducibilidad}\label{sec:formalization}
+
+La formalización complementaria verifica los enunciados presentados como
+demostrados en este manuscrito. Incluye la construcción de grafos, el
+argumento de tests afines finitos, el resultado de rango con desplazamiento
+fijo, las estimaciones de parámetros y las consecuencias para imágenes
+potenciadas y relajación de grado. El archivo de correspondencia
+\path{02_validation/MANUSCRIPT-COVERAGE.md} registra las declaraciones
+Lean que sustentan cada enunciado numerado. Esta correspondencia se revisa
+por separado de la compilación: una prueba de un enunciado Lean resulta
+útil aquí solo cuando ese enunciado tiene el significado matemático previsto.
+
+\subsection{Procedencia de fuentes y alcance formal}
+
+El teorema fuente escrito y su consecuencia exacta para el grafo completo
+se atribuyen a OpenAI~\cite{OpenAI2026Shifted}. El alcance formal seleccionado
+de la fuente establece rango sin desplazamiento y crecimiento de
+levantamientos exactos superpolinomiales~\cite{OpenAI2026Scope}.
+El complemento local demuestra además el enunciado exponencial para
+desplazamiento \(1/2\); no trata el teorema fuente para cada desplazamiento
+positivo fijo.
+
+El Apéndice~\ref{app:source-proof} describe la prueba local. Sus pasos
+críticos construyen la incidencia expansora finita, la realización efectiva
+de emparejamientos y cortes, el funcional positivo sobre cuadrados de grado
+bajo y la aproximación uniforme a partir de factores PSD arbitrarios de
+orden pequeño. Ninguno de estos objetos o estimaciones se supone como
+entrada de investigación externa. El extremo directo para levantamientos
+exactos se expone por separado para el Corolario~\ref{cor:exact-complete-pm}.
+
+\subsection{Definiciones y enunciados terminales}
+
+La interfaz de grafos usa grafos simples finitos. La cubicidad significa
+que cada vértice tiene grado exactamente tres; se comprueba la conectividad
+tras eliminar cualquier vértice y el predicado de cintura excluye todos
+los ciclos de menor longitud. Los politopos de emparejamientos son envolventes
+convexas de vectores de incidencia de emparejamientos efectivos.
+Un levantamiento PSD afín es la imagen afín de una sección afín del
+cono PSD real, con orden igual a la dimensión matricial.
+
+El teorema fuente también se comprueba según el significado ordinario
+de su matriz. Además de la interfaz de rango PSD, el complemento
+expone un enunciado terminal que cuantifica directamente sobre
+factores reales PSD arbitrarios de fila y columna, cuyas parejas de traza
+son
+\[
+|m\cap\delta(S)|-1+\frac12.
+\]
+Demuestra que su orden común es exponencial en el orden fuente.
+Así, la especialización requerida del Teorema~\ref{thm:source} se prueba
+dentro de la cadena de dependencias formales. No se necesita el teorema
+fuente general para otros desplazamientos positivos.
+
+El enunciado terminal central contiene el error literal \(1/N\) y
+el exponente literal \(\sqrt{N/\log N}\). Los otros enunciados terminales
+exponen ambos órdenes de cuantificadores de los Teoremas~\ref{thm:accuracy}
+y~\ref{thm:common}, además de la familia más rápida del
+Teorema~\ref{thm:fast-common}. Equivalencias de coordenadas transfieren
+estos resultados al espacio intrínseco de aristas y a las imágenes
+PSD dispersas potenciadas. La Tabla~\ref{tab:formal-map} identifica
+los módulos principales; el archivo de correspondencia completo incluye
+los lemas intermedios.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Interfaces matemáticas principales del complemento. Los nombres
+de módulos son relativos al espacio de nombres \texttt{PSDHighGirth}.}
+\label{tab:formal-map}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.49\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Resultado matemático & Módulo o grupo principal\\
+\midrule
+Rango exponencial con desplazamiento fijo & \texttt{ShiftedRankSource},
+\texttt{ManuscriptSource}\\
+Consecuencia exacta para el grafo completo & \texttt{ExactPerfectMatching}\\
+Selector y completación aditiva & módulos de construcción \texttt{Graph/},
+incluido \texttt{AdditiveCompletion}\\
+Tests afines y presupuesto exacto de error & \texttt{AffineLiftTransfer},
+\texttt{RobustTransfer}\\
+Familias de precisión prescrita y común & \texttt{MainTheoremA},
+\texttt{MainTheoremB}, \texttt{ManuscriptCentral}\\
+Cintura fija y familia común más rápida & \texttt{FixedGirth},
+\texttt{FastCommonFamily}, \texttt{FastCommonGrowth}\\
+Imágenes potenciadas y relajación LP más gruesa & \texttt{PaperTheorems},
+\texttt{DegreeRelaxation}, \texttt{FastCommonConsequences}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Auditoría del núcleo lógico y fuentes fijadas}
+
+El proyecto usa Lean 4.35.0-rc3 y la revisión de Mathlib
+\texttt{c55e6e78}. El agregado actual contiene 150 módulos del proyecto
+y 23 módulos activos de dependencias locales. Una compilación limpia
+completó 3.829 trabajos. La auditoría transitiva de axiomas comprobó
+3.337 declaraciones, incluidas 2.736 declaraciones de teoremas,
+abarcando declaraciones privadas y generadas.
+Estos conteos miden el desarrollo comprobado, no resultados matemáticos
+independientes. El recibo de ejecución registra comandos, identidad
+del compilador y hashes de los registros.
+
+Los únicos axiomas en la clausura de dependencias auditada son
+\[
+\texttt{propext},\qquad
+\texttt{Classical.choice},\qquad
+\texttt{Quot.sound}.
+\]
+La auditoría rechaza declaraciones inseguras y axiomas adicionales,
+incluidos marcadores sin demostrar. No se introduce ningún teorema
+externo de investigación como axioma. La prueba fuente con desplazamiento
+fijo y la conexión con el Artículo II conservan su atribución matemática
+aunque los resultados requeridos se prueban dentro del desarrollo comprobado.
+
+Una ejecución independiente en un entorno de GitHub reconstruyó el proyecto
+completo desde sus fuentes fijadas, sin reutilizar objetos de compilación
+del proyecto. Descargó la caché fijada de Mathlib y reprodujo la compilación
+de 3.829 trabajos y la auditoría completa de axiomas; el resultado de la
+auditoría coincide byte por byte con el archivado. Esta es una reproducción
+en otro entorno de ejecución, no otra implementación del núcleo lógico ni
+una rededucción humana de cada prueba. La revisión semántica de
+correspondencia sigue siendo distinta de la auditoría del núcleo lógico.
+
+Los registros de integridad identifican el compilador, Mathlib y
+las revisiones fuente. También verifican 105 archivos fuente originales
+fijados y los distinguen de las adaptaciones locales activas. Se incluyen
+el registro de compilación, la auditoría de axiomas, el informe de integridad
+de fuentes y los enunciados terminales exactos.
+
+\subsection{Comprobaciones finitas y algebraicas}
+
+El desarrollo utilizó también comprobaciones finitas exactas para ejercitar
+la construcción de grafos y las identidades de holgura. El verificador
+archivado construye 16 anfitriones y verifica 2.106 pasos de aumento,
+incluidos 1.854 intercambios de aristas, junto con 69.744 identidades
+exactas de holgura. Comprueba además 117 casos de parámetros.
+Una reproducción durante la preparación del manuscrito reprodujo exactamente
+el informe archivado. Algunos intercambios crean aristas nuevas entre
+vértices del núcleo; las comprobaciones incluyen este comportamiento.
+
+Por separado, se usó Certo Math 0.41.0, commit \texttt{2058df1},
+esquema 5, para 28 modelos algebraicos y de optimización auxiliares.
+Las 28 reproducciones de certificados sin solver pasaron.
+Estos registros respaldan las obligaciones auxiliares especificadas y no
+constituyen hipótesis adicionales de las demostraciones Lean.
+
+Estas comprobaciones tienen un papel limitado y explícito. La enumeración
+finita comprueba las instancias indicadas y los registros Certo comprueban
+las obligaciones algebraicas declaradas. Los enunciados universales de
+grafos, argumentos asintóticos y teorema fuente de rango se establecen
+mediante las demostraciones y su formalización Lean.
+
+\subsection{Estructura del paquete}
+
+El paquete complementario sigue la estructura de cinco partes de
+la serie PSD del autor: manuscrito, validación, reproducibilidad, integridad
+y formalización. El manuscrito usa el mismo formato A4 de 11 puntos
+con Latin Modern. Sus figuras son diagramas vectoriales generados a partir
+de los fuentes TikZ suministrados.
+
+Los scripts de reproducibilidad recompilan el PDF con XeLaTeX y
+construyen el proyecto Lean en un espacio separado. El verificador
+del paquete comprueba inventario de archivos, hashes y presencia de
+etiquetas de enunciados del manuscrito; no reemplaza la auditoría del
+núcleo lógico ni la revisión de correspondencia semántica.
+El complemento registra las revisiones exactas de las fuentes, las
+instrucciones de reproducibilidad y la evidencia de ejecución independiente
+de este preprint.

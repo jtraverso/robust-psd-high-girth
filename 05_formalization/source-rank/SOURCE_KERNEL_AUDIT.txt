@@ -1,0 +1,65 @@
+PSDHighGirth.ShiftedMatching.shiftedPsdRank_attained (n : ℕ) {ρ : ℝ} (hρ : 0 ≤ ρ) :
+  PSDHighGirth.ShiftedMatching.HasPSDFactors (PSDHighGirth.ShiftedMatching.shiftedSlack ρ)
+    (PSDHighGirth.ShiftedMatching.shiftedPsdRank n ρ)
+PSDHighGirth.ShiftedMatching.rank_eq_smallRows {n : ℕ} (hn : Even n) (ρ : ℝ) :
+  PSDHighGirth.ShiftedMatching.shiftedPsdRank n ρ =
+    PSDHighGirth.ShiftedMatching.psdRankOf fun U M => PSDHighGirth.ShiftedMatching.shiftedSlack ρ (↑U) M
+PSDHighGirth.ShiftedMatching.endpoint_one_rank_le_square {n : ℕ} (hn : 2 ≤ n) :
+  PSDHighGirth.ShiftedMatching.shiftedPsdRank n 1 ≤ n * n
+PSDHighGirth.BinaryPSDSplitting.exists_supported_binary_split.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (A B R : Matrix ι ι ℝ) (hA : A.PosSemidef) (hB : B.PosSemidef)
+  (hR : PSDHighGirth.BinaryPSDSplitting.IsOrthogonalProjection R) (hRA : R * A = A) (hRB : R * B = B) :
+  ∃ P Q,
+    PSDHighGirth.BinaryPSDSplitting.IsOrthogonalProjection P ∧
+      PSDHighGirth.BinaryPSDSplitting.IsOrthogonalProjection Q ∧
+        P + Q = R ∧
+          P * Q = 0 ∧
+            R * P = P ∧
+              R * Q = Q ∧
+                PSDHighGirth.BinaryPSDSplitting.frobeniusSq (P * B * P) +
+                    PSDHighGirth.BinaryPSDSplitting.frobeniusSq (Q * A * Q) ≤
+                  (A * B).trace
+PSDHighGirth.PSDSplitting.exists_splitting_fintype.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {κ : Type u_2}
+  [Fintype κ] [DecidableEq κ] [Nonempty κ] (A : κ → Matrix ι ι ℝ) (hA : ∀ (i : κ), (A i).PosSemidef) :
+  ∃ P,
+    (∀ (i : κ), PSDHighGirth.BinaryPSDSplitting.IsOrthogonalProjection (P i)) ∧
+      ∑ i, P i = 1 ∧
+        (∀ (i j : κ), i ≠ j → P i * P j = 0) ∧
+          PSDHighGirth.PSDSplitting.misplaced A P ≤ 2 ^ (Fintype.card κ - 1) * PSDHighGirth.PSDSplitting.overlap A
+'PSDHighGirth.ShiftedMatching.rank_eq_smallRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ShiftedMatching.endpoint_one_rank_le_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.BinaryPSDSplitting.exists_supported_binary_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PSDHighGirth.PSDSplitting.exists_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.PSDSplitting.exists_splitting_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.BlockFourier.fourier_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.BlockFourier.centered_truncate_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.FiniteMatrixAverages.matrix_variance_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.GramPotential.exists_mean_gram_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.TaggedFourierGram.exists_tagged_gram_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.MatrixFourierSquares.projected_weightedGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ProductSquareSmoothing.exists_product_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ProductSquareSmoothing.exists_product_psd_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PSDHighGirth.ProductSquareSmoothing.exists_product_fourier_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PSDHighGirth.ProductCubeSmoothing.exists_cube_fourier_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.CubeMatrixTruncation.threshold_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.QuantifiedSquareApproximation.chosen_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PSDHighGirth.UniformSquareApproximation.exists_smoothed_pairing_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PSDHighGirth.ApproximationObstruction.scaled_error_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ApproximationObstruction.parity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PSDHighGirth.ShiftedRankSource.fixed_half_exponential :
+  ∃ β,
+    0 < β ∧ ∃ n₀, ∀ (n : ℕ), n₀ ≤ n → Even n → 2 ^ (β * ↑n) ≤ ↑(PSDHighGirth.ShiftedMatching.shiftedPsdRank n (1 / 2))
+'PSDHighGirth.ShiftedRankSource.no_small_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ShiftedRankSource.shifted_rank_gt_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ShiftedRankSource.exponential_shifted_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDHighGirth.ShiftedRankSource.fixed_half_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

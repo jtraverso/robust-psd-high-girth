@@ -1,0 +1,155 @@
+\section{Formalization and reproducibility}\label{sec:formalization}
+
+The companion formalization verifies the statements presented as proved in
+this manuscript. It includes the graph construction, the finite affine-test
+argument, the fixed-shift rank input, the parameter estimates, and the
+powered-image and degree-relaxation consequences. The correspondence file
+\path{02_validation/MANUSCRIPT-COVERAGE.md} records the Lean declarations
+supporting each numbered statement. This correspondence is reviewed
+separately from compilation: a proof of a Lean statement is useful here only
+when that statement has the intended mathematical meaning.
+
+\subsection{Source provenance and formal scope}
+
+The written source theorem and its exact complete-graph consequence are
+attributed to OpenAI~\cite{OpenAI2026Shifted}. The selected upstream
+formal scope establishes superpolynomial unshifted rank and exact-lift
+growth~\cite{OpenAI2026Scope}. The local companion additionally proves
+the exponential statement at shift \(1/2\); it does not treat the
+source theorem for every fixed positive shift.
+
+Appendix~\ref{app:source-proof} describes that local proof. Its critical
+steps construct the finite expanding incidence, actual matching and cut
+realization, positive functional on low-degree squares, and uniform
+approximation from arbitrary small PSD factors. None of these objects
+or estimates is assumed as an external research input. The direct
+exact-lift endpoint is exposed separately for
+Corollary~\ref{cor:exact-complete-pm}.
+
+\subsection{Definitions and terminal statements}
+
+The graph interface uses finite simple graphs. Cubicity means that every
+vertex has degree exactly three; connectivity is checked after every single
+vertex deletion; and the girth predicate excludes all shorter cycles.
+Matching polytopes are convex hulls of actual matching incidence vectors.
+An affine PSD lift is an affine image of an affine slice of the real PSD
+cone, with its order equal to the matrix dimension.
+
+The source theorem is also checked at the level of its ordinary matrix
+meaning. Besides the PSD-rank interface, the companion exposes a terminal
+statement quantifying directly over arbitrary real PSD row and column
+factors whose trace pairings equal
+\[
+|m\cap\delta(S)|-1+\frac12.
+\]
+It proves that their common order is exponential in the source order.
+Thus the required specialization of Theorem~\ref{thm:source} is proved
+inside the formal dependency chain. The general source theorem for other
+positive shifts is not needed.
+
+The central terminal statement has the literal error \(1/N\) and the
+literal exponent \(\sqrt{N/\log N}\). The other terminal statements expose
+both quantifier orders used in Theorems~\ref{thm:accuracy}
+and~\ref{thm:common}, as well as the faster family in
+Theorem~\ref{thm:fast-common}. Coordinate equivalences transfer these results to
+the intrinsic edge space and to the powered sparse PSD images.
+Table~\ref{tab:formal-map} identifies the principal modules; the full
+correspondence file includes the intermediate lemmas.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Principal mathematical interfaces in the companion. Module names
+are relative to the \texttt{PSDHighGirth} namespace.}\label{tab:formal-map}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.49\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Mathematical result & Principal module or group\\
+\midrule
+Fixed-shift exponential rank & \texttt{ShiftedRankSource},
+\texttt{ManuscriptSource}\\
+Exact complete-graph consequence & \texttt{ExactPerfectMatching}\\
+Selector and additive completion & \texttt{Graph/} construction modules,
+including \texttt{AdditiveCompletion}\\
+Affine tests and exact error budget & \texttt{AffineLiftTransfer},
+\texttt{RobustTransfer}\\
+Prescribed and common accuracy families & \texttt{MainTheoremA},
+\texttt{MainTheoremB}, \texttt{ManuscriptCentral}\\
+Fixed girth and faster common family & \texttt{FixedGirth},
+\texttt{FastCommonFamily}, \texttt{FastCommonGrowth}\\
+Powered images and coarser LP relaxation & \texttt{PaperTheorems},
+\texttt{DegreeRelaxation}, \texttt{FastCommonConsequences}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Kernel audit and pinned sources}
+
+The packaged project uses Lean 4.35.0-rc3 and Mathlib revision
+\texttt{c55e6e78}. The current aggregate contains 150 project modules and
+23 active local dependency modules. A clean aggregate build completed 3,829 jobs. The transitive axiom
+audit checked 3,337 declarations, including 2,736 theorem declarations,
+with private and generated declarations included. Such counts measure the
+checked development, not independent mathematical results. The execution
+receipt records the commands, compiler identity, and log hashes.
+
+The only axioms in the audited dependency closure are
+\[
+\texttt{propext},\qquad
+\texttt{Classical.choice},\qquad
+\texttt{Quot.sound}.
+\]
+The audit rejects unsafe declarations and additional axioms, including
+unproved placeholders. No external research theorem is introduced as
+an axiom. The fixed-shift source proof and the Paper II connection retain
+their mathematical attribution even though the required results are
+proved within the checked development.
+
+An independent execution on a GitHub-hosted runner rebuilt the complete
+project from its pinned sources, without reusing project build objects.
+It downloaded the pinned Mathlib cache and reproduced the 3,829-job build
+and the complete axiom audit; the audit output matches the archived
+output byte for byte. This is a reproduction in a different execution
+environment, not a separate kernel implementation or a human rederivation
+of every proof. The semantic correspondence review remains distinct from
+the kernel audit.
+
+The integrity records identify the compiler, Mathlib, and the upstream
+source revisions. They also verify 105 pinned original source files and
+distinguish them from the active local adaptations. The build log, axiom
+audit, source-integrity report, and exact terminal statements are included
+in the package.
+
+\subsection{Finite and algebraic checks}
+
+The development also used exact finite checks to exercise the graph
+construction and the slack identities. The archived graph checker
+constructs 16 hosts and verifies 2,106 augmentation steps, including
+1,854 edge exchanges, together with 69,744 exact slack identities.
+It also checks 117 parameter cases. A replay during manuscript preparation
+reproduced the archived report exactly. Some exchanges create new edges
+between core vertices; the checks include this behavior.
+
+Separately, Certo Math 0.41.0, commit \texttt{2058df1}, schema 5, was used
+for 28 auxiliary algebraic and optimization models. All 28 associated
+solver-free certificate replays passed. These records support the specified auxiliary obligations and do not
+constitute additional premises of the Lean proofs.
+
+These checks have a limited and explicit role. Finite enumeration checks
+the listed instances, while the Certo records check their stated
+algebraic obligations. The universal graph statements, asymptotic
+arguments, and source-rank theorem are established by the proofs and
+their Lean formalization.
+
+\subsection{Package layout}
+
+The companion package follows the five-part layout of the author's
+PSD series: manuscript, validation, reproducibility, integrity, and
+formalization. The manuscript uses the same A4, 11-point Latin Modern
+layout. Its figures are vector diagrams generated from the supplied
+TikZ sources.
+
+The reproducibility scripts rebuild the PDF with XeLaTeX and construct
+the Lean project in a separate workspace. The package verifier checks
+the file inventory, hashes, and presence of manuscript claim labels;
+it does not replace the kernel audit or the semantic correspondence
+review. The companion records the exact source revisions, reproducibility
+instructions, and independent execution evidence for this preprint.

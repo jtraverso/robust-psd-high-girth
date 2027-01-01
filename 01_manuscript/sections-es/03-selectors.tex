@@ -1,0 +1,142 @@
+\section{Selectores mediante caminos impares}\label{sec:selectors}
+
+Sustituir un vértice por un camino impar con puertos de una sola clase de
+paridad es una reducción clásica de emparejamientos. Bampis, Giannakos,
+Karzanov, Manoussakis y Milis~\cite[Sección 1, paso T2]{BampisEtAl2000}
+usan esa sustitución para reducir grado. Demaine, Karntikoon y
+Pitimanaaree~\cite[Sección 3.3]{DemaineKarntikoonPitimanaaree2023}
+dan una versión espaciada con extensión única de emparejamientos perfectos.
+La construcción siguiente usa el mismo mecanismo de paridad con espaciado
+variable para controlar la cintura.
+
+Fijemos un entero par \(n\ge4\) y un entero \(t\ge1\).
+Se sustituye cada vértice \(i\) de \(K_n\) por un camino \(P_i\) de orden impar
+\begin{equation}\label{eq:selector-order}
+L=2t(n-2)+1.
+\end{equation}
+Se numeran sus vértices de \(1\) a \(L\). Los puertos son
+\[
+1,\ 1+2t,\ 1+4t,\ \ldots,\ 1+2t(n-2).
+\]
+Se asignan biyectivamente estos \(n-1\) puertos a los otros vértices de \(K_n\).
+Para cada arista base \(ij\), se une el puerto de \(P_i\) asignado a \(j\)
+con el puerto de \(P_j\) asignado a \(i\). Estas aristas se llaman externas,
+y las aristas de los caminos, internas. Sea \(G_{n,t}\) el núcleo resultante.
+
+\begin{figure}[htbp]
+\centering
+\input{figures-es/selector.tex}
+\caption{\small\itshape Un selector para \(n=4\), \(t=2\) y \(L=9\).
+Los tres puertos están en las posiciones \(1,5,9\).
+Si se elige la arista externa de emparejamiento del puerto \(5\), los dos
+caminos pares restantes tienen los emparejamientos internos únicos
+mostrados en azul. Las aristas grises finas permanecen en el grafo;
+las externas punteadas no se eligen.}\label{fig:selector}
+\end{figure}
+
+\begin{lemma}[Geometría del núcleo y emparejamientos perfectos]\label{lem:selector}
+El grafo \(G_{n,t}\) es simple y 2-conexo, tiene grados dos o tres y satisface
+\begin{equation}\label{eq:core-data}
+|V(G_{n,t})|=nL,\qquad
+\girth(G_{n,t})\ge6t+3.
+\end{equation}
+Sus emparejamientos perfectos están en biyección con los de \(K_n\)
+al retener las aristas externas. Cada emparejamiento perfecto base tiene
+exactamente una extensión.
+El número de vértices de grado dos es
+\begin{equation}\label{eq:deficit-data}
+d=nL-n(n-3),
+\qquad
+2d-nL=n\bigl(2(t-1)(n-2)+3\bigr)>0.
+\end{equation}
+En particular, \(nL\) y \(d\) son pares y \(d\ge2\).
+\end{lemma}
+
+\begin{proof}
+Cada puerto extremo tiene un vecino del camino y uno externo.
+Cada puerto interno tiene dos vecinos del camino y uno externo.
+Cada vértice que no es puerto tiene dos vecinos del camino. Hay, por tanto,
+\(n-3\) vértices de grado tres en cada selector, lo que demuestra el conteo
+y \eqref{eq:deficit-data}. La paridad y la cota inferior se deducen de
+que \(n\) es par.
+
+Elimínese un vértice de un selector. Los otros selectores permanecen
+conectados mediante el grafo completo sobre sus vértices base.
+Cada componente restante no vacía del selector afectado contiene un
+puerto extremo original y, por tanto, una arista externa a un selector
+intacto. El grafo tras la eliminación es conexo.
+
+Un ciclo no puede estar contenido en un selector, pues este es un camino.
+Usa al menos tres aristas externas: una no permite regresar al selector
+inicial, y dos exigirían dos aristas externas distintas entre el mismo par
+de selectores. Entre aristas externas sucesivas, un ciclo recorre dos
+puertos distintos de un selector, a distancia al menos \(2t\).
+Su longitud es, en consecuencia, al menos \(3(2t+1)\).
+
+Todo vértice de posición par del selector tiene solo vecinos internos,
+todos en posiciones impares. En un emparejamiento perfecto, todos los
+vértices pares deben emparejarse internamente. Hay un vértice impar más
+que pares. Exactamente un vértice impar se empareja externamente.
+Las aristas externas forman entonces un emparejamiento perfecto de \(K_n\).
+Recíprocamente, el puerto externo elegido deja dos caminos pares,
+cada uno con su emparejamiento perfecto único.
+\end{proof}
+
+\begin{corollary}[Correspondencia afín]\label{cor:core-affine}
+La proyección sobre las aristas externas es un isomorfismo afín
+\[
+\PM(G_{n,t})\cong\PM(K_n).
+\]
+\end{corollary}
+
+\begin{proof}
+La inversa sobre los vértices de emparejamiento perfecto es afín en las
+coordenadas de arista base. Para verlo explícitamente, sea \(z_k\) la suma
+de las coordenadas externas en puertos de posiciones a lo sumo \(k\), para
+una arista de camino \(k(k+1)\). Su coordenada interna es \(1-z_k\) si
+\(k\) es impar y \(z_k\) si \(k\) es par. En un emparejamiento perfecto,
+\(z_k\) indica si el puerto seleccionado está en \(k\) o a su izquierda.
+Estas fórmulas extienden afínmente la inversa a la envolvente convexa.
+Ambas composiciones son la identidad sobre los emparejamientos perfectos
+generadores y, por tanto, en los dos politopos.
+\end{proof}
+
+Para cintura objetivo entera \(g\ge4\), se usa el menor espaciado permitido
+por la estimación \eqref{eq:core-data}:
+\begin{equation}\label{eq:spacing}
+t(g)=\max\left\{1,\left\lceil\frac{g-3}{6}\right\rceil\right\}.
+\end{equation}
+En adelante, sea
+\begin{equation}\label{eq:core-order}
+L(g)=2t(g)(n-2)+1,\qquad N_0(g)=nL(g).
+\end{equation}
+Se omite la dependencia de \(n\) cuando está fijado.
+
+\begin{lemma}[Cotas del tamaño del selector]\label{lem:selector-size}
+Para \(g\ge4\) y \(n\ge4\),
+\[
+\frac g9\le t(g)\le\frac g4,
+\qquad
+\boxed{\frac{n^2g}{9}\le N_0(g)\le\frac{n^2g}{2}.}
+\]
+Las funciones \(t(g)\) y \(N_0(g)\) son no decrecientes.
+\end{lemma}
+
+\begin{proof}
+La condición de espaciado da \(g\le6t+3\le9t\).
+Para \(g\ge4\) entero,
+\[
+t(g)=\left\lfloor\frac{g+2}{6}\right\rfloor
+\le\frac{g+2}{6}\le\frac g4.
+\]
+Como \(n-2\ge n/2\),
+\[
+N_0=n\bigl(2t(n-2)+1\bigr)\ge n^2t\ge n^2g/9.
+\]
+Para la cota superior,
+\[
+N_0\le n\bigl((g/2)(n-2)+1\bigr)
+=n^2g/2-n(g-1)\le n^2g/2.
+\]
+La monotonía se sigue directamente de \eqref{eq:spacing}.
+\end{proof}

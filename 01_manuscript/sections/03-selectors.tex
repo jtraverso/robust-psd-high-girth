@@ -1,0 +1,139 @@
+\section{Odd-path selectors}\label{sec:selectors}
+
+Replacing a vertex by an odd path with ports on one parity class is a
+classical matching reduction. Bampis, Giannakos, Karzanov, Manoussakis, and
+Milis~\cite[Section 1, Step T2]{BampisEtAl2000} use such a path replacement
+to reduce degree. Demaine, Karntikoon, and
+Pitimanaaree~\cite[Section 3.3]{DemaineKarntikoonPitimanaaree2023} give a
+spaced version with unique perfect-matching extension. The construction
+below uses the same parity mechanism, with variable spacing to control
+girth.
+
+Fix an even integer \(n\ge4\) and an integer \(t\ge1\). Replace each vertex
+\(i\) of \(K_n\) by a path \(P_i\) of odd order
+\begin{equation}\label{eq:selector-order}
+L=2t(n-2)+1.
+\end{equation}
+Number the path vertices from \(1\) to \(L\). The ports are
+\[
+1,\ 1+2t,\ 1+4t,\ \ldots,\ 1+2t(n-2).
+\]
+Assign these \(n-1\) ports bijectively to the other vertices of \(K_n\).
+For each base edge \(ij\), join the port of \(P_i\) assigned to \(j\) to the
+port of \(P_j\) assigned to \(i\). Call these edges external, and call
+the path edges internal. Write \(G_{n,t}\) for the resulting core.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/selector.tex}
+\caption{\small\itshape A selector for \(n=4\), \(t=2\), and \(L=9\).
+The three ports are at positions \(1,5,9\). If the external matching edge
+at port \(5\) is chosen, the two remaining even paths have the unique
+internal matchings shown in blue. Thin gray edges remain in the graph;
+dashed external edges are not chosen.}\label{fig:selector}
+\end{figure}
+
+\begin{lemma}[Core geometry and perfect matchings]\label{lem:selector}
+The graph \(G_{n,t}\) is simple and 2-connected, has degrees two or three,
+and satisfies
+\begin{equation}\label{eq:core-data}
+|V(G_{n,t})|=nL,\qquad
+\girth(G_{n,t})\ge6t+3.
+\end{equation}
+Its perfect matchings are in bijection with those of \(K_n\), by retaining
+the external edges. Each base perfect matching has exactly one extension.
+The number of degree-two vertices is
+\begin{equation}\label{eq:deficit-data}
+d=nL-n(n-3),
+\qquad
+2d-nL=n\bigl(2(t-1)(n-2)+3\bigr)>0.
+\end{equation}
+In particular, \(nL\) and \(d\) are even, and \(d\ge2\).
+\end{lemma}
+
+\begin{proof}
+Every endpoint port has one path neighbor and one external neighbor.
+Every internal port has two path neighbors and one external neighbor.
+Every nonport has two path neighbors. Thus there are \(n-3\) degree-three
+vertices in each selector, proving the degree count and
+\eqref{eq:deficit-data}. The displayed parity and lower bound follow
+because \(n\) is even.
+
+Delete a vertex from one selector. All the other selectors remain
+connected through the complete graph on their base vertices. Each
+nonempty remaining piece of the affected selector contains an original
+endpoint port and hence has an external edge to an intact selector.
+The graph after deletion is therefore connected.
+
+A cycle cannot be contained in a selector, since a selector is a path.
+It uses at least three external edges: one cannot return to its starting
+selector, and two would require two distinct external edges between the
+same pair of selectors. Between successive external edges, a cycle
+traverses two distinct ports in a selector, at distance at least \(2t\).
+Its length is consequently at least \(3(2t+1)\).
+
+Every even-positioned vertex of a selector has only internal neighbors,
+all at odd positions. In a perfect matching, all even-positioned vertices
+must therefore be matched internally. There is one more odd-positioned
+vertex than even-positioned vertices. Exactly one odd-positioned vertex
+is matched externally. Hence the external edges form a perfect matching
+of \(K_n\). Conversely, a chosen external port leaves two even paths,
+each with its unique perfect matching.
+\end{proof}
+
+\begin{corollary}[Affine correspondence]\label{cor:core-affine}
+Projection to the external edges is an affine isomorphism
+\[
+\PM(G_{n,t})\cong\PM(K_n).
+\]
+\end{corollary}
+
+\begin{proof}
+The inverse on perfect-matching vertices is affine in the base edge
+coordinates. To see this explicitly, for a path edge \(k(k+1)\) let
+\(z_k\) be the sum of the external coordinates at ports in positions at
+most \(k\). Its internal coordinate is \(1-z_k\) when \(k\) is odd, and
+\(z_k\) when \(k\) is even. On a perfect matching, \(z_k\) indicates whether
+the selected port lies at or to the left of \(k\). These formulas extend
+the inverse affinely to the convex hull. The two compositions are the
+identity on the generating perfect matchings and hence on both polytopes.
+\end{proof}
+
+For an integer target girth \(g\ge4\), use the smallest spacing allowed by
+the estimate in \eqref{eq:core-data}:
+\begin{equation}\label{eq:spacing}
+t(g)=\max\left\{1,\left\lceil\frac{g-3}{6}\right\rceil\right\}.
+\end{equation}
+From now on, write
+\begin{equation}\label{eq:core-order}
+L(g)=2t(g)(n-2)+1,\qquad N_0(g)=nL(g).
+\end{equation}
+The dependence on \(n\) is suppressed when it is fixed.
+
+\begin{lemma}[Selector size bounds]\label{lem:selector-size}
+For \(g\ge4\) and \(n\ge4\),
+\[
+\frac g9\le t(g)\le\frac g4,
+\qquad
+\boxed{\frac{n^2g}{9}\le N_0(g)\le\frac{n^2g}{2}.}
+\]
+The functions \(t(g)\) and \(N_0(g)\) are nondecreasing.
+\end{lemma}
+
+\begin{proof}
+The spacing condition gives \(g\le6t+3\le9t\). For integral \(g\ge4\),
+\[
+t(g)=\left\lfloor\frac{g+2}{6}\right\rfloor
+\le\frac{g+2}{6}\le\frac g4.
+\]
+Since \(n-2\ge n/2\),
+\[
+N_0=n\bigl(2t(n-2)+1\bigr)\ge n^2t\ge n^2g/9.
+\]
+For the upper estimate,
+\[
+N_0\le n\bigl((g/2)(n-2)+1\bigr)
+=n^2g/2-n(g-1)\le n^2g/2.
+\]
+Monotonicity follows directly from \eqref{eq:spacing}.
+\end{proof}

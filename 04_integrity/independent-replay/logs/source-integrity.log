@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Pinned source bytes and import closure; kernel axioms checked separately.",
+  "original_openai_files_verified": 80,
+  "original_paperii_files_verified": 25,
+  "project_modules": 150,
+  "compatibility_modules": {
+    "upstream-compat": 11,
+    "paperii-compat": 12
+  },
+  "active_lean_files": 173,
+  "aggregate_sha256": "778137aa56a65982cc6db0d6aaffaa229ac1d4caf6368a912ca50262b5ad483f",
+  "axiom_audit_sha256": "f6350c770b854ba865158514bdf6fe7ed86036be1c98bf1811d2c859c462c341"
+}

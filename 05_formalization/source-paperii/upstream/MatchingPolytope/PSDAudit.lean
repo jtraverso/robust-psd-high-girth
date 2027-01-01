@@ -1,0 +1,86 @@
+module
+
+public import MatchingPolytope.PSDAdaptiveBound
+public import MatchingPolytope.PSDBlossomRank
+public import MatchingPolytope.PSDClassification
+public import MatchingPolytope.PSDStarSufficiency
+public import MatchingPolytope.PSDStarClassification
+public import MatchingPolytope.PSDDegreeOne
+
+#print axioms PSDEdmonds.square_le_positive_indicator
+#print axioms PSDEdmonds.square_le_negative_indicator
+#print axioms PSDEdmonds.moment_square_bound
+#print axioms PSDEdmonds.trace_pow_eq_sum_eigenvalues
+#print axioms PSDEdmonds.eigenvalue_ge_neg_one
+#print axioms PSDEdmonds.trace_square_bound
+#print axioms PSDEdmonds.trace_cube_zero_of_triple_zero
+#print axioms PSDEdmonds.trace_square_eq_entry_square
+#print axioms PSDEdmonds.entry_square_bound
+#print axioms PSDEdmonds.row_square_bound
+#print axioms PSDEdmonds.principal_entry_square_bound
+#print axioms PSDEdmonds.supported_triple_zero
+#print axioms PSDEdmonds.edgeSquare_pair
+#print axioms PSDEdmonds.edgeSquare_nonneg
+#print axioms PSDEdmonds.row_eq_inner_cut
+#print axioms PSDEdmonds.row_eq_cut
+#print axioms PSDEdmonds.double_inner_edges
+#print axioms PSDEdmonds.squares_mem_matchingPolytope
+#print axioms PSDEdmonds.convex_psdSquares_subset
+#print axioms PSDEdmonds.psd_one_add_of_row_sum_le_one
+#print axioms PSDEdmonds.matchingVectors_subset_psdSquares
+#print axioms PSDEdmonds.psdSquares_convexHull_eq_matchingPolytope
+#print axioms PSDEdmonds.triangle_binary_witness
+#print axioms PSDEdmonds.triangle_obstruction
+#print axioms PSDEdmonds.psdSquares_convexHull_eq_iff
+#print axioms PSDEdmonds.weightValue_smul_add
+#print axioms PSDEdmonds.matching_optimizer_is_psd_optimizer
+#print axioms PSDEdmonds.matchingVectors_finite
+#print axioms PSDEdmonds.exists_common_weighted_optimizer
+#print axioms PSDEdmonds.matchingPolytope_downward
+#print axioms PSDEdmonds.matchingPolytope_coordinate_le_one
+#print axioms PSDEdmonds.matchingVectors_binary
+#print axioms PSDEdmonds.square_rpow_eq_abs_rpow
+#print axioms PSDEdmonds.binary_fixed_by_power
+#print axioms PSDEdmonds.matchingVectors_subset_powerVectors
+#print axioms PSDEdmonds.powerVectors_subset_matchingPolytope
+#print axioms PSDEdmonds.power_convexHull_eq_matchingPolytope
+#print axioms PSDEdmonds.power_convexHull_eq_iff
+#print axioms PSDEdmonds.half_power_mass_gt_one
+#print axioms PSDEdmonds.twoLeafStar_noTriangle
+#print axioms PSDEdmonds.twoLeafStar_power_obstruction
+#print axioms PSDEdmonds.power_threshold_uniform
+#print axioms PSDEdmonds.trace_square_eq_twice_edge_square
+#print axioms PSDEdmonds.sum_incidence_eq_card
+#print axioms PSDEdmonds.exists_matching_trace_optimizer
+
+#print axioms PSDEdmonds.positiveCount_cast
+#print axioms PSDEdmonds.negativeCount_cast
+#print axioms PSDEdmonds.moment_square_bound_inertia
+#print axioms PSDEdmonds.positive_slack_zero_iff
+#print axioms PSDEdmonds.negative_slack_zero_iff
+#print axioms PSDEdmonds.moment_square_eq_inertia_iff
+
+-- Structural extensions
+#print axioms PSDEdmonds.odd_moment_saturation
+#print axioms PSDEdmonds.cube_eq_self_of_trinary_spectrum
+#print axioms PSDEdmonds.saturated_blossom_cube_eq
+#print axioms PSDEdmonds.all_edges_matchingVector_of_degree_le_one
+#print axioms PSDEdmonds.embedded_two_leaf_power_obstruction
+#print axioms PSDEdmonds.power_convexHull_eq_iff_degree
+#print axioms PSDEdmonds.power_convexHull_classification
+
+#print axioms PSDEdmonds.noTriangle_of_leaf_endpoint
+#print axioms PSDEdmonds.psd_one_add_of_leaf_endpoint
+#print axioms PSDEdmonds.psdSquares_eq_of_leaf_endpoint
+#print axioms PSDEdmonds.saturated_row_mulVec
+#print axioms PSDEdmonds.embedded_three_edge_path_obstruction
+
+#print axioms PSDEdmonds.leaf_endpoint_of_psdSquares_eq
+#print axioms PSDEdmonds.psdSquares_eq_iff_leaf_endpoint
+#print axioms PSDEdmonds.blossom_saturation_iff_spectrum
+#print axioms PSDEdmonds.matchingPolytope_eq_unitCube_of_degree_le_one
+#print axioms PSDEdmonds.powerVectors_eq_unitCube_of_degree_le_one
+#print axioms PSDEdmonds.rank_one_add_of_trinary_spectrum
+#print axioms PSDEdmonds.saturated_blossom_shifted_rank
+#print axioms PSDEdmonds.sum_abs_eq_twice_edge_abs
+#print axioms PSDEdmonds.exists_matching_entrywise_bound

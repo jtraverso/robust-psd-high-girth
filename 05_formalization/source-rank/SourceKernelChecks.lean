@@ -1,0 +1,37 @@
+import PSDHighGirth.ShiftedMatchingModel
+import PSDHighGirth.PSDSplitting
+import PSDHighGirth.ApproximationObstruction
+import PSDHighGirth.ShiftedRankSource
+
+#check PSDHighGirth.ShiftedMatching.shiftedPsdRank_attained
+#check PSDHighGirth.ShiftedMatching.rank_eq_smallRows
+#check PSDHighGirth.ShiftedMatching.endpoint_one_rank_le_square
+#check PSDHighGirth.BinaryPSDSplitting.exists_supported_binary_split
+#check PSDHighGirth.PSDSplitting.exists_splitting_fintype
+
+#print axioms PSDHighGirth.ShiftedMatching.rank_eq_smallRows
+#print axioms PSDHighGirth.ShiftedMatching.endpoint_one_rank_le_square
+#print axioms PSDHighGirth.BinaryPSDSplitting.exists_supported_binary_split
+#print axioms PSDHighGirth.PSDSplitting.exists_splitting
+#print axioms PSDHighGirth.PSDSplitting.exists_splitting_fintype
+
+#print axioms PSDHighGirth.BlockFourier.fourier_inversion
+#print axioms PSDHighGirth.BlockFourier.centered_truncate_degree
+#print axioms PSDHighGirth.FiniteMatrixAverages.matrix_variance_of_scalar
+#print axioms PSDHighGirth.GramPotential.exists_mean_gram_split
+#print axioms PSDHighGirth.TaggedFourierGram.exists_tagged_gram_split
+#print axioms PSDHighGirth.MatrixFourierSquares.projected_weightedGram
+#print axioms PSDHighGirth.ProductSquareSmoothing.exists_product_squares
+#print axioms PSDHighGirth.ProductSquareSmoothing.exists_product_psd_squares
+#print axioms PSDHighGirth.ProductSquareSmoothing.exists_product_fourier_mass
+#print axioms PSDHighGirth.ProductCubeSmoothing.exists_cube_fourier_mass
+#print axioms PSDHighGirth.CubeMatrixTruncation.threshold_tail_le
+#print axioms PSDHighGirth.QuantifiedSquareApproximation.chosen_tail_bound
+#print axioms PSDHighGirth.UniformSquareApproximation.exists_smoothed_pairing_approximation
+#print axioms PSDHighGirth.ApproximationObstruction.scaled_error_lt_half
+#print axioms PSDHighGirth.ApproximationObstruction.parity_obstruction
+#check PSDHighGirth.ShiftedRankSource.fixed_half_exponential
+#print axioms PSDHighGirth.ShiftedRankSource.no_small_factors
+#print axioms PSDHighGirth.ShiftedRankSource.shifted_rank_gt_power
+#print axioms PSDHighGirth.ShiftedRankSource.exponential_shifted_rank
+#print axioms PSDHighGirth.ShiftedRankSource.fixed_half_exponential

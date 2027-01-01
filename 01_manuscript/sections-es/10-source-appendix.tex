@@ -1,0 +1,154 @@
+\appendix
+\section{La prueba fuente interna con desplazamiento un medio}\label{app:source-proof}
+
+El enunciado de desplazamiento fijo es la entrada fuente más fuerte
+del artículo. Este apéndice registra la estructura y la contradicción
+cuantitativa de su prueba formal local. El enunciado matemático conserva
+la atribución a \cite{OpenAI2026Shifted}. La prueba local sigue la estrategia
+de obstrucción de paridad, realización de emparejamientos y suavizado
+de cuadrados de Fourier del manuscrito fuente, especializada al
+desplazamiento \(1/2\), con construcciones finitas explícitas y estimaciones
+comprobadas en Lean. El alcance seleccionado de la fuente se describe
+por separado en \cite{OpenAI2026Scope}. El complemento proporciona
+los lemas finitos de canales, matrices e incidencias que se usan abajo.
+Esta formalización no afirma un resultado para todos los desplazamientos
+positivos.
+
+\subsection{Una disposición finita fija}
+
+Sea \(A_n=A_n(1/2)\). El argumento fija primero constantes independientes
+del orden fuente par \(n\):
+\[
+\ell=2^{99},\qquad
+\omega=(64\ell^4)^{1000},\qquad
+\theta=(\ell\omega^2 2^{\ell-1})^{-1}.
+\]
+Un resultado demostrado de existencia de canales proporciona un radio
+finito \(R\ge100\) para este \(\theta\) positivo.
+Sea \(\kappa=4R+100\), y defínanse
+\[
+T=2\left\lfloor\frac{n}{2\kappa}\right\rfloor,
+\qquad u=\frac{n\bmod 2\kappa}{2}.
+\]
+Hay \(T\) celdas y \(2u\) vértices restantes, con
+\(\kappa T+2u=n\). El tamaño \(\kappa\) de celda es fijo y finito.
+Un umbral suficiente es
+\[
+n\ge2\kappa\max\{1000,12(\kappa+1)+2\}.
+\]
+Este garantiza
+\[
+T\ge1000,\quad T\ge12(\kappa+1)+2,\quad
+n+1\le(\kappa+1)(T+2),\quad T\ge\frac{n}{2\kappa}.
+\]
+La prueba necesita la existencia de este radio finito; no calcula
+un valor numérico útil de la constante exponencial.
+
+\subsection{De la holgura de emparejamientos a una función de paridad}
+
+Supóngase que \(A_n\) tiene factores PSD reales de orden \(s\le2^T\).
+La normalización por determinante preserva sus parejas y da factores
+de fila y columna con
+\[
+\tr P_S\le n+1,\qquad \tr Q_m\le s.
+\]
+Este paso no supone simetría ni rango uno.
+
+La prueba construye una incidencia bipartita expansora de grado \(100\)
+sobre las \(T\) celdas a partir de \(100\) permutaciones. Se retienen por
+separado las incidencias, incluidas las paralelas.
+Todo subconjunto de celdas \(W\) satisface
+\[
+|\delta(W)|\ge\min\{|W|,T-|W|\}.
+\]
+Se asignan cargas booleanas de paridad total impar.
+Cada celda tiene \(99\) bits libres de puerto, y el bit restante queda
+determinado por su carga. Una asignación \(y\in(\{0,1\}^{99})^T\)
+tiene un número \(d(y)\) de aristas de incidencia inconsistentes.
+La paridad total impar implica \(d(y)\ge1\).
+
+Canales locales concretos convierten estas asignaciones en cortes
+impares efectivos de vértices y emparejamientos perfectos del grafo
+completo sobre la disposición. Se emparejan los vértices restantes.
+En el soporte del canal, el número de aristas de emparejamiento que
+cruzan es exactamente \(d(y)\). Por tanto, la pareja de factores promediada
+es, para todo parámetro de canal, la misma función
+\[
+f(y)=d(y)-\tfrac12,\qquad \tfrac12\le f(y)\le n.
+\]
+Esta identidad exacta conecta la construcción de paridad con la matriz
+ordinaria de emparejamientos del Teorema~\ref{thm:source}.
+
+\subsection{Un funcional positivo sobre cuadrados de grado bajo}
+
+Sea \(D_*=\lfloor T/1000\rfloor\). El grado por bloques de un carácter
+de Fourier es el número de celdas de las que depende. La incidencia
+expansora y la carga impar determinan un funcional lineal \(\Phi\)
+sobre todas las funciones reales del cubo de asignaciones con
+\[
+\Phi(1)=1,\qquad
+\Phi(h^2)\ge0\ \ (\deg_{\mathrm{block}}h\le D_*),
+\qquad \Phi(f)=-\tfrac12,
+\]
+y
+\[
+|\Phi(h)|\le\ell^T\|h\|_\infty.
+\]
+Para un carácter de Fourier, el peso es cero salvo que su patrón de
+incidencias sea un corte y su grado por bloques sea a lo sumo \(2D_*\).
+En otro caso, el peso es el producto de los signos de carga en el
+lado pequeño de ese corte. La expansión identifica ese lado en el rango
+usado por la construcción.
+
+La matriz de momentos está indexada por patrones de Fourier de grado
+por bloques a lo sumo \(D_*\). Cada patrón usa a lo sumo \(99D_*\)
+aristas de incidencia. La desigualdad \(6\cdot99D_*<T\) da consistencia
+entre los tres lados pequeños de corte en un triángulo de la matriz
+de momentos. Cada bloque no nulo de clase lateral de cortes es,
+en consecuencia, una matriz de Gram de signos de rango uno, que prueba
+la positividad sobre los cuadrados requeridos. Cada desacuerdo de
+incidencia completado tiene valor funcional cero; por ello
+\(\Phi(f)=-1/2\).
+No hay contradicción con \(f\ge1/2\): el funcional es positivo solo
+sobre los cuadrados de grado bajo especificados.
+
+\subsection{Suavizado, truncación y contradicción}
+
+Los canales locales tienen las marginales uniformes requeridas y
+varianza escalar a lo sumo \(\theta\). La elección de constantes da
+\[
+\ell\omega^2 2^{\ell-1}\theta=1.
+\]
+En particular, se satisface la cota no estricta requerida por el lema
+de suavizado. El argumento de suavizado de cuadrados matriciales
+selecciona un parámetro de canal y da una representación por cuadrados
+de Fourier de los factores suavizados. Emparejar con los factores PSD
+de columna y truncar los términos de grado por bloques superior a
+\(D_*\) produce un número finito de funciones reales \(g_i\), cada una
+de grado a lo sumo \(D_*\), tales que
+\[
+\left\|f-\sum_i g_i^2\right\|_\infty
+\le 2B\delta+B\delta^2,
+\qquad B=n+1,\quad\delta=(4\ell)^{-T}.
+\]
+La estimación usa la cota supuesta \(s\le2^T\), las trazas normalizadas
+y la realización exacta de emparejamientos. El gran peso de Fourier
+\(\omega\) controla los términos descartados; una estimación de energía
+de la cola y Cauchy--Schwarz dan el error uniforme mostrado.
+
+Aplicar \(\Phi\) a ese error da
+\[
+\left|\Phi\!\left(f-\sum_i g_i^2\right)\right|
+\le \ell^T(2B\delta+B\delta^2)
+\le3(\kappa+1)(T+2)4^{-T}<\tfrac12.
+\]
+La última desigualdad se deduce de \(T\ge12(\kappa+1)+2\).
+Pero \(\Phi(f)=-1/2\) y \(\Phi(\sum_i g_i^2)\ge0\), una
+contradicción. Por ello no hay factorización PSD de orden a lo sumo \(2^T\).
+Como \(T\ge n/(2\kappa)\), esto demuestra una cota exponencial
+con la constante absoluta \(\beta=1/(2\kappa)>0\).
+
+La revisión de la cadena fuente del complemento registra el mapa
+módulo por módulo, los enunciados terminales exactos y los límites de
+la revisión semántica:
+\path{02_validation/SOURCE-CHAIN-REVIEW.md}.

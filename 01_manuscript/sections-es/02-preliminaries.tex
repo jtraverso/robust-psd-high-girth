@@ -1,0 +1,107 @@
+\section{Politopos de emparejamientos y levantamientos PSD afines}\label{sec:preliminaries}
+
+Todos los grafos son finitos, simples y no dirigidos. Para \(G=(V,E)\) y
+\(U\subseteq V\), denotamos por \(E_G[U]\) las aristas con ambos extremos
+en \(U\), y por \(\delta_G(U)\) las que tienen exactamente un extremo en
+\(U\). Para \(x\in\R^E\) y \(F\subseteq E\), sea \(x(F)=\sum_{e\in F}x_e\).
+Un emparejamiento perfecto cubre todo vértice. Su politopo es
+\[
+\PM(G)=\conv\{\chi^m:m\text{ es un emparejamiento perfecto de }G\}.
+\]
+El politopo completo de emparejamientos \(\MM(G)\) incluye el emparejamiento
+vacío. La cintura de un grafo acíclico se toma igual a infinito.
+
+Sea \(\mathbb S^q\) el espacio de matrices reales simétricas \(q\times q\)
+y \(\Splus^q\) su cono semidefinido positivo. Un \emph{levantamiento PSD afín
+de orden \(q\)} de \(K\subseteq\R^d\) es una representación
+\begin{equation}\label{eq:affine-lift}
+K=\pi(\mathcal L\cap\Splus^q),
+\end{equation}
+donde \(\mathcal L\subseteq\mathbb S^q\) es afín y
+\(\pi:\mathbb S^q\to\R^d\) es afín. La complejidad
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\) es el menor \(q\) posible,
+o infinito si no existe levantamiento finito. Mide el orden matricial,
+no el número de entradas escalares. Varios bloques PSD se pueden combinar
+en una matriz diagonal por bloques, de orden igual a la suma de sus órdenes.
+
+No se impone condición de propiedad ni de factibilidad estricta en
+\eqref{eq:affine-lift}. El conjunto \(K\) no necesita ser poliédrico ni cerrado.
+Para las cotas inferiores, basta acotar todo orden \(q\) de una representación
+así. Esta es la forma de los enunciados Lean.
+No se necesita una hipótesis separada de convexidad de \(K\): un levantamiento
+PSD afín tiene imagen convexa, y un conjunto sin levantamiento finito tiene
+complejidad infinita por definición.
+
+El rango PSD real de una matriz finita no negativa \(A=(A_{ij})\) es el menor
+\(r\) para el cual existen \(P_i,Q_j\in\Splus^r\) con
+\[
+A_{ij}=\tr(P_iQ_j).
+\]
+No hay otras restricciones sobre los factores de fila y columna.
+
+\begin{theorem}[Fuente de emparejamientos con desplazamiento fijo, OpenAI]\label{thm:source}
+Para \(n\) par, sean \(\mathcal O_n\) todos los subconjuntos impares de
+\(V(K_n)\) y \(\mathcal M_n\) todos los emparejamientos perfectos de \(K_n\).
+Defínase
+\begin{equation}\label{eq:shifted-matrix}
+A_n(\rho)_{S,m}=|m\cap\delta_{K_n}(S)|-1+\rho.
+\end{equation}
+Existe una constante \(\beta>0\) tal que
+\[
+\rankpsd A_n(1/2)\ge2^{\beta n}
+\]
+para todo \(n\) par suficientemente grande.
+\end{theorem}
+
+Es la especialización \(\rho=1/2\) de
+\cite[Teorema 1.1]{OpenAI2026Shifted}. Esa fuente demuestra la cota para
+cada \(0<\rho<1\) fijo, con un umbral que puede depender de \(\rho\).
+Aquí solo se utiliza el enunciado de desplazamiento fijo mostrado.
+La Sección~\ref{sec:formalization} describe su prueba interna en Lean
+y su formulación directa en términos de factores PSD arbitrarios.
+
+Se usarán repetidamente dos observaciones elementales. Si \(m\) es un
+emparejamiento perfecto, contar sus extremos en \(U\) da
+\begin{equation}\label{eq:perfect-count}
+2|m\cap E_G[U]|+|m\cap\delta_G(U)|=|U|.
+\end{equation}
+Si \(U\) es impar, todo emparejamiento \(M\), perfecto o no, satisface
+\begin{equation}\label{eq:odd-valid}
+2|M\cap E_G[U]|\le |U|-1.
+\end{equation}
+La última desigualdad se extiende al politopo completo de emparejamientos
+por convexidad. Su validez no requiere la descripción completa del politopo.
+
+\begin{corollary}[Politopos exactos de emparejamientos perfectos]\label{cor:exact-complete-pm}
+Existen constantes absolutas \(c>0\) y \(n_0\) tales que, para cada \(n\ge n_0\)
+par,
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(\PM(K_n))\ge2^{cn}.
+\]
+No hay restricción de simetría del levantamiento.
+\end{corollary}
+
+\begin{proof}
+Para todo conjunto impar \(S\subseteq V(K_n)\), el funcional afín
+\[
+f_S(x)=|S|-1+\tfrac12-2x(E_{K_n}[S])
+\]
+es no negativo en \(\PM(K_n)\): un emparejamiento usa a lo sumo
+\((|S|-1)/2\) aristas internas. Sobre un vector de incidencia de un
+emparejamiento perfecto, el conteo de extremos da
+\[
+f_S(\chi^m)=|m\cap\delta_{K_n}(S)|-1+\tfrac12.
+\]
+Así, un levantamiento de orden \(q\) da una factorización PSD de \(A_n(1/2)\)
+de orden \(q+1\), por el Lema~\ref{lem:affine-tests} de más adelante.
+Por el Teorema~\ref{thm:source},
+\(q\ge2^{\beta n}-1\ge2^{\beta n/2}\) para \(n\) par suficientemente grande.
+Tómese \(c=\beta/2\).
+\end{proof}
+
+Esta consecuencia para levantamientos exactos ya se enuncia en
+\cite[Corolario 1.2]{OpenAI2026Shifted}. Aquí explicita la fuerza del
+resultado fuente y el alcance de la formalización local de desplazamiento
+fijo. Las restricciones sobre grafos y las cotas de aproximación de la
+Sección~\ref{sec:introduction} requieren las construcciones adicionales
+que siguen.

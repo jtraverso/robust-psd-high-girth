@@ -1,0 +1,51 @@
+import PSDHighGirth.Selectors.CoreCount
+import PSDHighGirth.Selectors.CoreGirth
+import PSDHighGirth.Selectors.CoreCuts
+import PSDHighGirth.Expanders.Existence
+import PSDHighGirth.LocalPairLaw
+import PSDHighGirth.LocalBinomialBounds
+import PSDHighGirth.UniversalParameters
+import PSDHighGirth.HostCompletionFaceProperties
+import PSDHighGirth.DeficitIdentity
+import PSDHighGirth.CriticalOrder
+import PSDHighGirth.Graph.SelectorCompletionTrace
+import PSDHighGirth.CompleteGraphPerfectFace
+import PSDHighGirth.UniversalLimits
+
+/-! Consolidated audit of the concrete construction, expander, local counts,
+parameter inversion, and completion-face isomorphism. The main PSD lower-bound
+theorem is assembled in the main paper modules, separately from this audit. -/
+
+#print axioms PSDHighGirth.Selectors.core_order
+#print axioms PSDHighGirth.Selectors.core_degree_two_or_three
+#print axioms PSDHighGirth.Selectors.degree_two_vertices_count
+#print axioms PSDHighGirth.Selectors.core_connected_after_delete
+#print axioms PSDHighGirth.Selectors.core_girth
+#print axioms PSDHighGirth.Selectors.corePairing
+#print axioms PSDHighGirth.Selectors.core_boundary_card
+#print axioms PSDHighGirth.Expanders.exists_expanding_permutations
+#print axioms PSDHighGirth.LocalChannels.card_at_distance
+#print axioms PSDHighGirth.LocalChannels.pair_transitive
+#print axioms PSDHighGirth.LocalChannels.mean_two_sample_distance
+#print axioms PSDHighGirth.LocalBinomialBounds.exists_uniform_trace_threshold
+#print axioms PSDHighGirth.Parameters.exists_family_A_parameters
+#print axioms PSDHighGirth.Parameters.familyB_every_precision
+#print axioms PSDHighGirth.Parameters.familyB_source_exponent
+#print axioms PSDHighGirth.HostCompletionFace.host_completion_affine_isomorphism
+#print axioms PSDHighGirth.HostCompletionFace.reservoirEdges_independent
+#print axioms PSDHighGirth.HostCompletionFace.host_completion_face_nonempty
+#print axioms PSDHighGirth.HostCompletionFace.host_completion_face_proper
+#print axioms PSDHighGirth.Selectors.exists_basePairing_of_core
+#print axioms PSDHighGirth.Selectors.CoreAffineIso.core_affine_isomorphism
+#print axioms PSDHighGirth.HostCorePairing.exists_pairing_of_corePerfect
+#print axioms PSDHighGirth.MatchingPolytope.kept_perfect_face_eq
+#print axioms PSDHighGirth.CompleteGraphHostFace.exists_cubic_host_both_faces
+#print axioms PSDHighGirth.Parameters.uniform_selector_deficit_identity
+#print axioms PSDHighGirth.Parameters.deficit_majority
+#print axioms PSDHighGirth.Graph.core_completion_steps
+#print axioms PSDHighGirth.Graph.selector_completion_trace
+#print axioms PSDHighGirth.Parameters.exists_critical_scale_bound
+#print axioms PSDHighGirth.Parameters.exists_critical_order_bounds
+#print axioms PSDHighGirth.Parameters.familyB_core_reservoir_tendsto_zero
+#print axioms PSDHighGirth.Parameters.familyB_log_remainder_tendsto_zero
+#print axioms PSDHighGirth.Parameters.familyB_precision_tendsto_zero

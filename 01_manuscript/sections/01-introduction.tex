@@ -1,0 +1,258 @@
+\section{Introduction and main results}\label{sec:introduction}
+
+A graph can have few edges at each vertex and no short cycle, while the
+convex hull of its matchings still requires a large semidefinite
+representation. The question here is quantitative: how much of that
+representation difficulty survives a small multiplicative enlargement of
+the polytope?
+
+For a finite simple graph \(H\), let
+\[
+\MM(H)=\conv\{\chi^M:M\text{ is a matching of }H\}.
+\]
+An approximation with relative error \(\eps\ge0\) is a set \(K\) with
+\begin{equation}\label{eq:sandwich-intro}
+\MM(H)\subseteq K\subseteq(1+\eps)\MM(H).
+\end{equation}
+The dilation is about the origin. Write
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\) for the minimum matrix order of a real
+affine PSD lift of \(K\); a precise definition appears in
+Section~\ref{sec:preliminaries}. Both the approximating set and the lift may
+be asymmetric. Throughout, \emph{2-connected} means \emph{2-vertex-connected}:
+the graph has at least three vertices and remains connected after deletion
+of any one vertex.
+
+\begin{theorem}[Inverse-order accuracy]\label{thm:central}
+There is a constant \(c>0\) and a family of finite simple cubic, 2-connected
+graphs \(H_n\), of orders \(N_n\to\infty\), such that
+\[
+\girth(H_n)\ge\log_2N_n-1
+\]
+and, for every set \(K_n\subseteq\R^{E(H_n)}\),
+\[
+\MM(H_n)\subseteq K_n\subseteq
+\left(1+\frac1{N_n}\right)\MM(H_n)
+\quad\Longrightarrow\quad
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_n)
+\ge2^{\,c\sqrt{N_n/\log N_n}}.}
+\]
+\end{theorem}
+
+On the same hosts, the ordinary degree inequalities already give an outer
+approximation with \(5N_n/2\) linear inequalities and relative error
+\(O(1/\log N_n)\). The PSD lower bounds of
+Theorems~\ref{thm:central}--\ref{thm:fast-common} concern a strictly finer
+accuracy scale. Table~\ref{tab:rates} summarizes the families and this
+comparison; Proposition~\ref{prop:degree} proves the degree-relaxation
+guarantee.
+
+Here and below, \(\log\) is the natural logarithm. A change of logarithm base
+only changes the positive constant in the exponent. The graphs may be
+indexed by all sufficiently large even source orders \(n\); their orders
+\(N_n\) need not run through every integer.
+
+\begin{theorem}[Every prescribed inverse-polynomial accuracy]\label{thm:accuracy}
+There is a constant \(c>0\) such that, for every fixed \(a>0\),
+there is a family of finite simple cubic, 2-connected graphs \(H_n\), with orders \(N_n\to\infty\) and girth at least
+\(\log_2N_n-1\), such that
+\begin{equation}\label{eq:main-accuracy}
+\MM(H_n)\subseteq K_n\subseteq(1+N_n^{-a})\MM(H_n)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_n)
+\ge
+2^{\,c\,N_n^{\min\{a,1\}/2}/\sqrt{\log N_n}}.
+\end{equation}
+The constant \(c\) is independent of \(a\), and the lower bound is uniform
+over all admissible \(K_n\). The graph family and the starting order may
+depend on \(a\).
+The family chosen for \(a=1\) works for every \(a\ge1\).
+\end{theorem}
+
+Theorem~\ref{thm:central} is the case \(a=1\). A different choice of
+parameters gives a common family for all positive accuracy exponents.
+
+\begin{theorem}[One family for all fixed exponents]\label{thm:common}
+There is a family of finite simple cubic, 2-connected graphs \(J_k\),
+independent of \(a\), of orders \(V_k\to\infty\) and girth at least
+\(\log_2V_k-1\), such that, for every fixed \(a>0\), eventually
+\begin{equation}\label{eq:main-common}
+\MM(J_k)\subseteq K_k\subseteq(1+V_k^{-a})\MM(J_k)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_k)
+\ge2^{\,c_0\,2^{\sqrt{\log_2V_k}}}
+\end{equation}
+for a constant \(c_0>0\) independent of \(a\).
+The threshold in \(k\) may depend on \(a\).
+\end{theorem}
+
+The rate in \eqref{eq:main-common} is superpolynomial in \(V_k\).
+The distinction between the prescribed and common families is the order of quantifiers:
+Theorem~\ref{thm:accuracy} adjusts the graphs to a chosen accuracy;
+Theorem~\ref{thm:common} chooses the graphs first.
+
+A slower increase of the girth parameter gives a stronger common-family
+rate, with the same order of quantifiers.
+
+\begin{theorem}[A faster common family]\label{thm:fast-common}
+There is a family of finite simple cubic, 2-connected graphs \(F_k\),
+independent of \(a\), of orders \(W_k\to\infty\) and girth at least
+\(\log_2W_k-1\), such that, for every fixed \(a>0\), eventually
+\[
+\MM(F_k)\subseteq K_k\subseteq(1+W_k^{-a})\MM(F_k)
+\quad\Longrightarrow\quad
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_k)
+\ge2^{\,W_k^{1/(2\log_2\log_2W_k)}}.}
+\]
+Only the threshold in \(k\) may depend on \(a\).
+\end{theorem}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Lower bounds proved in this paper. All graph families are cubic and
+2-connected. The first four rows require logarithmic girth; the last fixes
+a target girth \(g\ge4\).}\label{tab:rates}
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}p{0.22\linewidth}X@{}}
+\toprule
+Relative error & Choice of family & Lower bound on lift order\\
+\midrule
+\(N^{-a}\), \(0<a<1\) & Depends on \(a\) &
+\(2^{\Omega(N^{a/2}/\sqrt{\log N})}\)\\[1mm]
+\(N^{-a}\), \(a\ge1\) & One family for \(a\ge1\) &
+\(2^{\Omega(\sqrt{N/\log N})}\)\\[1mm]
+\(N^{-a}\), every fixed \(a>0\) & One common family &
+\(2^{\Omega(2^{\sqrt{\log_2N}})}\)\\[1mm]
+\(N^{-a}\), every fixed \(a>0\) & Faster common family &
+\(2^{\,N^{1/(2\log_2\log_2N)}}\)\\[1mm]
+\(1/N\), fixed \(g\ge4\) & Depends on \(g\) &
+\(2^{\Omega_g(\sqrt N)}\)\\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+For comparison, each logarithmic-girth family above has a degree relaxation with
+\(5N/2\) linear inequalities at relative error \(O(1/\log N)\).
+This is an upper approximation guarantee at a coarser accuracy, not a
+lower bound in the last column.
+\end{minipage}
+\end{table}
+
+\subsection{Construction and proof outline}
+
+The proof starts with the odd-cut versus perfect-matching matrix of a
+complete graph. Its positively shifted version has exponential PSD rank
+by the theorem of OpenAI~\cite{OpenAI2026Shifted}. The required shift is
+fixed at \(1/2\).
+
+Each vertex of the complete graph is replaced by an odd path whose ports
+are evenly spaced. A perfect matching chooses exactly one port in each
+path. This parity-path reduction is classical; the relevant antecedents
+are discussed in Section~\ref{sec:selectors}. The resulting core has maximum
+degree three, large girth, and order \(\Theta(n^2g)\).
+At logarithmic girth, this selector cost contributes the
+\(\sqrt{\log N}\) denominator in the main exponent. Fixing the target
+girth instead gives the stronger rate \(2^{\Omega_g(\sqrt N)}\) at
+error \(1/N\); Corollary~\ref{cor:fixed-girth} makes that distinction
+explicit.
+
+The main structural step completes that core using just one exterior cycle.
+For a core of order \(N_0\) and target girth \(g\), the completed graph has
+exactly
+\[
+N=N_0+2^g
+\]
+vertices. Protected edges preserve connectivity and a fixed matching.
+A remote-vertex argument allows the remaining degree deficits to be
+filled without creating a short cycle. The general completion lemma is
+proved in Section~\ref{sec:completion}.
+
+An approximate body need not preserve an exposed face of the exact
+matching polytope. The transfer therefore uses affine functions that are
+nonnegative on the whole approximate body. Their values on selected
+perfect matchings are exactly the same fixed-shift matrix. Complementary
+odd cuts reduce the largest coefficient in the error budget by a factor
+approaching two. Section~\ref{sec:transfer} proves this transfer, including
+the extra scalar block needed for arbitrary affine lifts.
+
+Finally, balancing the core against the exterior cycle gives
+\[
+N^{\min\{a,1\}}=\Theta_a(n^2\log N).
+\]
+Substitution into the exponential source bound gives
+Theorem~\ref{thm:accuracy}. A quadratic girth scale gives
+Theorem~\ref{thm:common}, while the choice
+\(g=h\lceil\log_2 h\rceil\), with \(h=k+8\), gives
+Theorem~\ref{thm:fast-common}.
+These parameter arguments occupy Section~\ref{sec:parameters}.
+
+\subsection{Relation to sparse PSD images}
+
+For a graph \(H\), let \(\mathcal Q_r(H)\) be the vectors of absolute
+\(r\)th powers of the edge entries of real symmetric matrices \(Y\)
+supported on \(H\), with zero diagonal and \(I+Y\succeq0\).
+Paper II~\cite{Traverso2026PaperII} proves
+\[
+\conv\mathcal Q_r(H)=\MM(H)
+\qquad(H\text{ triangle-free},\ r\ge2).
+\]
+The graph families above are triangle-free. Thus the same lower bounds
+apply to multiplicative approximations of these convexified sparse PSD
+images, in their original edge coordinates.
+
+This identity concerns a nonlinear image of a PSD set. It does not itself
+give a small affine PSD lift of its convex hull. The distinction is
+especially visible here: the degree inequalities give a linear-size
+relaxation at relative error \(O(1/\log N)\), while the finer accuracies in
+Table~\ref{tab:rates} require much larger PSD lifts.
+Section~\ref{sec:consequences} makes both statements precise.
+
+\subsection{The source bound and the historical SDP question}
+
+The source theorem has a substantial consequence before the graph
+construction is applied: every exact real affine PSD lift of the
+perfect-matching polytope of the complete graph has exponential matrix
+order. Corollary~\ref{cor:exact-complete-pm} spells out this implication.
+Rothvo\ss{} proved the corresponding unrestricted linear lower bound and
+explicitly left the polynomial-size SDP question open
+\cite[Section 4.1]{Rothvoss2017}. The stronger question of an exponential
+SDP lower bound is also recorded in
+\cite[Section 1.1]{GriblingDeLaatLaurent2019}. A separate lower bound for
+SDPs with symmetry acting by permutations of factor coordinates
+\cite{BraunEtAl2017} does not cover arbitrary affine PSD lifts.
+
+OpenAI's source manuscript states both the exponential positive-shift
+theorem and its exact-lift consequence
+\cite[Theorem 1.1 and Corollary 1.2]{OpenAI2026Shifted}. Those mathematical
+statements retain that attribution here. The selected upstream Lean
+statements establish superpolynomial unshifted rank and exact-lift growth
+\cite{OpenAI2026Scope}; this already excludes polynomial-size exact
+lifts. The additional local source formalization proves exponential
+growth at the fixed positive shift \(1/2\). The distinction is in the
+strength and robustness of the source bound, not merely in excluding
+polynomial size.
+
+The OpenAI collection describes model-produced research at different
+verification stages \cite{OpenAI2026Repository}. Accordingly, the written
+source claim, the selected upstream formal scope, and the local formal
+proof are recorded separately. Section~\ref{sec:formalization} gives the
+reproduction evidence, and Appendix~\ref{app:source-proof} describes the
+local source proof. A clean local rebuild is not an external mathematical
+review or an independent determination of priority.
+
+\subsection{Attribution and formal scope}
+
+Factorizations by positive semidefinite matrices provide the standard
+connection between cone lifts and extension complexity
+\cite{GouveiaParriloThomas2013}. The fundamental shifted-matching rank
+bound used here is attributed to OpenAI~\cite{OpenAI2026Shifted}.
+The parity-path matching reduction and the sparse-PSD identity are also
+used with their original attribution. The statements proved below concern
+the additive completion, its robust transfer, and the resulting
+graph-size and accuracy bounds.
+
+The Lean companion covers the mathematical statements presented as proved,
+including the graph constructions, affine interfaces, quantitative
+parameters, and powered-image corollaries. It also contains a proof of the
+source theorem at the required fixed shift \(1/2\). Formalization and
+reproducibility details are concentrated in Section~\ref{sec:formalization}.
+All conclusions concern the size of an exact representation of \(K\);
+they do not assert hardness of the maximum-weight matching problem.

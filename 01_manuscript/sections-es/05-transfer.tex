@@ -1,0 +1,260 @@
+\section{Transferencia robusta mediante tests afines}\label{sec:transfer}
+
+Esta sección separa dos cuestiones. Primero, un levantamiento PSD convierte
+tests afines válidos en un conjunto finito de puntos en una factorización
+PSD. Segundo, el grafo completado proporciona tests que siguen siendo
+válidos bajo aproximación y evalúan a la matriz desplazada.
+
+Los desplazamientos positivos de holguras de emparejamientos ya aparecen
+en las cotas inferiores de aproximación por programación lineal de
+Braun y Pokutta \cite[Sección 2.2.3]{BraunPokutta2015}. Su matriz coincide
+con la matriz desplazada usada aquí, salvo transposición y un factor
+escalar positivo. El argumento presente usa factores PSD y verifica
+cada test seleccionado sobre todo el conjunto aproximante, con el
+presupuesto exacto que se demuestra más adelante.
+
+\subsection{Un lema de factorización finita}
+
+\begin{lemma}[Evaluaciones PSD]\label{lem:evaluation}
+Sean \(B_1,\ldots,B_s\in\Splus^r\). Un vector \(y\in\R^s\) tiene la forma
+\[
+y_j=\tr(AB_j)\quad(1\le j\le s)
+\qquad\text{para algún }A\in\Splus^r
+\]
+si y solo si, para todo \(c\in\R^s\),
+\begin{equation}\label{eq:evaluation-dual}
+\sum_jc_jB_j\succeq0
+\quad\Longrightarrow\quad
+\sum_jc_jy_j\ge0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+La necesidad se deduce de la autodualidad del cono PSD. Para la suficiencia,
+considérese el cono convexo
+\[
+\mathcal E=\{(\tr(AB_j))_{j=1}^s:A\succeq0\}.
+\]
+Este cono particular de evaluaciones es cerrado. Sean \(S=\sum_jB_j\)
+y \(U=\operatorname{im}S\). Como todos los \(B_j\) son PSD, cada uno
+se anula sobre \(\ker S\). Comprimir \(A\) a \(U\) preserva, por tanto,
+la positividad y todas las evaluaciones. Si \(U=\{0\}\), entonces
+\(\mathcal E=\{0\}\). En otro caso \(S\) es definida positiva sobre \(U\).
+Si converge una sucesión de vectores de evaluación, las sumas de sus
+coordenadas están acotadas. Para los testigos comprimidos \(A_\ell\succeq0\),
+\[
+\lambda_{\min}(S|_U)\tr(A_\ell)
+\le \tr(A_\ell S)=\sum_j\tr(A_\ell B_j).
+\]
+Sus trazas y, por tanto, sus normas están acotadas. Una subsucesión
+converge a un testigo PSD del vector de evaluación límite.
+
+Si \(y\notin\mathcal E\), separar el cono convexo cerrado da un vector \(c\) con
+\[
+\sum_jc_jy_j<0,\qquad
+\tr\!\left(A\sum_jc_jB_j\right)\ge0
+\quad\text{para todo }A\succeq0.
+\]
+La autodualidad implica \(\sum_jc_jB_j\succeq0\), en contradicción con
+\eqref{eq:evaluation-dual}.
+\end{proof}
+
+La positividad de las matrices \(B_j\) es esencial para este argumento
+de cerradura. No se afirma que una imagen lineal arbitraria de un
+cono PSD sea cerrada.
+
+\begin{lemma}[Tests afines finitos]\label{lem:affine-tests}
+Supóngase que \(K\) tiene un levantamiento PSD afín de orden \(q\).
+Sean \(v_1,\ldots,v_s\in K\), con \(s\ge1\), y sean
+\(\ell_1,\ldots,\ell_h\) funciones afines no negativas sobre \(K\).
+Entonces
+\begin{equation}\label{eq:affine-test-rank}
+\rankpsd\bigl((\ell_i(v_j))_{i,j}\bigr)\le q+1.
+\end{equation}
+No se necesita ninguna hipótesis de factibilidad estricta, cerradura
+ni existencia de filas ajustadas.
+\end{lemma}
+
+\begin{proof}
+Escríbase \(K=\pi(\mathcal L\cap\Splus^q)\) y elíjanse
+\(X_j\in\mathcal L\cap\Splus^q\) con \(\pi(X_j)=v_j\).
+Se usan los factores de columna comunes
+\[
+B_j=\operatorname{diag}(X_j,1)\in\Splus^{q+1}.
+\]
+Fíjese una fila y sean \(f=\ell_i\circ\pi\), \(y_j=f(X_j)\).
+Por el Lema~\ref{lem:evaluation}, basta verificar
+\eqref{eq:evaluation-dual}.
+
+Si \(\sum_jc_jB_j\succeq0\), entonces
+\[
+Q:=\sum_jc_jX_j\succeq0,\qquad s_0:=\sum_jc_j\ge0.
+\]
+Cuando \(s_0>0\), los coeficientes \(c_j/s_0\) suman uno, así que
+\(Q/s_0\in\mathcal L\cap\Splus^q\). Por afinidad,
+\[
+0\le f(Q/s_0)=\frac1{s_0}\sum_jc_jf(X_j).
+\]
+Cuando \(s_0=0\), fíjese un índice \(j_0\). Para todo \(u\ge0\),
+\[
+X_{j_0}+uQ\in\mathcal L\cap\Splus^q.
+\]
+En efecto, los coeficientes de su expresión en los \(X_j\) suman uno
+y es una suma de matrices PSD. Por tanto,
+\[
+0\le f(X_{j_0}+uQ)
+=f(X_{j_0})+u\sum_jc_jf(X_j).
+\]
+La pendiente debe ser no negativa. El Lema~\ref{lem:evaluation} proporciona
+el factor de fila \(A_i\succeq0\). Los \(B_j\) comunes, junto con los
+factores de fila, demuestran \eqref{eq:affine-test-rank}.
+\end{proof}
+
+\subsection{Filas complementarias}
+
+Para \(n\) par, un conjunto impar \(S\subseteq V(K_n)\) tiene complemento
+impar y su corte no cambia al complementarlo. De ahí
+\begin{equation}\label{eq:complement}
+A_n(\rho)_{S,m}=A_n(\rho)_{S^c,m}.
+\end{equation}
+Sea \(A_n^{\mathrm{sm}}(\rho)\) la matriz que retiene solo las filas con
+\(|S|\le n/2\).
+
+\begin{lemma}[Bastan las filas pequeñas]\label{lem:small-rows}
+Para todo \(n\) par, \(0<\rho<1\) y orden de factores \(r\), la matriz
+\(A_n(\rho)\) tiene una factorización PSD de orden \(r\) si y solo si
+\(A_n^{\mathrm{sm}}(\rho)\) la tiene. En particular, sus rangos PSD coinciden.
+\end{lemma}
+
+\begin{proof}
+Restringir una factorización prueba una dirección. Para la otra,
+toda fila omitida es igual a la fila retenida de su complemento,
+por \eqref{eq:complement}. Se reutiliza ese factor de fila para extender
+la factorización.
+\end{proof}
+
+La mayor cardinalidad impar retenida es
+\begin{equation}\label{eq:s-star}
+s_*=\frac n2-\ind_{\{4\mid n\}}.
+\end{equation}
+Para longitud de selector \(L=L(g)\), sea
+\begin{equation}\label{eq:budget-D}
+D=Ls_*-1\le N_0/2-1.
+\end{equation}
+
+\subsection{Evaluaciones exactas en el grafo completado}
+
+Fíjese \(H=H_{n,g}\) del Corolario~\ref{cor:host}. Para cada conjunto
+impar retenido \(S\), sea \(U_S\) la unión de sus caminos selectores completos.
+No contiene vértices exteriores y tiene cardinalidad impar \(|U_S|=L|S|\).
+Se define
+\begin{equation}\label{eq:test}
+f_S(x)=|U_S|-1+\rho-2x(E_H[U_S]).
+\end{equation}
+El conjunto de aristas de esta expresión corresponde al grafo completado.
+Incluye las eventuales aristas nuevas entre vértices del núcleo en \(U_S\).
+
+\begin{proposition}[Transferencia desplazada robusta]\label{prop:transfer}
+Sean \(0<\rho<1\) y \(\eps\ge0\). Si
+\[
+\MM(H)\subseteq K\subseteq(1+\eps)\MM(H),
+\qquad \eps D\le\rho,
+\]
+entonces
+\begin{equation}\label{eq:robust-bound}
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge\rankpsd A_n(\rho)-1.}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Para \(x\in K\), la desigualdad de conjunto impar \eqref{eq:odd-valid}
+y la inclusión exterior dan
+\[
+2x(E_H[U_S])\le(1+\eps)(|U_S|-1).
+\]
+En consecuencia,
+\begin{equation}\label{eq:valid-test}
+f_S(x)\ge \rho-\eps(|U_S|-1)\ge\rho-\eps D\ge0.
+\end{equation}
+
+Sea \(\widehat m\) el emparejamiento perfecto incluido distinguido
+asociado al emparejamiento perfecto base \(m\). No usa enlaces ni aristas
+adicionales de completación. Como \(U_S\) es una unión de selectores completos,
+\[
+|\widehat m\cap\delta_H(U_S)|
+=|m\cap\delta_{K_n}(S)|.
+\]
+Usar \eqref{eq:perfect-count} en \eqref{eq:test} da la identidad exacta
+\begin{equation}\label{eq:exact-evaluation}
+f_S(\chi^{\widehat m})
+=|m\cap\delta_{K_n}(S)|-1+\rho
+=A_n(\rho)_{S,m}.
+\end{equation}
+El desplazamiento es el mismo en cada fila. El error de aproximación
+interviene solo en la estimación de validez \eqref{eq:valid-test}.
+
+Si \(K\) tiene un levantamiento de orden \(q\), el
+Lema~\ref{lem:affine-tests} aplicado a estos tests y columnas da
+\[
+\rankpsd A_n^{\mathrm{sm}}(\rho)\le q+1.
+\]
+El Lema~\ref{lem:small-rows} prueba \eqref{eq:robust-bound}. Si \(K\) no
+tiene levantamiento finito, la conclusión vale por definición.
+\end{proof}
+
+El argumento vale en todo \(K\). No supone que el conjunto aproximante
+preserve la cara expuesta construida en el Teorema~\ref{thm:completion}.
+
+\begin{proposition}[Presupuesto exacto para estos tests]\label{prop:exact-budget}
+Sean \(\eps\ge0\) y \(0<\rho<1\). Para los tests afines retenidos
+\eqref{eq:test}, todos son no negativos en el conjunto exterior completo
+\((1+\eps)\MM(H)\) si y solo si
+\begin{equation}\label{eq:exact-budget}
+\eps(Ls_*-1)\le\rho.
+\end{equation}
+Con \(\rho=1/2\), basta elegir \(\eps=1/N_0\).
+\end{proposition}
+
+\begin{proof}
+La suficiencia es \eqref{eq:valid-test}. Para la necesidad, elíjase \(S\)
+de tamaño impar \(s_*\). Existe un emparejamiento perfecto base que cruza
+su corte exactamente una vez: se empareja un vértice de \(S\) con uno de
+\(S^c\), y se empareja el número par restante de vértices dentro de cada lado.
+Para su extensión,
+\[
+2\chi^{\widehat m}(E_H[U_S])=Ls_*-1=D.
+\]
+Evaluar el test correspondiente en el punto dilatado da
+\[
+f_S\bigl((1+\eps)\chi^{\widehat m}\bigr)=\rho-\eps D.
+\]
+La no negatividad fuerza \eqref{eq:exact-budget}. Finalmente,
+\[
+\frac{D}{N_0}\le\frac12-\frac1{N_0}<\frac12.
+\]
+\end{proof}
+
+Esta afirmación de necesidad se refiere a los tests especificados sobre
+todo el conjunto exterior. No excluye otra familia de tests válidos ni
+otro argumento de transferencia.
+
+\begin{corollary}[Una cota exponencial al nivel del anfitrión]\label{cor:host-exponential}
+Para \(n\) par suficientemente grande, cada entero \(g\ge4\), cada
+\(\eps\ge0\) y cada conjunto \(K\) que satisface
+\[
+\MM(H_{n,g})\subseteq K\subseteq(1+\eps)\MM(H_{n,g}),
+\qquad \eps N_0(g)\le1,
+\]
+cumplen
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1,
+\]
+donde \(\beta>0\) es la constante fuente del Teorema~\ref{thm:source}.
+\end{corollary}
+
+\begin{proof}
+El presupuesto implica \(\eps D\le1/2\). Se aplica la
+Proposición~\ref{prop:transfer} con \(\rho=1/2\), seguida del
+Teorema~\ref{thm:source}.
+\end{proof}

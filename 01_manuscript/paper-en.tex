@@ -1,0 +1,130 @@
+\input{series_en.tex}
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\usepackage{amsthm,enumitem,tikz,tabularx}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.2em,parsep=0pt}
+\raggedbottom
+\widowpenalty=7000
+\clubpenalty=7000
+\newtheoremstyle{traverso}{0.6\baselineskip}{0.4\baselineskip}
+  {\normalfont}{}{\bfseries}{.}{0.45em}{}
+\theoremstyle{traverso}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\proofname}{Proof}
+\makeatletter
+\renewenvironment{proof}[1][\proofname]{\par
+  \pushQED{\qed}\normalfont
+  \topsep6\p@\@plus6\p@\relax
+  \trivlist\item[\hskip\labelsep\normalfont\bfseries
+    #1\@addpunct{.}]\ignorespaces
+}{\popQED\endtrivlist\@endpefalse}
+\makeatother
+\numberwithin{equation}{section}
+\DeclareMathOperator{\conv}{conv}
+\DeclareMathOperator{\girth}{girth}
+\DeclareMathOperator{\rankpsd}{rank_{\mathrm{psd}}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\xc}{xc}
+\newcommand{\PM}{P_{\mathrm{PM}}}
+\newcommand{\MM}{P_M}
+\newcommand{\Splus}{\mathbb S_+}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\definecolor{inkblue}{RGB}{38,74,108}
+\definecolor{warmred}{RGB}{156,74,42}
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,
+  pdfauthor={Juan Pablo Traverso Gianini},
+  pdftitle={Robust PSD complexity on cubic high-girth graphs},
+  pdfsubject={Preprint 1.0}}
+\hyphenation{OpenAI}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Robust PSD complexity on cubic high-girth graphs\par}
+\vspace{2mm}
+\textbf{Juan Pablo Traverso Gianini}\\
+Independent researcher, Santiago, Chile\\
+\href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}}
+\(\,\cdot\,\)
+\href{https://orcid.org/0009-0003-6068-4096}{ORCID: 0009-0003-6068-4096}\\[2mm]
+\textbf{Preprint 1.0 \(\,\cdot\,\) January 1, 2027}\\[1mm]
+{\footnotesize\url{https://doi.org/10.5281/zenodo.25880075}\quad\url{https://github.com/jtraverso/robust-psd-high-girth}}
+\end{center}
+
+\section*{Abstract}
+There are simple cubic, 2-vertex-connected graphs of order \(N\) and girth at
+least \(\log_2N-1\) whose matching polytopes remain difficult to represent by
+semidefinite lifts under multiplicative approximation. At relative error
+\(1/N\), every real affine positive semidefinite lift has matrix order at least
+\(2^{\Omega(\sqrt{N/\log N})}\). More generally, for each fixed \(a>0\), a family
+can be chosen with lower bound
+\(2^{\Omega(N^{\min\{a,1\}/2}/\sqrt{\log N})}\) at error \(N^{-a}\).
+The main graph construction completes a 2-connected degree-two-or-three
+graph of order \(N_0\) to a cubic graph of order exactly \(N_0+2^g\), while
+preserving girth at least \(g\) and an exposed copy of its perfect-matching
+polytope. Complementary odd-cut rows give an exact approximation budget, and
+a finite affine-test lemma handles arbitrary affine lifts without a
+strict-feasibility assumption. The lower bound uses the positively shifted
+matching-matrix theorem of OpenAI. A second graph family, independent of
+\(a\), gives a superpolynomial lower bound for every fixed inverse-polynomial
+accuracy; a sharper common family attains
+\(2^{N^{1/(2\log_2\log_2N)}}\). The conclusions transfer to powered sparse PSD images through
+their matching-polytope identity. A linear-size degree relaxation at error
+\(O(1/\log N)\) provides a comparison at a coarser accuracy. The Lean companion
+verifies the proved statements, including the required fixed-shift source
+theorem and its consequence, attributed to OpenAI, that exact affine PSD
+lifts of the ordinary complete-graph perfect-matching polytope require
+exponential matrix order.
+
+\textbf{2020 Mathematics Subject Classification.}
+Primary 90C22, 05C70; Secondary 05C38, 52B12, 68V20.
+
+\textbf{Keywords.}
+Positive semidefinite rank; extension complexity; matching polytope;
+cubic graph; girth; approximation; Lean.
+
+\input{sections/01-introduction.tex}
+\input{sections/02-preliminaries.tex}
+\input{sections/03-selectors.tex}
+\input{sections/04-completion.tex}
+\input{sections/05-transfer.tex}
+\input{sections/06-parameters.tex}
+\input{sections/07-consequences.tex}
+\input{sections/08-formalization.tex}
+\input{sections/09-discussion.tex}
+\input{sections/10-source-appendix.tex}
+
+\section*{Acknowledgments}
+The author is deeply grateful to his wife María Paz and his children Lucas,
+Juan Cristóbal, Francisca, Raimundo, and Benjamín for their love, patience,
+and support.
+
+\section*{Use of artificial intelligence and computational tools}
+ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments,
+formalizing the results in Lean, preparing the manuscript, and conducting
+additional proof and source reviews. The author also supplied review
+comments from Claude and Gemini, which were checked during revision.
+Python was used for exact finite graph
+and slack checks. Certo Math 0.41.0 was used for auxiliary algebraic and optimization
+checks, with its certificates replayed separately. These computations are
+documented in Section~\ref{sec:formalization}; they are not additional
+assumptions of the Lean proofs. The author remains responsible for the
+arguments, references, code, and presentation. No AI system is listed as an
+author.
+
+\begingroup\small
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+\end{document}

@@ -1,0 +1,142 @@
+\Needspace{13\baselineskip}
+\section{Powered PSD images and a coarser relaxation}\label{sec:consequences}
+
+\subsection{Intrinsic edge coordinates}
+
+For a graph \(H\) and a real exponent \(r\ge2\), define the powered
+sparse PSD image directly in its edge coordinates:
+\begin{equation}\label{eq:powered-body}
+\mathcal Q_r(H)=
+\left\{
+\bigl(|Y_{uv}|^r\bigr)_{uv\in E(H)}:
+\begin{array}{l}
+Y\in\mathbb S^{V(H)},\quad I+Y\succeq0,\\
+Y_{uu}=0\quad(u\in V(H)),\\
+Y_{uv}=0\quad(u\ne v,\ uv\notin E(H))
+\end{array}
+\right\}.
+\end{equation}
+The coordinates indexed by nonedges are absent from the ambient space.
+For triangle-free \(H\), the matching-polytope identity of
+Paper II~\cite{Traverso2026PaperII} gives
+\begin{equation}\label{eq:powered-identity}
+\conv\mathcal Q_r(H)=\MM(H)\qquad(r\ge2).
+\end{equation}
+
+\begin{corollary}[Powered PSD images]\label{cor:powered}
+For every \(r\ge2\), Theorems~\ref{thm:central},
+\ref{thm:accuracy}, \ref{thm:common}, and~\ref{thm:fast-common},
+and Corollary~\ref{cor:fixed-girth}, remain valid when their
+sandwiches are written as
+\[
+\conv\mathcal Q_r(H)\subseteq K
+\subseteq(1+\eps)\conv\mathcal Q_r(H),
+\]
+with the same hosts, errors, and lower bounds. The ambient space is
+\(\R^{E(H)}\), and the lift order is measured in the same way as before.
+\end{corollary}
+
+\begin{proof}
+All the hosts have girth at least four, so they are triangle-free.
+Substitute \eqref{eq:powered-identity} into the relevant theorem.
+The identity is already in the intrinsic edge space, so this
+substitution does not require any additional coordinate or lift
+dimension.
+\end{proof}
+
+The map \(Y\mapsto(|Y_{uv}|^r)_{uv\in E(H)}\) in
+\eqref{eq:powered-body} is nonlinear. The conclusions concern the
+orders of affine PSD lifts of convex sets approximating its convex
+hull.
+
+\subsection{The degree relaxation}
+
+The same graphs admit a small linear description at a coarser accuracy.
+For a graph \(H\), let
+\begin{equation}\label{eq:degree-body}
+D(H)=\{x\in\R^{E(H)}:
+x_e\ge0\ (e\in E(H)),\
+x(\delta_H(v))\le1\ (v\in V(H))\}.
+\end{equation}
+
+\begin{proposition}[A degree relaxation at girth scale]\label{prop:degree}
+If \(H\) is a finite simple graph of girth at least an integer
+\(g\ge2\), then
+\begin{equation}\label{eq:degree-sandwich}
+\boxed{\MM(H)\subseteq D(H)
+\subseteq\left(1+\frac{1}{g-1}\right)\MM(H).}
+\end{equation}
+The description \eqref{eq:degree-body} uses
+\(|E(H)|+|V(H)|\) inequalities. For a cubic graph on \(N\) vertices,
+this number is \(5N/2\).
+\end{proposition}
+
+\begin{proof}
+Every matching vector satisfies the nonnegativity and degree
+inequalities, proving the first inclusion.
+For the second, take \(x\in D(H)\) and put \(y=((g-1)/g)x\).
+The matching-polytope theorem of Edmonds~\cite{Edmonds1965} states that
+the degree inequalities, nonnegativity, and the odd-set inequalities
+\[
+z(E_H[U])\le\frac{|U|-1}{2}
+\qquad(|U|\text{ odd})
+\]
+describe \(\MM(H)\). Nonnegativity and the degree inequalities
+hold for \(y\). Fix an odd set \(U\).
+
+If \(|U|<g\), the induced graph \(H[U]\) has no cycle. It is a forest,
+so it has a bipartition \(U=A\mathbin{\dot\cup}B\).
+Summing the degree inequalities on either part gives
+\[
+x(E_H[U])\le\min\{|A|,|B|\}
+\le\frac{|U|-1}{2}.
+\]
+Edges leaving \(U\) do not invalidate these estimates, because their
+coordinates are nonnegative. Since \(0\le(g-1)/g\le1\), the same
+odd-set inequality holds for \(y\).
+
+If \(|U|\ge g\), summing the degree inequalities on \(U\) gives
+\[
+2x(E_H[U])\le |U|.
+\]
+Therefore
+\[
+2y(E_H[U])
+\le\frac{g-1}{g}|U|
+\le |U|-1.
+\]
+This verifies every odd-set inequality. Edmonds' theorem gives
+\(y\in\MM(H)\), so
+\(x\in(g/(g-1))\MM(H)\), as required.
+
+There is one displayed nonnegativity inequality per edge and one
+degree inequality per vertex. In a cubic graph, the degree sum gives
+\(2|E(H)|=3N\), hence \(|E(H)|+N=5N/2\).
+\end{proof}
+
+\begin{corollary}[Two accuracy scales on the same hosts]\label{cor:accuracy-gap}
+Each host family in Theorems~\ref{thm:accuracy},
+\ref{thm:common}, and~\ref{thm:fast-common} has a degree relaxation with \(5N/2\) displayed
+linear inequalities and relative error \(O(1/\log N)\).
+On the same hosts, every approximation at the corresponding
+fixed inverse-polynomial accuracy satisfies the PSD lower bound
+of that theorem.
+Both statements also apply to the convex hulls in
+\eqref{eq:powered-identity}.
+\end{corollary}
+
+\begin{proof}
+For a host with target girth \(g\ge\log_2N-1\), and for \(N>4\),
+\[
+\frac{1}{g-1}\le\frac{1}{\log_2N-2}
+=O(1/\log N).
+\]
+Proposition~\ref{prop:degree} supplies the stated linear description
+and error. Apply the corresponding lower-bound theorem at error
+\(N^{-a}\), and then use Corollary~\ref{cor:powered} for the powered
+PSD images.
+\end{proof}
+
+For each fixed \(a>0\), the error \(N^{-a}\) is eventually smaller
+than \(1/\log N\). The two conclusions therefore concern different
+accuracy scales. They do not determine the transition between them.

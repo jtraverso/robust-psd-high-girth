@@ -1,0 +1,1679 @@
+ℹ [990/998] Built PSDHighGirth.Graph.PartialMatching (2.7s)
+info: PSDHighGirth/Graph/PartialMatching.lean:297:0: 'PSDHighGirth.Graph.PartialMatching.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/PartialMatching.lean:298:0: 'PSDHighGirth.Graph.PartialMatching.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/PartialMatching.lean:299:0: 'PSDHighGirth.Graph.PartialMatching.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/PartialMatching.lean:300:0: 'PSDHighGirth.Graph.PartialMatching.covered_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/PartialMatching.lean:301:0: 'PSDHighGirth.Graph.PartialMatching.image_erase_uncovered_center' depends on axioms: [propext]
+info: PSDHighGirth/Graph/PartialMatching.lean:302:0: 'PSDHighGirth.Graph.PartialMatching.partner_outside_of_not_image' does not depend on any axioms
+ℹ [991/998] Built PSDHighGirth.Graph.MatchingImage (5.8s)
+info: PSDHighGirth/Graph/MatchingImage.lean:131:0: 'PSDHighGirth.Graph.PartialMatching.imageFinset_card_add_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/Graph/MatchingImage.lean:132:0: 'PSDHighGirth.Graph.PartialMatching.exists_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/MatchingImage.lean:133:0: 'PSDHighGirth.Graph.PartialMatching.coveredFinset_switch_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [992/998] Built PSDHighGirth.Graph.FiniteBFS (7.2s)
+info: PSDHighGirth/Graph/FiniteBFS.lean:209:0: 'PSDHighGirth.Graph.mem_seen_iff_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/FiniteBFS.lean:210:0: 'PSDHighGirth.Graph.bfs_seen_card_add_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [994/1000] Built PSDHighGirth.Graph.MatchingGraph (1.8s)
+info: PSDHighGirth/Graph/MatchingGraph.lean:87:0: 'PSDHighGirth.Graph.PartialMatching.toSimpleGraph' does not depend on any axioms
+info: PSDHighGirth/Graph/MatchingGraph.lean:88:0: 'PSDHighGirth.Graph.PartialMatching.protected_union_deficient_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [997/1027] Built PSDHighGirth.Graph.RemoteVertex (1.0s)
+info: PSDHighGirth/Graph/RemoteVertex.lean:65:0: 'PSDHighGirth.Graph.exists_remote_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/RemoteVertex.lean:66:0: 'PSDHighGirth.Graph.cross_walk_bound' depends on axioms: [propext, Quot.sound]
+ℹ [1206/1220] Built PSDHighGirth.Graph.ProtectedInvariant (2.4s)
+info: PSDHighGirth/Graph/ProtectedInvariant.lean:78:0: 'PSDHighGirth.Graph.PartialMatching.switch_disjoint_protected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/Graph/ProtectedInvariant.lean:79:0: 'PSDHighGirth.Graph.PartialMatching.preserves_vertex_deleted_connectivity' depends on axioms: [propext, Quot.sound]
+ℹ [1214/1224] Built PSDHighGirth.Graph.DegreeParity (2.3s)
+info: PSDHighGirth/Graph/DegreeParity.lean:84:0: 'PSDHighGirth.Graph.degreeTwoFinset_card_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/DegreeParity.lean:85:0: 'PSDHighGirth.Graph.PartialMatching.exists_two_uncovered_of_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [1313/1345] Built PSDHighGirth.Graph.EdgeGirth (1.9s)
+info: PSDHighGirth/Graph/EdgeGirth.lean:164:0: 'PSDHighGirth.Graph.trail_add_edge_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/EdgeGirth.lean:165:0: 'PSDHighGirth.Graph.girthAtLeast_add_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/EdgeGirth.lean:166:0: 'PSDHighGirth.Graph.deleted_edge_walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/EdgeGirth.lean:167:0: 'PSDHighGirth.Graph.girthAtLeast_switch_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1335/1345] Built PSDHighGirth.Graph.CycleReservoir (2.1s)
+info: PSDHighGirth/Graph/CycleReservoir.lean:101:0: 'PSDHighGirth.Graph.cycleGraph_girthAtLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/CycleReservoir.lean:102:0: 'PSDHighGirth.Graph.cycleGraph_vertex_deleted_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1336/1345] Built PSDHighGirth.Graph.Augmentation (2.2s)
+info: PSDHighGirth/Graph/Augmentation.lean:163:0: 'PSDHighGirth.Graph.PartialMatching.protected_switch_subgraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/Graph/Augmentation.lean:164:0: 'PSDHighGirth.Graph.PartialMatching.exists_safe_augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1338/1345] Built PSDHighGirth.Graph.SumGirth (1.7s)
+info: PSDHighGirth/Graph/SumGirth.lean:60:0: 'PSDHighGirth.Graph.girthAtLeast_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1339/1349] Built PSDHighGirth.Graph.CycleDistance (2.0s)
+info: PSDHighGirth/Graph/CycleDistance.lean:68:0: 'PSDHighGirth.Graph.cycleHeight_walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1341/1351] Built PSDHighGirth.Graph.CubicCompletion (2.3s)
+info: PSDHighGirth/Graph/CubicCompletion.lean:113:0: 'PSDHighGirth.Graph.PartialMatching.complete_by_augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/CubicCompletion.lean:114:0: 'PSDHighGirth.Graph.exists_cubic_extension_of_reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/CubicCompletion.lean:115:0: 'PSDHighGirth.Graph.exists_cubic_two_connected_extension_of_reservoir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [1342/1351] Built PSDHighGirth.Graph.TwoBridges (1.0s)
+info: PSDHighGirth/Graph/TwoBridges.lean:104:0: 'PSDHighGirth.Graph.girthAtLeast_twoBridgeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1348/1372] Built PSDHighGirth.Graph.TwoBridgeConnectivity (2.6s)
+info: PSDHighGirth/Graph/TwoBridgeConnectivity.lean:76:0: 'PSDHighGirth.Graph.twoBridgeGraph_vertex_deleted_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1369/1473] Built PSDHighGirth.Graph.TwoBridgeDegree (2.8s)
+info: PSDHighGirth/Graph/TwoBridgeDegree.lean:95:0: 'PSDHighGirth.Graph.twoBridgeGraph_degree_two_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2339/2360] Built PSDHighGirth.Selectors.OddPathMatching (1.6s)
+info: PSDHighGirth/Selectors/OddPathMatching.lean:181:0: 'OddPathMatching.pair_step' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:182:0: 'OddPathMatching.prefix_identity' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:183:0: 'OddPathMatching.external_count_one' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:184:0: 'OddPathMatching.prefixSum_one_unique' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:185:0: 'OddPathMatching.unique_external_port' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:186:0: 'OddPathMatching.internal_unique' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:187:0: 'OddPathMatching.completion_cover' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:188:0: 'OddPathMatching.completion' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:189:0: 'OddPathMatching.odd_edge_formula' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:190:0: 'OddPathMatching.classification' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/OddPathMatching.lean:191:0: 'OddPathMatching.selected_port_unique' depends on axioms: [propext, Quot.sound]
+ℹ [2344/2364] Built PSDHighGirth.ParameterBounds (2.5s)
+info: PSDHighGirth/ParameterBounds.lean:105:0: 'PSDHighGirth.Parameters.spacing_pos' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:106:0: 'PSDHighGirth.Parameters.girth_le_spacing' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:107:0: 'PSDHighGirth.Parameters.spacing_lower' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:108:0: 'PSDHighGirth.Parameters.spacing_upper' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:109:0: 'PSDHighGirth.Parameters.core_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:110:0: 'PSDHighGirth.Parameters.core_upper' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:111:0: 'PSDHighGirth.Parameters.deficit_eq_mul' depends on axioms: [propext]
+info: PSDHighGirth/ParameterBounds.lean:112:0: 'PSDHighGirth.Parameters.deficit_even' depends on axioms: [propext]
+info: PSDHighGirth/ParameterBounds.lean:113:0: 'PSDHighGirth.Parameters.deficit_at_least_two' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:114:0: 'PSDHighGirth.Parameters.completed_order_le' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ParameterBounds.lean:115:0: 'PSDHighGirth.Parameters.complementary_row_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2346/2364] Built PSDHighGirth.Selectors.PortMatching (968ms)
+warning: PSDHighGirth/Selectors/PortMatching.lean:109:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/Selectors/PortMatching.lean:109:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/Selectors/PortMatching.lean:115:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/Selectors/PortMatching.lean:115:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/Selectors/PortMatching.lean:169:0: 'OddPathMatching.selected_symmetric' does not depend on any axioms
+info: PSDHighGirth/Selectors/PortMatching.lean:170:0: 'OddPathMatching.selected_loopless' does not depend on any axioms
+info: PSDHighGirth/Selectors/PortMatching.lean:171:0: 'OddPathMatching.projection_unique_neighbor' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:172:0: 'OddPathMatching.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:173:0: 'OddPathMatching.completion_at_port' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:174:0: 'OddPathMatching.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:175:0: 'OddPathMatching.lift_selected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:176:0: 'OddPathMatching.projection_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/PortMatching.lean:177:0: 'OddPathMatching.lift_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2349/2364] Built PSDHighGirth.Selectors.CompleteGraphPorts (717ms)
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:57:0: 'OddPathMatching.otherRank_bound' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:58:0: 'OddPathMatching.otherRank_injective' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:59:0: 'OddPathMatching.completeGraphPorts' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:60:0: 'OddPathMatching.completeGraphProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:61:0: 'OddPathMatching.completeGraphLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CompleteGraphPorts.lean:62:0: 'OddPathMatching.completeGraph_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2351/2364] Built PSDHighGirth.Selectors.CoreGraph (1.9s)
+ℹ [2352/2364] Built PSDHighGirth.Selectors.CoreCount (1.0s)
+info: PSDHighGirth/Selectors/CoreCount.lean:121:0: 'PSDHighGirth.Selectors.core_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:122:0: 'PSDHighGirth.Selectors.core_order_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:123:0: 'PSDHighGirth.Selectors.core_degree_two_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:124:0: 'PSDHighGirth.Selectors.two_distinct_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:125:0: 'PSDHighGirth.Selectors.degree_three_vertices_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:126:0: 'PSDHighGirth.Selectors.degree_two_vertices_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCount.lean:127:0: 'PSDHighGirth.Selectors.degree_two_count_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2353/2364] Built OAI.Combinatorics.MatchingPSD.Model (5.1s)
+ℹ [2354/2364] Built PSDHighGirth.Selectors.CoreConnectivity (2.3s)
+info: PSDHighGirth/Selectors/CoreConnectivity.lean:176:0: 'PSDHighGirth.Selectors.core_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreConnectivity.lean:177:0: 'PSDHighGirth.Selectors.core_connected_after_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2355/2365] Built PSDHighGirth.ShiftedMatchingModel (4.2s)
+warning: PSDHighGirth/ShiftedMatchingModel.lean:331:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ℹ [2356/2393] Built PSDHighGirth.Selectors.CoreGirth (3.0s)
+info: PSDHighGirth/Selectors/CoreGirth.lean:235:0: 'PSDHighGirth.Selectors.selectorBlock_card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreGirth.lean:236:0: 'PSDHighGirth.Selectors.two_neighbors_card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreGirth.lean:237:0: 'PSDHighGirth.Selectors.core_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3124/3185] Built PSDHighGirth.InvolutionMatching (2.6s)
+⚠ [3172/3185] Built PSDHighGirth.PairingTransport (2.6s)
+warning: PSDHighGirth/PairingTransport.lean:19:0: automatically included section variable(s) unused in theorem `PSDHighGirth.InvolutionMatching.Pairing.mem_image_equiv`:
+  [Fintype V]
+  [Fintype W]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3173/3185] Built PSDHighGirth.Selectors.CoreMatching (4.9s)
+info: PSDHighGirth/Selectors/CoreMatching.lean:108:0: 'PSDHighGirth.Selectors.localMate_involutive' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CoreMatching.lean:109:0: 'PSDHighGirth.Selectors.corePairing' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CoreMatching.lean:110:0: 'PSDHighGirth.Selectors.corePairing_adjacent' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Selectors/CoreMatching.lean:111:0: 'PSDHighGirth.Selectors.corePairing_first' depends on axioms: [propext, Quot.sound]
+ℹ [3176/3189] Built PSDHighGirth.Graph.CycleMatching (3.1s)
+info: PSDHighGirth/Graph/CycleMatching.lean:59:0: 'PSDHighGirth.Graph.cyclePairing' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/Graph/CycleMatching.lean:60:0: 'PSDHighGirth.Graph.cyclePairing_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3179/3249] Built PSDHighGirth.Selectors.CoreCuts (2.6s)
+info: PSDHighGirth/Selectors/CoreCuts.lean:56:0: 'PSDHighGirth.Selectors.selectorUnion_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCuts.lean:57:0: 'PSDHighGirth.Selectors.selectorUnion_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCuts.lean:58:0: 'PSDHighGirth.Selectors.core_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCuts.lean:59:0: 'PSDHighGirth.Selectors.coreBoundaryEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreCuts.lean:60:0: 'PSDHighGirth.Selectors.core_boundary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3416/3426] Built PSDHighGirth.Graph.AdditiveCompletion (2.0s)
+info: PSDHighGirth/Graph/AdditiveCompletion.lean:160:0: 'PSDHighGirth.Graph.exists_additive_cubic_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/AdditiveCompletion.lean:161:0: 'PSDHighGirth.Graph.additive_completion_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3417/3436] Built PSDHighGirth.Graph.HighGirthFamily (1.9s)
+info: PSDHighGirth/Graph/HighGirthFamily.lean:45:0: 'PSDHighGirth.Graph.host_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/HighGirthFamily.lean:46:0: 'PSDHighGirth.Graph.exists_high_girth_cubic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3418/3436] Built PSDHighGirth.GraphReindex (1.9s)
+✔ [3419/3436] Built PSDHighGirth.UpstreamImports (6.3s)
+⚠ [3420/3436] Built PSDHighGirth.BinaryPSDSplitting (4.7s)
+warning: PSDHighGirth/BinaryPSDSplitting.lean:261:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.frobeniusSq_compression_trace`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:307:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.frobeniusSq_sub_le`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:320:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.projection_posSemidef`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:325:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.frobeniusSq_eq_zero_iff`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:330:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.frobeniusSq_projection_mul`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:339:0: automatically included section variable(s) unused in theorem `PSDHighGirth.BinaryPSDSplitting.transpose_support`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/BinaryPSDSplitting.lean:403:26: This simp argument is unused:
+  Matrix.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_add, hQT]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3421/3436] Built OAI.Combinatorics.BooleanFunctions.Walsh (5.5s)
+✔ [3422/3436] Built OAI.Combinatorics.MatchingPSD.AffineSums (3.3s)
+✔ [3423/3438] Built OAI.Combinatorics.MatchingPSD.PSDEvaluation (3.2s)
+✔ [3424/3438] Built OAI.Combinatorics.MatchingPSD.MatrixBounds (4.2s)
+✔ [3425/3452] Built OAI.Combinatorics.MatchingPSD.PSDCompression (3.3s)
+✔ [3429/3452] Built OAI.Combinatorics.MatchingPSD.PSDTopology (2.0s)
+⚠ [3432/3452] Built PSDHighGirth.FiniteMatrixAverages (4.0s)
+warning: PSDHighGirth/FiniteMatrixAverages.lean:177:0: automatically included section variable(s) unused in theorem `PSDHighGirth.FiniteMatrixAverages.matrixMean_centered_sign`:
+  [Fintype I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3433/3452] Built PSDHighGirth.SpectralMultiplicity (4.0s)
+✔ [3434/3452] Built OAI.Combinatorics.MatchingPSD.DiagonalCone (2.9s)
+⚠ [3435/3452] Built PSDHighGirth.ChannelKernel (3.7s)
+warning: PSDHighGirth/ChannelKernel.lean:33:13: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hmass, mul_one, hmarginal]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ChannelKernel.lean:36:0: automatically included section variable(s) unused in theorem `PSDHighGirth.ChannelKernel.centeredWeight_sum`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/ChannelKernel.lean:44:13: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centeredWeight_sum π hmass, mul_zero]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ChannelKernel.lean:45:8: This simp argument is unused:
+  mean
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [average]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ChannelKernel.lean:61:0: automatically included section variable(s) unused in theorem `PSDHighGirth.ChannelKernel.weighted_centered`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/ChannelKernel.lean:127:0: 'PSDHighGirth.ChannelKernel.variance_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ChannelKernel.lean:128:0: 'PSDHighGirth.ChannelKernel.trace_centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3436/3452] Built PSDHighGirth.LocalChannels (3.3s)
+warning: PSDHighGirth/LocalChannels.lean:23:8: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.act_refl`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/LocalChannels.lean:27:8: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.act_trans`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/LocalChannels.lean:32:8: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.mem_act`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/LocalChannels.lean:34:13: This simp argument is unused:
+  Finset.mem_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [act, Equiv.eq_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/LocalChannels.lean:34:29: This simp argument is unused:
+  Equiv.eq_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [act, Finset.mem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/LocalChannels.lean:58:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/LocalChannels.lean:108:49: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+info: PSDHighGirth/LocalChannels.lean:131:0: 'PSDHighGirth.LocalChannels.act_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalChannels.lean:132:0: 'PSDHighGirth.LocalChannels.orbitWeight_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3437/3452] Built OAI.Combinatorics.MatchingPSD.OrthogonalCone (3.2s)
+⚠ [3438/3455] Built PSDHighGirth.LocalRestrictions (3.7s)
+warning: PSDHighGirth/LocalRestrictions.lean:79:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/LocalRestrictions.lean:86:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/LocalRestrictions.lean:94:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: PSDHighGirth/LocalRestrictions.lean:127:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: PSDHighGirth/LocalRestrictions.lean:129:0: 'PSDHighGirth.LocalChannels.channel_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalRestrictions.lean:130:0: 'PSDHighGirth.LocalChannels.channel_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalRestrictions.lean:131:0: 'PSDHighGirth.LocalChannels.local_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3439/3455] Built PSDHighGirth.SliceMultiplicity (3.7s)
+warning: PSDHighGirth/SliceMultiplicity.lean:16:0: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.subtype_swap_val`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/SliceMultiplicity.lean:25:0: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.swap_map_of_notMem`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/SliceMultiplicity.lean:113:64: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/SliceMultiplicity.lean:116:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/SliceMultiplicity.lean:134:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/SliceMultiplicity.lean:113:41: This simp argument is unused:
+  Equiv.swap_apply_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.swap_apply_right, if_pos rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/SliceMultiplicity.lean:113:64: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.swap_apply_right, Equiv.swap_apply_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: PSDHighGirth/SliceMultiplicity.lean:186:0: 'PSDHighGirth.LocalChannels.star_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/SliceMultiplicity.lean:187:0: 'PSDHighGirth.LocalChannels.slice_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3440/3456] Built OAI.Combinatorics.MatchingPSD.PSDDuality (3.9s)
+⚠ [3442/3456] Built PSDHighGirth.SlicePairs (3.8s)
+warning: PSDHighGirth/SlicePairs.lean:37:0: automatically included section variable(s) unused in theorem `PSDHighGirth.LocalChannels.replace_recovers`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/SlicePairs.lean:162:0: 'PSDHighGirth.LocalChannels.pair_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/SlicePairs.lean:164:0: 'PSDHighGirth.LocalChannels.card_at_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3443/3459] Built PSDHighGirth.AffineTestFactorization (4.3s)
+warning: PSDHighGirth/AffineTestFactorization.lean:16:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/AffineTestFactorization.lean:13:0: automatically included section variable(s) unused in theorem `PSDHighGirth.AffineTests.appendOne_posSemidef`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/AffineTestFactorization.lean:21:0: automatically included section variable(s) unused in theorem `PSDHighGirth.AffineTests.coefficient_sum_nonneg`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/AffineTestFactorization.lean:27:0: automatically included section variable(s) unused in theorem `PSDHighGirth.AffineTests.original_sum_posSemidef`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/AffineTestFactorization.lean:35:0: automatically included section variable(s) unused in theorem `PSDHighGirth.AffineTests.affine_evaluation_nonneg_of_pos`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/AffineTestFactorization.lean:64:0: automatically included section variable(s) unused in theorem `PSDHighGirth.AffineTests.affine_evaluation_nonneg_of_zero`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3446/3459] Built PSDHighGirth.SliceSpectral (5.0s)
+info: PSDHighGirth/SliceSpectral.lean:108:0: 'PSDHighGirth.LocalChannels.slice_quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3447/3459] Built PSDHighGirth.AffineLiftTransfer (3.0s)
+⚠ [3448/3461] Built PSDHighGirth.LocalPairLaw (3.4s)
+warning: PSDHighGirth/LocalPairLaw.lean:53:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PSDHighGirth/LocalPairLaw.lean:57:0: 'PSDHighGirth.LocalChannels.template_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalPairLaw.lean:58:0: 'PSDHighGirth.LocalChannels.mean_two_sample_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3451/3462] Built PSDHighGirth.LocalKernel (3.0s)
+warning: PSDHighGirth/LocalKernel.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/LocalKernel.lean:53:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/LocalKernel.lean:72:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PSDHighGirth/LocalKernel.lean:77:0: 'PSDHighGirth.LocalChannels.orbit_kernel_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalKernel.lean:78:0: 'PSDHighGirth.LocalChannels.channel_variance_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3454/3462] Built PSDHighGirth.MatchingPolytope (4.2s)
+warning: PSDHighGirth/MatchingPolytope.lean:41:33: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [internalEdges, and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3458/3485] Built PSDHighGirth.OrbitTrace (3.2s)
+warning: PSDHighGirth/OrbitTrace.lean:34:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/OrbitTrace.lean:63:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PSDHighGirth/OrbitTrace.lean:113:0: 'PSDHighGirth.LocalChannels.orbit_trace_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3535/3602] Built PSDHighGirth.RobustTransfer (3.1s)
+warning: PSDHighGirth/RobustTransfer.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/RobustTransfer.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/RobustTransfer.lean:73:50: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3704/3759] Built PSDHighGirth.HostEmbedding (3.1s)
+⚠ [3705/3759] Built PSDHighGirth.BlockFourier (4.0s)
+warning: PSDHighGirth/BlockFourier.lean:54:13: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Cube]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/BlockFourier.lean:74:50: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hy, OAI.SquareRootDegree.sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/BlockFourier.lean:74:53: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, OAI.SquareRootDegree.sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/BlockFourier.lean:86:20: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [xor, hp, hq, OAI.SquareRootDegree.sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/BlockFourier.lean:92:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/BlockFourier.lean:119:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/BlockFourier.lean:150:35: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hpq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3706/3759] Built PSDHighGirth.ParityMomentMatrix (3.3s)
+warning: PSDHighGirth/ParityMomentMatrix.lean:39:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/ParityMomentMatrix.lean:54:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/ParityMomentMatrix.lean:63:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [3707/3759] Built PSDHighGirth.CellMatchings (3.2s)
+info: PSDHighGirth/CellMatchings.lean:158:0: 'PSDHighGirth.CellMatchings.cellPairing' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/CellMatchings.lean:159:0: 'PSDHighGirth.CellMatchings.cell_boundary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3710/3767] Built PSDHighGirth.Expanders.PermutationCount (1.9s)
+info: PSDHighGirth/Expanders/PermutationCount.lean:86:0: 'PSDHighGirth.Expanders.completion_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/PermutationCount.lean:87:0: 'PSDHighGirth.Expanders.permMaps_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3712/3767] Built PSDHighGirth.PSDSplitting (5.6s)
+warning: PSDHighGirth/PSDSplitting.lean:15:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.frobeniusSq_transpose`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:18:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.frobeniusSq_projection_left`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:43:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.sum_pinching_le`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:86:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.compressed_trace`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:198:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.overlap_fin_succ`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:208:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.misplaced_fin_succ`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:346:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.overlap_reindex`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/PSDSplitting.lean:359:0: automatically included section variable(s) unused in theorem `PSDHighGirth.PSDSplitting.misplaced_reindex`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3713/3767] Built PSDHighGirth.MainBridge (3.8s)
+✔ [3714/3767] Built PSDHighGirth.CubeCast (2.7s)
+⚠ [3716/3767] Built PSDHighGirth.MatchingRealization (4.4s)
+warning: PSDHighGirth/MatchingRealization.lean:17:8: automatically included section variable(s) unused in theorem `PSDHighGirth.CellMatchings.mem_cellCut`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/MatchingRealization.lean:124:0: 'PSDHighGirth.CellMatchings.channel_matching_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/MatchingRealization.lean:125:0: 'PSDHighGirth.CellMatchings.realizingMatching' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3717/3767] Built PSDHighGirth.CutParity (9.1s)
+warning: PSDHighGirth/CutParity.lean:12:8: automatically included section variable(s) unused in theorem `PSDHighGirth.CutParity.mem_cut`:
+  [Fintype V]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CutParity.lean:36:0: automatically included section variable(s) unused in theorem `PSDHighGirth.CutParity.empty_cut_of_small`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CutParity.lean:75:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CutParity.lean:80:0: automatically included section variable(s) unused in theorem `PSDHighGirth.CutParity.sign_sq`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CutParity.lean:83:8: automatically included section variable(s) unused in theorem `PSDHighGirth.CutParity.sign_empty`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3719/3774] Built PSDHighGirth.Expanders.Estimates (4.8s)
+warning: PSDHighGirth/Expanders/Estimates.lean:92:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PSDHighGirth/Expanders/Estimates.lean:100:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PSDHighGirth/Expanders/Estimates.lean:100:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PSDHighGirth/Expanders/Estimates.lean:110:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: PSDHighGirth/Expanders/Estimates.lean:135:0: 'PSDHighGirth.Expanders.choose_le_ratio_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/Estimates.lean:136:0: 'PSDHighGirth.Expanders.descFactorial_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/Estimates.lean:137:0: 'PSDHighGirth.Expanders.exception_patterns_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/Estimates.lean:138:0: 'PSDHighGirth.Expanders.cut_union_bound_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/Estimates.lean:139:0: 'PSDHighGirth.Expanders.geometric_quarter_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3721/3774] Built PSDHighGirth.GramPotential (4.2s)
+warning: PSDHighGirth/GramPotential.lean:12:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GramPotential.gram_overlap`:
+  [DecidableEq R]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GramPotential.lean:31:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GramPotential.weighted_compression_identity`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3722/3774] Built PSDHighGirth.AsymptoticParameters (6.4s)
+info: PSDHighGirth/AsymptoticParameters.lean:219:0: 'PSDHighGirth.Parameters.exists_family_A_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/AsymptoticParameters.lean:221:0: 'PSDHighGirth.Parameters.exists_balancing_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/AsymptoticParameters.lean:222:0: 'PSDHighGirth.Parameters.balancing_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3723/3774] Built PSDHighGirth.CutMomentMatrix (4.9s)
+warning: PSDHighGirth/CutMomentMatrix.lean:9:0: automatically included section variable(s) unused in theorem `PSDHighGirth.CutParity.cut_coset_equivalence`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CutMomentMatrix.lean:49:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/CutMomentMatrix.lean:52:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CutMomentMatrix.lean:80:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CutMomentMatrix.lean:80:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CutMomentMatrix.lean:80:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3724/3774] Built OAI.Combinatorics.MatchingPSD.DeterminantNormalization (4.6s)
+ℹ [3726/3774] Built PSDHighGirth.Graph.GirthConsequences (1.7s)
+info: PSDHighGirth/Graph/GirthConsequences.lean:45:0: 'PSDHighGirth.Graph.no_triangle_of_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/GirthConsequences.lean:46:0: 'PSDHighGirth.Graph.small_induce_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3728/3774] Built PSDHighGirth.Expanders.ConstraintProbability (3.2s)
+info: PSDHighGirth/Expanders/ConstraintProbability.lean:89:0: 'PSDHighGirth.Expanders.permMaps_fraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/ConstraintProbability.lean:90:0: 'PSDHighGirth.Expanders.constraints_fraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3729/3774] Built PSDHighGirth.TaggedFourierGram (3.6s)
+warning: PSDHighGirth/TaggedFourierGram.lean:25:0: automatically included section variable(s) unused in theorem `PSDHighGirth.TaggedFourierGram.taggedGram_posSemidef`:
+  [DecidableEq X]
+  [Fintype M]
+  [DecidableEq Y]
+  [DecidableEq R]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [Fintype M] [DecidableEq Y] [DecidableEq R] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/TaggedFourierGram.lean:31:0: automatically included section variable(s) unused in theorem `PSDHighGirth.TaggedFourierGram.tagged_inner_gram`:
+  [DecidableEq X]
+  [Fintype M]
+  [Fintype K]
+  [DecidableEq Y]
+  [DecidableEq R]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [Fintype M] [Fintype K] [DecidableEq Y] [DecidableEq R] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3730/3774] Built PSDHighGirth.UniversalParameters (3.8s)
+info: PSDHighGirth/UniversalParameters.lean:102:0: 'PSDHighGirth.Parameters.familyB_every_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/UniversalParameters.lean:103:0: 'PSDHighGirth.Parameters.familyB_source_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3731/3774] Built PSDHighGirth.IncidenceFourier (4.2s)
+warning: PSDHighGirth/IncidenceFourier.lean:30:0: automatically included section variable(s) unused in theorem `PSDHighGirth.IncidenceFourier.edgeParity_xor`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3733/3776] Built PSDHighGirth.ShiftedNormalization (3.0s)
+warning: PSDHighGirth/ShiftedNormalization.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PSDHighGirth/ShiftedNormalization.lean:27:0: 'PSDHighGirth.ShiftedMatching.shifted_factors_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3735/3776] Built PSDHighGirth.Expanders.FiniteDensity (3.0s)
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:13:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.density_nonneg`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:15:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.density_mono`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:27:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.exists_not_mem_of_density_lt_one`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:37:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.density_filter_eq`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:45:8: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.mem_exceptionPatterns`:
+  [Fintype Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/Expanders/FiniteDensity.lean:53:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Expanders.exceptionPatterns_card_bound`:
+  [Fintype Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3736/3776] Built PSDHighGirth.MatrixFourierSquares (3.0s)
+warning: PSDHighGirth/MatrixFourierSquares.lean:23:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.weightedGram_eq_concat`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/MatrixFourierSquares.lean:49:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.coefficient_left_mul`:
+  [Fintype X]
+  [Fintype P]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [Fintype P] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/MatrixFourierSquares.lean:68:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.taggedStack_square`:
+  [Fintype V]
+  [Fintype M]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype M] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/MatrixFourierSquares.lean:94:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.projection_partition_square`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/MatrixFourierSquares.lean:103:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.coefficient_taggedStack`:
+  [Fintype X]
+  [Fintype M]
+  [Fintype P]
+  [Fintype R]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [Fintype M] [Fintype P] [Fintype R] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/MatrixFourierSquares.lean:133:0: automatically included section variable(s) unused in theorem `PSDHighGirth.MatrixFourierSquares.weightedGram_product`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3737/3776] Built PSDHighGirth.FourierFunctional (3.4s)
+warning: PSDHighGirth/FourierFunctional.lean:50:22: This simp argument is unused:
+  card_cube
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3738/3776] Built MatchingPolytope.PSDMoments (3.1s)
+ℹ [3739/3776] Built PSDHighGirth.Expanders.BipartiteCuts (9.8s)
+info: PSDHighGirth/Expanders/BipartiteCuts.lean:138:0: 'PSDHighGirth.Expanders.balanced_of_bad_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Expanders/BipartiteCuts.lean:139:0: 'PSDHighGirth.Expanders.retained_positions_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3740/3776] Built PSDHighGirth.LocalBinomialBounds (12s)
+warning: PSDHighGirth/LocalBinomialBounds.lean:64:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PSDHighGirth/LocalBinomialBounds.lean:64:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PSDHighGirth/LocalBinomialBounds.lean:77:2: Unused tactic linter: `push_cast at hm` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PSDHighGirth/LocalBinomialBounds.lean:170:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: PSDHighGirth/LocalBinomialBounds.lean:393:0: 'PSDHighGirth.LocalBinomialBounds.exists_uniform_trace_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:395:0: 'PSDHighGirth.LocalBinomialBounds.prescribed_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:397:0: 'PSDHighGirth.LocalBinomialBounds.prefactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:399:0: 'PSDHighGirth.LocalBinomialBounds.trace_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:401:0: 'PSDHighGirth.LocalBinomialBounds.binomial_ratio_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:402:0: 'PSDHighGirth.LocalBinomialBounds.near_central_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:404:0: 'PSDHighGirth.LocalBinomialBounds.central_sq_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:405:0: 'PSDHighGirth.LocalBinomialBounds.central_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalBinomialBounds.lean:406:0: 'PSDHighGirth.LocalBinomialBounds.central_ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3741/3777] Built PSDHighGirth.MatrixSquareBounds (3.5s)
+⚠ [3742/3777] Built PSDHighGirth.ProductSquareSmoothing (4.4s)
+warning: PSDHighGirth/ProductSquareSmoothing.lean:74:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/ProductSquareSmoothing.lean:80:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PSDHighGirth/ProductSquareSmoothing.lean:86:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3743/3777] Built PSDHighGirth.ParityFunctional (3.6s)
+⚠ [3744/3777] Built MatchingPolytope.PSDMatrix (3.4s)
+warning: paperii-compat/MatchingPolytope/PSDMatrix.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: paperii-compat/MatchingPolytope/PSDMatrix.lean:107:14: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e, u, hs j i]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: paperii-compat/MatchingPolytope/PSDMatrix.lean:131:0: automatically included section variable(s) unused in theorem `PSDEdmonds.principal_entry_square_bound`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDMatrix.lean:148:12: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [3745/3777] Built PSDHighGirth.Expanders.BadCutCount (5.2s)
+info: PSDHighGirth/Expanders/BadCutCount.lean:101:0: 'PSDHighGirth.Expanders.badCut_density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3746/3777] Built PSDHighGirth.LocalTrace (4.9s)
+warning: PSDHighGirth/LocalTrace.lean:94:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PSDHighGirth/LocalTrace.lean:143:0: 'PSDHighGirth.LocalChannels.channel_trace_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalTrace.lean:144:0: 'PSDHighGirth.LocalChannels.prescribed_channel_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3747/3777] Built MatchingPolytope.Defs (2.7s)
+✔ [3748/3777] Built PSDHighGirth.ProductInputEquiv (2.9s)
+✔ [3749/3777] Built PSDHighGirth.ProductPSDSmoothing (3.4s)
+ℹ [3751/3829] Built PSDHighGirth.Expanders.Existence (3.6s)
+info: PSDHighGirth/Expanders/Existence.lean:81:0: 'PSDHighGirth.Expanders.exists_expanding_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3752/3829] Built PSDHighGirth.IncidenceSystem (6.4s)
+⚠ [3753/3829] Built PSDHighGirth.ProductWeights (3.3s)
+warning: PSDHighGirth/ProductWeights.lean:29:0: automatically included section variable(s) unused in theorem `PSDHighGirth.ProductSquareSmoothing.productAverage_eq_sum`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3754/3829] Built PSDHighGirth.ProductCubeSmoothing (3.8s)
+warning: PSDHighGirth/ProductCubeSmoothing.lean:33:54: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/ProductCubeSmoothing.lean:42:23: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PSDHighGirth/ProductCubeSmoothing.lean:110:0: automatically included section variable(s) unused in theorem `PSDHighGirth.ProductCubeSmoothing.coefficient_transport`:
+  [Fintype R]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/ProductCubeSmoothing.lean:129:13: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bits]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3755/3829] Built PSDHighGirth.Graph.CubicCounts (1.9s)
+warning: PSDHighGirth/Graph/CubicCounts.lean:11:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Graph.cubic_edge_count`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/Graph/CubicCounts.lean:22:0: 'PSDHighGirth.Graph.cubic_degree_constraint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3756/3829] Built MatchingPolytope.Multigraph (4.9s)
+✔ [3757/3829] Built PSDHighGirth.AffineLiftImages (3.0s)
+⚠ [3758/3829] Built PSDHighGirth.Selectors.CoreProjection (3.7s)
+warning: PSDHighGirth/Selectors/CoreProjection.lean:226:15: This simp argument is unused:
+  ite_eq_right he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ne_eq, not_true_eq_false, ite_false, completionExternal, ite_eq_right he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: PSDHighGirth/Selectors/CoreProjection.lean:243:0: 'PSDHighGirth.Selectors.coreExpandedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreProjection.lean:244:0: 'PSDHighGirth.Selectors.projectCorePairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreProjection.lean:245:0: 'PSDHighGirth.Selectors.corePairing_determined_by_external' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreProjection.lean:246:0: 'PSDHighGirth.Selectors.corePairing_projectCorePairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreProjection.lean:247:0: 'PSDHighGirth.Selectors.exists_basePairing_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3759/3829] Built PSDHighGirth.ExposedHull (3.3s)
+ℹ [3760/3829] Built PSDHighGirth.DeficitIdentity (1.7s)
+info: PSDHighGirth/DeficitIdentity.lean:45:0: 'PSDHighGirth.Parameters.deficit_density_identity' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/DeficitIdentity.lean:46:0: 'PSDHighGirth.Parameters.deficit_majority' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/DeficitIdentity.lean:47:0: 'PSDHighGirth.Parameters.uniform_selector_deficit_identity' depends on axioms: [propext, Quot.sound]
+⚠ [3761/3829] Built PSDHighGirth.Graph.CompletionSteps (4.1s)
+warning: PSDHighGirth/Graph/CompletionSteps.lean:124:14: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: PSDHighGirth/Graph/CompletionSteps.lean:178:0: 'PSDHighGirth.Graph.PartialMatching.exists_safe_augmentation_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/Graph/CompletionSteps.lean:179:0: 'PSDHighGirth.Graph.PartialMatching.completion_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/CompletionSteps.lean:180:0: 'PSDHighGirth.Graph.PartialMatching.reservoir_completion_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: PSDHighGirth/Graph/CompletionSteps.lean:185:0: automatically included section variable(s) unused in theorem `PSDHighGirth.Graph.card_erase_two_add_two`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/Graph/CompletionSteps.lean:242:0: 'PSDHighGirth.Graph.exterior_protected_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/CompletionSteps.lean:317:0: 'PSDHighGirth.Graph.exterior_completion_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3762/3829] Built PSDHighGirth.CriticalScale (5.8s)
+info: PSDHighGirth/CriticalScale.lean:136:0: 'PSDHighGirth.Parameters.exists_critical_scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3763/3829] Built PSDHighGirth.UniversalLimits (3.0s)
+info: PSDHighGirth/UniversalLimits.lean:104:0: 'PSDHighGirth.Parameters.familyB_core_reservoir_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/UniversalLimits.lean:105:0: 'PSDHighGirth.Parameters.familyB_log_remainder_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/UniversalLimits.lean:106:0: 'PSDHighGirth.Parameters.familyB_precision_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3764/3829] Built PSDHighGirth.ExactTolerance (4.8s)
+warning: PSDHighGirth/ExactTolerance.lean:54:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [initialSegment, Fin.card_filter_val_lt, min_eq_right hs]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: PSDHighGirth/ExactTolerance.lean:183:0: 'PSDHighGirth.ExactTolerance.test_validity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ExactTolerance.lean:184:0: 'PSDHighGirth.ExactTolerance.rank_transfer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3765/3829] Built PSDHighGirth.ParameterProfile (4.4s)
+info: PSDHighGirth/ParameterProfile.lean:99:0: 'PSDHighGirth.Parameters.minimum_selector_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParameterProfile.lean:100:0: 'PSDHighGirth.Parameters.row_budget_source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3766/3829] Built PSDHighGirth.ExpandingIncidence (3.3s)
+⚠ [3767/3829] Built PSDHighGirth.ParityIncidences (3.2s)
+warning: PSDHighGirth/ParityIncidences.lean:69:15: This simp argument is unused:
+  hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ParityIncidences.lean:74:33: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [freePattern, hl, hq, bitSign, OAI.SquareRootDegree.sign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ParityIncidences.lean:85:45: This simp argument is unused:
+  hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ite_false, ite_true, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/ParityIncidences.lean:86:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3768/3829] Built PSDHighGirth.ProductSupport (2.9s)
+⚠ [3769/3829] Built PSDHighGirth.CubeMatrixTruncation (3.6s)
+warning: PSDHighGirth/CubeMatrixTruncation.lean:22:0: automatically included section variable(s) unused in theorem `PSDHighGirth.CubeMatrixTruncation.cubeCoefficient_right_mul`:
+  [Fintype R]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CubeMatrixTruncation.lean:56:0: automatically included section variable(s) unused in theorem `PSDHighGirth.CubeMatrixTruncation.matrix_tail_expansion`:
+  [Fintype R]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/CubeMatrixTruncation.lean:81:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CubeMatrixTruncation.lean:81:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CubeMatrixTruncation.lean:102:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CubeMatrixTruncation.lean:104:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [3770/3829] Built MatchingPolytope.Shrink (2.9s)
+⚠ [3771/3829] Built PSDHighGirth.Selectors.CoreAffineIso (3.6s)
+warning: PSDHighGirth/Selectors/CoreAffineIso.lean:112:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/Selectors/CoreAffineIso.lean:112:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/Selectors/CoreAffineIso.lean:165:0: 'PSDHighGirth.Selectors.CoreAffineIso.embedding_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreAffineIso.lean:166:0: 'PSDHighGirth.Selectors.CoreAffineIso.left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Selectors/CoreAffineIso.lean:167:0: 'PSDHighGirth.Selectors.CoreAffineIso.core_affine_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3772/3829] Built PSDHighGirth.MatchingFace (3.7s)
+ℹ [3773/3829] Built PSDHighGirth.Graph.SelectorCompletionTrace (2.5s)
+info: PSDHighGirth/Graph/SelectorCompletionTrace.lean:48:0: 'PSDHighGirth.Graph.core_completion_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/Graph/SelectorCompletionTrace.lean:49:0: 'PSDHighGirth.Graph.selector_completion_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3774/3829] Built PSDHighGirth.CriticalOrder (3.9s)
+info: PSDHighGirth/CriticalOrder.lean:77:0: 'PSDHighGirth.Parameters.exists_critical_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3775/3829] Built PSDHighGirth.ParameterOptimality (3.1s)
+info: PSDHighGirth/ParameterOptimality.lean:56:0: 'PSDHighGirth.ExactTolerance.core_le_five_exact_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParameterOptimality.lean:57:0: 'PSDHighGirth.ExactTolerance.exact_budget_source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParameterOptimality.lean:58:0: 'PSDHighGirth.ExactTolerance.valid_tests_parameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3776/3829] Built PSDHighGirth.ParityEdges (3.8s)
+warning: PSDHighGirth/ParityEdges.lean:30:0: automatically included section variable(s) unused in theorem `PSDHighGirth.IncidenceSystem.edgePattern_vertex`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3777/3829] Built PSDHighGirth.ParityWeights (2.9s)
+warning: PSDHighGirth/ParityWeights.lean:25:27: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hm, ite_true, Bool.false_eq_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3778/3829] Built PSDHighGirth.ProductSequence (3.2s)
+⚠ [3779/3829] Built PSDHighGirth.QuantifiedSquareApproximation (3.3s)
+warning: PSDHighGirth/QuantifiedSquareApproximation.lean:50:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PSDHighGirth/QuantifiedSquareApproximation.lean:50:53: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [3780/3829] Built PSDHighGirth.PerfectMatchingFace (3.1s)
+info: PSDHighGirth/PerfectMatchingFace.lean:50:0: 'PSDHighGirth.MatchingPolytope.kept_perfect_face_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PerfectMatchingFace.lean:51:0: 'PSDHighGirth.MatchingPolytope.graphPerfectPolytope_cardinality_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3781/3829] Built MatchingPolytope.Glue (4.0s)
+⚠ [3782/3829] Built PSDHighGirth.CompletionFace (3.5s)
+warning: PSDHighGirth/CompletionFace.lean:37:78: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CompletionFace.lean:97:31: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PSDHighGirth/CompletionFace.lean:121:71: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/CompletionFace.lean:131:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/CompletionFace.lean:184:0: 'PSDHighGirth.MatchingPolytope.completion_face_affine_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3783/3829] Built PSDHighGirth.ParitySeparation (3.5s)
+warning: PSDHighGirth/ParitySeparation.lean:10:0: automatically included section variable(s) unused in theorem `PSDHighGirth.IncidenceSystem.disagreements_real`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/ParitySeparation.lean:57:0: automatically included section variable(s) unused in theorem `PSDHighGirth.IncidenceSystem.prod_edgeSign`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3784/3829] Built PSDHighGirth.UniformSquareApproximation (3.7s)
+warning: PSDHighGirth/UniformSquareApproximation.lean:17:0: automatically included section variable(s) unused in theorem `PSDHighGirth.UniformSquareApproximation.centeredTruncation_degree`:
+  [Fintype R]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3785/3829] Built PSDHighGirth.LocalAveraging (4.3s)
+info: PSDHighGirth/LocalAveraging.lean:89:0: 'PSDHighGirth.LocalChannels.exists_uniform_channel_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/LocalAveraging.lean:90:0: 'PSDHighGirth.LocalChannels.concreteChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3786/3829] Built PSDHighGirth.HostCompletionFace (4.6s)
+warning: PSDHighGirth/HostCompletionFace.lean:18:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/HostCompletionFace.lean:26:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/HostCompletionFace.lean:140:0: 'PSDHighGirth.HostCompletionFace.host_completion_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3787/3829] Built MatchingPolytope.Induction (5.2s)
+⚠ [3788/3829] Built PSDHighGirth.ParitySystem (3.1s)
+warning: PSDHighGirth/ParitySystem.lean:52:9: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PSDHighGirth/ParitySystem.lean:61:38: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: PSDHighGirth/ParitySystem.lean:70:0: 'PSDHighGirth.ParitySystem.functional_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParitySystem.lean:71:0: 'PSDHighGirth.ParitySystem.functional_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParitySystem.lean:72:0: 'PSDHighGirth.ParitySystem.functional_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParitySystem.lean:73:0: 'PSDHighGirth.ParitySystem.functional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ParitySystem.lean:74:0: 'PSDHighGirth.ParitySystem.shiftedDisagreements_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3789/3829] Built PSDHighGirth.SequenceApproximation (2.0s)
+ℹ [3790/3829] Built PSDHighGirth.CompletionAffineIso (3.6s)
+info: PSDHighGirth/CompletionAffineIso.lean:133:0: 'PSDHighGirth.HostCompletionFace.host_completion_affine_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3791/3829] Built PSDHighGirth.PairingCoordinateEmbedding (4.7s)
+warning: PSDHighGirth/PairingCoordinateEmbedding.lean:95:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PSDHighGirth/PairingCoordinateEmbedding.lean:105:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/PairingCoordinateEmbedding.lean:121:0: 'PSDHighGirth.PairingCoordinates.restriction_extension_on_polytope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/PairingCoordinateEmbedding.lean:122:0: 'PSDHighGirth.PairingCoordinates.extension_pairing_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3792/3829] Built MatchingPolytope.PerfectMatchingPolytope (3.3s)
+ℹ [3793/3829] Built PSDHighGirth.ConcreteMatchingBridge (4.4s)
+info: PSDHighGirth/ConcreteMatchingBridge.lean:94:0: 'PSDHighGirth.ConcreteMatchingBridge.pairing_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3794/3829] Built PSDHighGirth.ApproximationObstruction (3.9s)
+ℹ [3795/3829] Built PSDHighGirth.HostCompletionFaceProperties (3.5s)
+info: PSDHighGirth/HostCompletionFaceProperties.lean:89:0: 'PSDHighGirth.HostCompletionFace.reservoirEdges_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/HostCompletionFaceProperties.lean:90:0: 'PSDHighGirth.HostCompletionFace.host_completion_face_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/HostCompletionFaceProperties.lean:91:0: 'PSDHighGirth.HostCompletionFace.host_completion_face_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3796/3829] Built PSDHighGirth.GeneralCoreCoordinates (4.0s)
+warning: PSDHighGirth/GeneralCoreCoordinates.lean:19:8: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCoreCoordinates.inl_mem_coreVertices`:
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCoreCoordinates.lean:23:8: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCoreCoordinates.inr_not_mem_coreVertices`:
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCoreCoordinates.lean:101:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCoreCoordinates.coreEmbed_injective`:
+  [Fintype V]
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCoreCoordinates.lean:108:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCoreCoordinates.coreMatched_symm`:
+  [Fintype V]
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/GeneralCoreCoordinates.lean:231:0: 'PSDHighGirth.GeneralCoreCoordinates.corePart_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/GeneralCoreCoordinates.lean:232:0: 'PSDHighGirth.GeneralCoreCoordinates.exists_pairing_of_corePerfect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/GeneralCoreCoordinates.lean:233:0: 'PSDHighGirth.GeneralCoreCoordinates.extension_graphPairingPolytope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3797/3829] Built PSDHighGirth.HostCorePairing (3.3s)
+info: PSDHighGirth/HostCorePairing.lean:136:0: 'PSDHighGirth.HostCorePairing.exists_pairing_of_corePerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/HostCorePairing.lean:137:0: 'PSDHighGirth.HostCorePairing.pairingOfCorePerfect_edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3798/3829] Built PSDHighGirth.HostCoreCoordinates (3.3s)
+info: PSDHighGirth/HostCoreCoordinates.lean:84:0: 'PSDHighGirth.HostCoreCoordinates.extension_graphPairingPolytope_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3799/3829] Built PSDHighGirth.CompleteMatchingCoordinates (3.1s)
+warning: PSDHighGirth/CompleteMatchingCoordinates.lean:69:40: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: PSDHighGirth/CompleteMatchingCoordinates.lean:71:0: 'PSDHighGirth.CompleteMatchingCoordinates.complete_matching_coordinate_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3800/3829] Built PSDHighGirth.ShiftedRankParameters (4.7s)
+✔ [3801/3829] Built MatchingPolytope.Matching (7.9s)
+⚠ [3802/3829] Built PSDHighGirth.GeneralCompletionTheorem (5.3s)
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:23:8: automatically included section variable(s) unused in theorem `_private.PSDHighGirth.GeneralCompletionTheorem.0.PSDHighGirth.GeneralCompletion.inl_mem_core`:
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:27:8: automatically included section variable(s) unused in theorem `_private.PSDHighGirth.GeneralCompletionTheorem.0.PSDHighGirth.GeneralCompletion.inr_not_mem_core`:
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:39:63: This simp argument is unused:
+  inl_mem_core
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftedPairing, Pairing.transport, Pairing.sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:40:63: This simp argument is unused:
+  inr_not_mem_core
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftedPairing, Pairing.transport, Pairing.sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:49:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCompletion.coreEdges_supported`:
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:59:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCompletion.liftedPairing_supported`:
+  [Fintype V]
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:93:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCompletion.protected_connected`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PSDHighGirth/GeneralCompletionTheorem.lean:113:0: automatically included section variable(s) unused in theorem `PSDHighGirth.GeneralCompletion.face_left_inverse`:
+  [Fintype V]
+  [Fintype W]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/GeneralCompletionTheorem.lean:263:0: 'PSDHighGirth.GeneralCompletion.exists_general_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3803/3829] Built PSDHighGirth.CompleteGraphHostFace (3.8s)
+info: PSDHighGirth/CompleteGraphHostFace.lean:151:0: 'PSDHighGirth.CompleteGraphHostFace.complete_graph_host_face_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/CompleteGraphHostFace.lean:152:0: 'PSDHighGirth.CompleteGraphHostFace.exists_cubic_host_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3804/3829] Built PSDHighGirth.ShiftedRankSource (3.5s)
+info: PSDHighGirth/ShiftedRankSource.lean:80:0: 'PSDHighGirth.ShiftedRankSource.fixed_half_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3805/3829] Built PSDHighGirth.DegreeRelaxation (5.5s)
+warning: PSDHighGirth/DegreeRelaxation.lean:193:0: automatically included section variable(s) unused in theorem `PSDHighGirth.DegreeRelaxation.degree_constraint_count`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: PSDHighGirth/DegreeRelaxation.lean:197:0: 'PSDHighGirth.DegreeRelaxation.odd_forest_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/DegreeRelaxation.lean:198:0: 'PSDHighGirth.DegreeRelaxation.scaled_degree_subset_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/DegreeRelaxation.lean:199:0: 'PSDHighGirth.DegreeRelaxation.degree_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/DegreeRelaxation.lean:200:0: 'PSDHighGirth.DegreeRelaxation.degreePolytope_eq_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3806/3829] Built MatchingPolytope.PSDEdmonds (4.3s)
+warning: paperii-compat/MatchingPolytope/PSDEdmonds.lean:26:0: automatically included section variable(s) unused in theorem `PSDEdmonds.supported_triple_zero`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDEdmonds.lean:42:0: automatically included section variable(s) unused in theorem `PSDEdmonds.edgeSquare_pair`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDEdmonds.lean:47:0: automatically included section variable(s) unused in theorem `PSDEdmonds.edgeSquare_nonneg`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDEdmonds.lean:198:0: automatically included section variable(s) unused in theorem `PSDEdmonds.matchingVectors_subset_psdSquares`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3807/3829] Built PSDHighGirth.CompleteGraphPerfectFace (3.5s)
+info: PSDHighGirth/CompleteGraphPerfectFace.lean:80:0: 'PSDHighGirth.CompleteGraphHostFace.complete_graph_perfect_host_face_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/CompleteGraphPerfectFace.lean:81:0: 'PSDHighGirth.CompleteGraphHostFace.exists_cubic_host_both_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3808/3829] Built PSDHighGirth.ManuscriptSource (2.9s)
+info: PSDHighGirth/ManuscriptSource.lean:54:0: 'PSDHighGirth.ManuscriptSourceAudit.actual_factor_order_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ManuscriptSource.lean:55:0: actual_factor_order_exponential : ∃ β,
+  0 < β ∧
+    ∃ n₀,
+      ∀ (n : ℕ),
+        n₀ ≤ n →
+          Even n →
+            ∀ (r : ℕ) (A : AuditOddSet n → Matrix (Fin r) (Fin r) ℝ) (B : AuditMatching n → Matrix (Fin r) (Fin r) ℝ),
+              (∀ (U : AuditOddSet n), (A U).PosSemidef) →
+                (∀ (M : AuditMatching n), (B M).PosSemidef) →
+                  (∀ (U : AuditOddSet n) (M : AuditMatching n), auditEntry U M = (A U * B M).trace) → 2 ^ (β * ↑n) ≤ ↑r
+ℹ [3809/3829] Built PSDHighGirth.MainTheoremA (3.5s)
+info: PSDHighGirth/MainTheoremA.lean:69:0: 'PSDHighGirth.exists_cubic_host_exponential_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/MainTheoremA.lean:70:0: 'PSDHighGirth.main_theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3810/3829] Built PSDHighGirth.MainTheoremB (4.2s)
+info: PSDHighGirth/MainTheoremB.lean:145:0: 'PSDHighGirth.MainTheoremB.universal_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3811/3829] Built MatchingPolytope.PSDConsequences (3.3s)
+warning: paperii-compat/MatchingPolytope/PSDConsequences.lean:47:14: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, Matrix.vecMulVec, Matrix.diagonal_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: paperii-compat/MatchingPolytope/PSDConsequences.lean:47:48: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, Matrix.one_apply, Matrix.vecMulVec, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: paperii-compat/MatchingPolytope/PSDConsequences.lean:107:0: automatically included section variable(s) unused in theorem `PSDEdmonds.weightValue_smul_add`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDConsequences.lean:146:0: automatically included section variable(s) unused in theorem `PSDEdmonds.matchingVectors_finite`:
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3812/3829] Built PSDHighGirth.ConstructionAudit (3.2s)
+info: PSDHighGirth/ConstructionAudit.lean:19:0: 'PSDHighGirth.Selectors.core_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:20:0: 'PSDHighGirth.Selectors.core_degree_two_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:21:0: 'PSDHighGirth.Selectors.degree_two_vertices_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:22:0: 'PSDHighGirth.Selectors.core_connected_after_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:23:0: 'PSDHighGirth.Selectors.core_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:24:0: 'PSDHighGirth.Selectors.corePairing' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:25:0: 'PSDHighGirth.Selectors.core_boundary_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:26:0: 'PSDHighGirth.Expanders.exists_expanding_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:27:0: 'PSDHighGirth.LocalChannels.card_at_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:28:0: 'PSDHighGirth.LocalChannels.pair_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:29:0: 'PSDHighGirth.LocalChannels.mean_two_sample_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:30:0: 'PSDHighGirth.LocalBinomialBounds.exists_uniform_trace_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:31:0: 'PSDHighGirth.Parameters.exists_family_A_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:32:0: 'PSDHighGirth.Parameters.familyB_every_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:33:0: 'PSDHighGirth.Parameters.familyB_source_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:34:0: 'PSDHighGirth.HostCompletionFace.host_completion_affine_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:35:0: 'PSDHighGirth.HostCompletionFace.reservoirEdges_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:36:0: 'PSDHighGirth.HostCompletionFace.host_completion_face_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:37:0: 'PSDHighGirth.HostCompletionFace.host_completion_face_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:38:0: 'PSDHighGirth.Selectors.exists_basePairing_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:39:0: 'PSDHighGirth.Selectors.CoreAffineIso.core_affine_isomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:40:0: 'PSDHighGirth.HostCorePairing.exists_pairing_of_corePerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:41:0: 'PSDHighGirth.MatchingPolytope.kept_perfect_face_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:42:0: 'PSDHighGirth.CompleteGraphHostFace.exists_cubic_host_both_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:43:0: 'PSDHighGirth.Parameters.uniform_selector_deficit_identity' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:44:0: 'PSDHighGirth.Parameters.deficit_majority' depends on axioms: [propext, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:45:0: 'PSDHighGirth.Graph.core_completion_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:46:0: 'PSDHighGirth.Graph.selector_completion_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:47:0: 'PSDHighGirth.Parameters.exists_critical_scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:48:0: 'PSDHighGirth.Parameters.exists_critical_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:49:0: 'PSDHighGirth.Parameters.familyB_core_reservoir_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:50:0: 'PSDHighGirth.Parameters.familyB_log_remainder_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/ConstructionAudit.lean:51:0: 'PSDHighGirth.Parameters.familyB_precision_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3813/3829] Built PSDHighGirth.BalancedFamily (3.1s)
+info: PSDHighGirth/BalancedFamily.lean:39:0: 'PSDHighGirth.balanced_family_on_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3814/3829] Built PSDHighGirth.ManuscriptCentral (3.1s)
+info: PSDHighGirth/ManuscriptCentral.lean:50:0: 'PSDHighGirth.Manuscript.central_barrier_inverse_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3815/3829] Built PSDHighGirth.ExactPerfectMatching (3.2s)
+info: PSDHighGirth/ExactPerfectMatching.lean:62:0: 'PSDHighGirth.ExactPerfectMatching.exact_perfect_matching_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3816/3829] Built PSDHighGirth.FixedGirth (4.0s)
+info: PSDHighGirth/FixedGirth.lean:94:0: 'PSDHighGirth.FixedGirth.fixed_girth_inverse_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3817/3829] Built PSDHighGirth.SuperpolynomialFamily (4.5s)
+info: PSDHighGirth/SuperpolynomialFamily.lean:85:0: 'PSDHighGirth.MainTheoremB.every_polynomial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3818/3829] Built PSDHighGirth.FastCommonRate (4.8s)
+info: PSDHighGirth/FastCommonRate.lean:118:0: 'PSDHighGirth.FastCommonRate.source_rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3819/3829] Built PSDHighGirth.FastCommonParameters (3.9s)
+info: PSDHighGirth/FastCommonParameters.lean:116:0: 'PSDHighGirth.FastCommonParameters.every_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/FastCommonParameters.lean:117:0: 'PSDHighGirth.FastCommonParameters.log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3820/3829] Built MatchingPolytope.PSDPowers (2.9s)
+warning: paperii-compat/MatchingPolytope/PSDPowers.lean:41:0: automatically included section variable(s) unused in theorem `PSDEdmonds.matchingVectors_binary`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: paperii-compat/MatchingPolytope/PSDPowers.lean:111:40: Variable name `hlo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [3821/3829] Built PSDHighGirth.FastCommonFamily (3.5s)
+info: PSDHighGirth/FastCommonFamily.lean:86:0: 'PSDHighGirth.FastCommonFamily.every_precision_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/FastCommonFamily.lean:133:0: 'PSDHighGirth.FastCommonFamily.universal_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3822/3829] Built PSDHighGirth.PaperII (3.7s)
+warning: PSDHighGirth/PaperII.lean:168:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PSDHighGirth/PaperII.lean:171:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PSDHighGirth/PaperII.lean:202:0: 'MatchingPolytope.edmonds_matching_polytope' depends on axioms: [propext, choice, Quot.sound]
+info: PSDHighGirth/PaperII.lean:203:0: 'PSDEdmonds.power_convexHull_eq_matchingPolytope' depends on axioms: [propext, choice, Quot.sound]
+info: PSDHighGirth/PaperII.lean:204:0: 'PSDHighGirth.PaperII.extend_matchingPolytope' depends on axioms: [propext, choice, Quot.sound]
+info: PSDHighGirth/PaperII.lean:205:0: 'PSDHighGirth.PaperII.power_convexHull_eq' depends on axioms: [propext, choice, Quot.sound]
+info: PSDHighGirth/PaperII.lean:206:0: 'PSDHighGirth.PaperII.matrix_power_convexHull_eq' depends on axioms: [propext, choice, Quot.sound]
+ℹ [3823/3829] Built PSDHighGirth.PaperIICorollaries (3.5s)
+info: PSDHighGirth/PaperIICorollaries.lean:56:0: 'PSDHighGirth.PaperII.ordered_degree_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperIICorollaries.lean:57:0: 'PSDHighGirth.PaperII.cubic_power_and_degree_relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3824/3829] Built PSDHighGirth.FastCommonGrowth (4.0s)
+info: PSDHighGirth/FastCommonGrowth.lean:75:0: 'PSDHighGirth.FastCommonFamily.family_order_tends_to_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PSDHighGirth/FastCommonGrowth.lean:76:0: 'PSDHighGirth.FastCommonFamily.every_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3825/3829] Built PSDHighGirth.PaperIIIntrinsic (2.0s)
+info: PSDHighGirth/PaperIIIntrinsic.lean:59:0: 'PSDHighGirth.PaperII.intrinsic_matching_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperIIIntrinsic.lean:60:0: 'PSDHighGirth.PaperII.intrinsic_powered_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperIIIntrinsic.lean:61:0: 'PSDHighGirth.PaperII.intrinsic_lower_bound_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3826/3829] Built PSDHighGirth.FastCommonConsequences (3.2s)
+info: PSDHighGirth/FastCommonConsequences.lean:56:0: 'PSDHighGirth.FastCommonConsequences.fast_common_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/FastCommonConsequences.lean:57:0: 'PSDHighGirth.FastCommonConsequences.fixed_girth_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3827/3829] Built PSDHighGirth.PaperTheorems (3.5s)
+info: PSDHighGirth/PaperTheorems.lean:110:0: 'PSDHighGirth.main_theorem_A_powered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperTheorems.lean:111:0: 'PSDHighGirth.main_theorem_B_powered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperTheorems.lean:112:0: 'PSDHighGirth.common_family_degree_relaxation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperTheorems.lean:113:0: 'PSDHighGirth.main_theorem_A_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PSDHighGirth/PaperTheorems.lean:114:0: 'PSDHighGirth.main_theorem_B_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3828/3829] Built PSDHighGirth (2.1s)
+Build completed successfully (3829 jobs).

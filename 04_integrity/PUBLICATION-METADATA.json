@@ -1,0 +1,15 @@
+{
+  "title": "Robust PSD complexity on cubic high-girth graphs",
+  "author": "Juan Pablo Traverso Gianini",
+  "orcid": "0009-0003-6068-4096",
+  "doi": "10.5281/zenodo.25880075",
+  "repository": "https://github.com/jtraverso/robust-psd-high-girth",
+  "release": "v1.0",
+  "version": "Preprint 1.0",
+  "date": "2027-01-01",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "certificate": "05_formalization/CERTIFICATE.json"
+}

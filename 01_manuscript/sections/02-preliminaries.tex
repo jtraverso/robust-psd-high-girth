@@ -1,0 +1,105 @@
+\section{Matching polytopes and affine PSD lifts}\label{sec:preliminaries}
+
+All graphs are finite, simple, and undirected. For a graph \(G=(V,E)\) and
+\(U\subseteq V\), write \(E_G[U]\) for the edges with both endpoints in
+\(U\), and \(\delta_G(U)\) for the edges with exactly one endpoint in \(U\).
+For \(x\in\R^E\) and \(F\subseteq E\), put \(x(F)=\sum_{e\in F}x_e\).
+A perfect matching covers every vertex. Its polytope is
+\[
+\PM(G)=\conv\{\chi^m:m\text{ is a perfect matching of }G\}.
+\]
+The full matching polytope \(\MM(G)\) includes the empty matching.
+The girth of an acyclic graph is taken to be infinity.
+
+Let \(\mathbb S^q\) be the real symmetric \(q\times q\) matrices and let
+\(\Splus^q\) be their positive semidefinite cone. An \emph{affine PSD lift
+of order \(q\)} of a set \(K\subseteq\R^d\) is a representation
+\begin{equation}\label{eq:affine-lift}
+K=\pi(\mathcal L\cap\Splus^q),
+\end{equation}
+where \(\mathcal L\subseteq\mathbb S^q\) is affine and
+\(\pi:\mathbb S^q\to\R^d\) is affine. The complexity
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\) is the least such \(q\), or infinity
+when no finite lift exists. It measures the matrix order, not the number
+of scalar entries. Several PSD blocks can be combined into one block
+diagonal matrix, with order equal to the sum of their orders.
+
+No properness or strict-feasibility condition is imposed in
+\eqref{eq:affine-lift}. The body \(K\) need not be polyhedral or closed.
+For the lower bounds, it is equivalent to bound every order \(q\) that
+occurs in such a representation. This is the form used in the Lean
+statements.
+No separate convexity hypothesis on \(K\) is necessary: an affine PSD
+lift already has a convex image, and a set with no finite lift has
+complexity infinity by definition.
+
+For a finite nonnegative matrix \(A=(A_{ij})\), its real PSD rank is the
+least \(r\) for which there are matrices \(P_i,Q_j\in\Splus^r\) with
+\[
+A_{ij}=\tr(P_iQ_j).
+\]
+The row and column factors are otherwise unrestricted.
+
+\begin{theorem}[Fixed-shift matching source, OpenAI]\label{thm:source}
+For even \(n\), let \(\mathcal O_n\) be all odd subsets of \(V(K_n)\) and
+let \(\mathcal M_n\) be all perfect matchings of \(K_n\). Define
+\begin{equation}\label{eq:shifted-matrix}
+A_n(\rho)_{S,m}=|m\cap\delta_{K_n}(S)|-1+\rho.
+\end{equation}
+There is a constant \(\beta>0\) such that
+\[
+\rankpsd A_n(1/2)\ge2^{\beta n}
+\]
+for all sufficiently large even \(n\).
+\end{theorem}
+
+This is the specialization \(\rho=1/2\) of
+\cite[Theorem 1.1]{OpenAI2026Shifted}. That source proves the bound for
+each fixed \(0<\rho<1\), with a threshold that may depend on \(\rho\).
+Only the displayed fixed-shift statement is used here. Section~\ref{sec:formalization}
+describes its internal Lean proof and its direct formulation in terms of
+arbitrary PSD factors.
+
+Two elementary observations will be used repeatedly. If \(m\) is a
+perfect matching, counting its endpoints inside \(U\) gives
+\begin{equation}\label{eq:perfect-count}
+2|m\cap E_G[U]|+|m\cap\delta_G(U)|=|U|.
+\end{equation}
+If \(U\) is odd, every matching \(M\), perfect or not, satisfies
+\begin{equation}\label{eq:odd-valid}
+2|M\cap E_G[U]|\le |U|-1.
+\end{equation}
+The latter inequality extends to the full matching polytope by convexity.
+Its validity does not require the complete description of that polytope.
+
+\begin{corollary}[Exact perfect-matching polytopes]\label{cor:exact-complete-pm}
+There are absolute constants \(c>0\) and \(n_0\) such that, for every even
+\(n\ge n_0\),
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(\PM(K_n))\ge2^{cn}.
+\]
+There is no symmetry restriction on the lift.
+\end{corollary}
+
+\begin{proof}
+For each odd set \(S\subseteq V(K_n)\), the affine functional
+\[
+f_S(x)=|S|-1+\tfrac12-2x(E_{K_n}[S])
+\]
+is nonnegative on \(\PM(K_n)\): a matching uses at most
+\((|S|-1)/2\) internal edges. On a perfect-matching incidence vector,
+counting endpoints gives
+\[
+f_S(\chi^m)=|m\cap\delta_{K_n}(S)|-1+\tfrac12.
+\]
+Thus a lift of order \(q\) gives a PSD factorization of \(A_n(1/2)\)
+of order \(q+1\), by Lemma~\ref{lem:affine-tests} below. Hence
+\(q\ge2^{\beta n}-1\ge2^{\beta n/2}\) for all sufficiently large even
+\(n\), by Theorem~\ref{thm:source}. Take \(c=\beta/2\).
+\end{proof}
+
+This is the exact-lift consequence already stated in
+\cite[Corollary 1.2]{OpenAI2026Shifted}. Its role here is to expose the
+strength of the source input and the scope of the local fixed-shift
+formalization. The graph restrictions and approximation bounds of
+Section~\ref{sec:introduction} require the additional constructions below.

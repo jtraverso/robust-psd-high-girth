@@ -1,0 +1,259 @@
+\section{Introducción y resultados principales}\label{sec:introduction}
+
+Un grafo puede tener pocas aristas incidentes en cada vértice y no contener
+ciclos cortos, mientras la envolvente convexa de sus emparejamientos requiere
+una representación semidefinida de gran tamaño. La pregunta aquí es
+cuantitativa: ¿cuánta dificultad subsiste bajo una pequeña dilatación
+multiplicativa del politopo?
+
+Para un grafo simple finito \(H\), sea
+\[
+\MM(H)=\conv\{\chi^M:M\text{ es un emparejamiento de }H\}.
+\]
+Una aproximación con error relativo \(\eps\ge0\) es un conjunto \(K\) con
+\begin{equation}\label{eq:sandwich-intro}
+\MM(H)\subseteq K\subseteq(1+\eps)\MM(H).
+\end{equation}
+La dilatación tiene centro en el origen. Denotamos por
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\) el menor orden matricial de un
+levantamiento PSD afín real de \(K\); la definición precisa aparece en
+la Sección~\ref{sec:preliminaries}. Tanto el conjunto aproximante como el
+levantamiento pueden ser asimétricos. En todo el artículo, \emph{2-conexo}
+significa 2-conexo por vértices: tiene al menos tres vértices y permanece
+conexo tras eliminar cualquiera de ellos.
+
+\begin{theorem}[Precisión de orden inverso]\label{thm:central}
+Existe una constante \(c>0\) y una familia de grafos finitos simples, cúbicos
+y 2-conexos \(H_n\), de órdenes \(N_n\to\infty\), tales que
+\[
+\girth(H_n)\ge\log_2N_n-1
+\]
+y, para todo conjunto \(K_n\subseteq\R^{E(H_n)}\),
+\[
+\MM(H_n)\subseteq K_n\subseteq
+\left(1+\frac1{N_n}\right)\MM(H_n)
+\quad\Longrightarrow\quad
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_n)
+\ge2^{\,c\sqrt{N_n/\log N_n}}.}
+\]
+\end{theorem}
+
+En los mismos grafos, las desigualdades ordinarias de grado proporcionan
+una aproximación exterior de \(5N_n/2\) desigualdades lineales y error
+relativo \(O(1/\log N_n)\). Las cotas PSD de los
+Teoremas~\ref{thm:central}--\ref{thm:fast-common} se refieren a una precisión
+estrictamente más fina. La Tabla~\ref{tab:rates} resume las familias y esta
+comparación; la Proposición~\ref{prop:degree} prueba la garantía de la
+relajación de grado.
+
+Aquí y en adelante, \(\log\) es el logaritmo natural. Cambiar su base solo
+modifica la constante positiva del exponente. Los grafos pueden indexarse
+por todos los órdenes fuente pares \(n\) suficientemente grandes; sus
+órdenes \(N_n\) no necesitan recorrer todos los enteros.
+
+\begin{theorem}[Toda precisión inversamente polinomial prescrita]\label{thm:accuracy}
+Existe una constante \(c>0\) tal que, para cada \(a>0\) fijo, existe una
+familia de grafos simples finitos, cúbicos y 2-conexos \(H_n\), de órdenes
+\(N_n\to\infty\) y cintura al menos \(\log_2N_n-1\), tal que
+\begin{equation}\label{eq:main-accuracy}
+\MM(H_n)\subseteq K_n\subseteq(1+N_n^{-a})\MM(H_n)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_n)
+\ge
+2^{\,c\,N_n^{\min\{a,1\}/2}/\sqrt{\log N_n}}.
+\end{equation}
+La constante \(c\) es independiente de \(a\), y la cota es uniforme
+sobre todos los \(K_n\) admisibles. La familia y el orden inicial pueden
+depender de \(a\).
+La familia elegida para \(a=1\) sirve para todo \(a\ge1\).
+\end{theorem}
+
+El Teorema~\ref{thm:central} es el caso \(a=1\). Otra elección de
+parámetros da una familia común a todos los exponentes positivos de precisión.
+
+\begin{theorem}[Una familia para todos los exponentes fijos]\label{thm:common}
+Existe una familia de grafos simples finitos, cúbicos y 2-conexos \(J_k\),
+independiente de \(a\), de órdenes \(V_k\to\infty\) y cintura al menos
+\(\log_2V_k-1\), tal que, para todo \(a>0\) fijo y todo \(k\) suficientemente grande,
+\begin{equation}\label{eq:main-common}
+\MM(J_k)\subseteq K_k\subseteq(1+V_k^{-a})\MM(J_k)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_k)
+\ge2^{\,c_0\,2^{\sqrt{\log_2V_k}}}
+\end{equation}
+para una constante \(c_0>0\) independiente de \(a\).
+El umbral en \(k\) puede depender de \(a\).
+\end{theorem}
+
+La tasa de \eqref{eq:main-common} es superpolinomial en \(V_k\).
+La diferencia entre las familias prescrita y común está en el orden de los
+cuantificadores: el Teorema~\ref{thm:accuracy} ajusta los grafos a una precisión
+elegida; el Teorema~\ref{thm:common} elige primero los grafos.
+
+Un crecimiento más lento del parámetro de cintura mejora la tasa común
+con el mismo orden de cuantificadores.
+
+\begin{theorem}[Una familia común más rápida]\label{thm:fast-common}
+Existe una familia de grafos simples finitos, cúbicos y 2-conexos \(F_k\),
+independiente de \(a\), de órdenes \(W_k\to\infty\) y cintura al menos
+\(\log_2W_k-1\), tal que, para cada \(a>0\) fijo y todo \(k\) suficientemente grande,
+\[
+\MM(F_k)\subseteq K_k\subseteq(1+W_k^{-a})\MM(F_k)
+\quad\Longrightarrow\quad
+\boxed{\xc_{\mathrm{psd}}^{\mathrm{aff}}(K_k)
+\ge2^{\,W_k^{1/(2\log_2\log_2W_k)}}.}
+\]
+Solo el umbral en \(k\) puede depender de \(a\).
+\end{theorem}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Cotas inferiores demostradas. Todas las familias son cúbicas y
+2-conexas. Las cuatro primeras filas exigen cintura logarítmica; la última
+fija una cintura objetivo \(g\ge4\).}\label{tab:rates}
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}p{0.22\linewidth}X@{}}
+\toprule
+Error relativo & Elección de familia & Cota inferior del orden\\
+\midrule
+\(N^{-a}\), \(0<a<1\) & Depende de \(a\) &
+\(2^{\Omega(N^{a/2}/\sqrt{\log N})}\)\\[1mm]
+\(N^{-a}\), \(a\ge1\) & Una familia para \(a\ge1\) &
+\(2^{\Omega(\sqrt{N/\log N})}\)\\[1mm]
+\(N^{-a}\), todo \(a>0\) fijo & Familia común &
+\(2^{\Omega(2^{\sqrt{\log_2N}})}\)\\[1mm]
+\(N^{-a}\), todo \(a>0\) fijo & Familia común más rápida &
+\(2^{\,N^{1/(2\log_2\log_2N)}}\)\\[1mm]
+\(1/N\), \(g\ge4\) fijo & Depende de \(g\) &
+\(2^{\Omega_g(\sqrt N)}\)\\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+Para comparar, cada familia de cintura logarítmica admite una relajación
+de grado de \(5N/2\) desigualdades lineales y error \(O(1/\log N)\).
+Esta es una garantía de aproximación exterior a una precisión más gruesa,
+no una cota inferior de la última columna.
+\end{minipage}
+\end{table}
+
+\subsection{Construcción y esquema de la demostración}
+
+Se parte de la matriz de cortes impares frente a emparejamientos perfectos
+de un grafo completo. Su versión desplazada positivamente tiene rango PSD
+exponencial por el teorema de OpenAI~\cite{OpenAI2026Shifted}. Se fija el
+desplazamiento en \(1/2\).
+
+Cada vértice del grafo completo se sustituye por un camino impar con puertos
+equiespaciados. Un emparejamiento perfecto elige exactamente un puerto de
+cada camino. Esta reducción por paridad es clásica; sus antecedentes se
+discuten en la Sección~\ref{sec:selectors}. El núcleo resultante tiene
+grado máximo tres, cintura grande y orden \(\Theta(n^2g)\).
+En cintura logarítmica, este costo del selector aporta el denominador
+\(\sqrt{\log N}\) al exponente principal. Al fijar la cintura objetivo,
+se obtiene la tasa más fuerte \(2^{\Omega_g(\sqrt N)}\) a error \(1/N\);
+el Corolario~\ref{cor:fixed-girth} explicita la distinción.
+
+El paso estructural principal completa el núcleo usando un solo ciclo
+exterior. Para orden \(N_0\) y cintura objetivo \(g\), el grafo completado
+tiene exactamente
+\[
+N=N_0+2^g
+\]
+vértices. Las aristas protegidas preservan la conectividad y un emparejamiento
+fijo. Un argumento de vértices distantes permite completar los déficits
+de grado sin crear ciclos cortos. La Sección~\ref{sec:completion} demuestra
+el lema general de completación.
+
+Un conjunto aproximante no necesita preservar una cara expuesta del
+politopo exacto. Por ello la transferencia usa funciones afines no
+negativas en todo el conjunto aproximante. Sus valores sobre los
+emparejamientos perfectos seleccionados son exactamente la misma matriz
+desplazada. Los cortes impares complementarios reducen el mayor coeficiente
+del presupuesto de error en un factor que se aproxima a dos.
+La Sección~\ref{sec:transfer} demuestra la transferencia, incluido el
+bloque escalar adicional requerido para levantamientos afines arbitrarios.
+
+Finalmente, equilibrar el núcleo y el ciclo exterior da
+\[
+N^{\min\{a,1\}}=\Theta_a(n^2\log N).
+\]
+Al sustituir en la cota exponencial fuente se obtiene el
+Teorema~\ref{thm:accuracy}. Una escala cuadrática de cintura da el
+Teorema~\ref{thm:common}; la elección \(g=h\lceil\log_2 h\rceil\),
+con \(h=k+8\), da el Teorema~\ref{thm:fast-common}.
+Estos argumentos de parámetros ocupan la Sección~\ref{sec:parameters}.
+
+\subsection{Relación con imágenes PSD dispersas}
+
+Para un grafo \(H\), sea \(\mathcal Q_r(H)\) el conjunto de vectores de
+potencias \(r\)-ésimas de los valores absolutos de las entradas de arista
+de matrices reales simétricas \(Y\) soportadas en \(H\), con diagonal nula
+y \(I+Y\succeq0\). El Artículo II~\cite{Traverso2026PaperII} demuestra
+\[
+\conv\mathcal Q_r(H)=\MM(H)
+\qquad(H\text{ libre de triángulos},\ r\ge2).
+\]
+Las familias anteriores son libres de triángulos. Las mismas cotas
+se aplican entonces a aproximaciones multiplicativas de las envolventes
+convexas de estas imágenes PSD dispersas, en sus coordenadas de arista
+originales.
+
+La identidad se refiere a una imagen no lineal de un conjunto PSD. Por
+sí sola no proporciona un levantamiento PSD afín pequeño de su envolvente.
+Aquí se aprecia la distinción: las desigualdades de grado dan una
+relajación de tamaño lineal a error \(O(1/\log N)\), pero las precisiones
+más finas de la Tabla~\ref{tab:rates} exigen levantamientos PSD mucho mayores.
+La Sección~\ref{sec:consequences} precisa ambas afirmaciones.
+
+\subsection{La cota fuente y la pregunta histórica sobre SDP}
+
+Antes de aplicar la construcción de grafos, el teorema fuente implica
+que todo levantamiento PSD afín real exacto del politopo de emparejamientos
+perfectos del grafo completo tiene orden matricial exponencial.
+El Corolario~\ref{cor:exact-complete-pm} explicita esta implicación.
+Rothvo\ss{} demostró la cota lineal no restringida correspondiente y dejó
+abierta expresamente la pregunta de SDP de tamaño polinomial
+\cite[Sección 4.1]{Rothvoss2017}. La pregunta más fuerte de una cota SDP
+exponencial también figura en \cite[Sección 1.1]{GriblingDeLaatLaurent2019}.
+Una cota separada para SDP con simetría que actúa permutando coordenadas
+de los factores \cite{BraunEtAl2017} no abarca levantamientos afines PSD
+arbitrarios.
+
+El manuscrito fuente de OpenAI enuncia el teorema exponencial de desplazamiento
+positivo y su consecuencia para levantamientos exactos
+\cite[Teorema 1.1 y Corolario 1.2]{OpenAI2026Shifted}. Ambos enunciados
+conservan aquí esa atribución. Los enunciados Lean seleccionados de la fuente
+establecen rango sin desplazamiento y crecimiento de levantamientos exactos
+superpolinomiales \cite{OpenAI2026Scope}; eso ya excluye tamaño polinomial
+exacto. La formalización fuente local adicional prueba el crecimiento
+exponencial para desplazamiento positivo fijo \(1/2\).
+La diferencia está en la fuerza y robustez de la cota fuente, no meramente
+en excluir tamaño polinomial.
+
+La colección OpenAI describe investigación producida por modelos en distintas
+etapas de verificación \cite{OpenAI2026Repository}. Se distinguen por ello
+el enunciado escrito, el alcance formal seleccionado de la fuente y la
+prueba formal local. La Sección~\ref{sec:formalization} documenta la
+reproducción; el Apéndice~\ref{app:source-proof} describe la prueba local.
+Una recompilación local limpia no es una revisión matemática externa ni
+una determinación independiente de prioridad.
+
+\subsection{Atribución y alcance formal}
+
+Las factorizaciones por matrices semidefinidas positivas dan la conexión
+estándar entre levantamientos cónicos y complejidad de extensión
+\cite{GouveiaParriloThomas2013}. La cota fundamental de rango de la matriz
+desplazada se atribuye a OpenAI~\cite{OpenAI2026Shifted}. La reducción por
+caminos de paridad y la identidad de PSD dispersa se usan también con su
+atribución original. Los enunciados demostrados más adelante conciernen
+a la completación aditiva, la transferencia robusta y las cotas resultantes
+de tamaño y precisión.
+
+El complemento Lean cubre los enunciados presentados como demostrados,
+incluidas las construcciones de grafos, interfaces afines, parámetros
+cuantitativos y corolarios de imágenes potenciadas. Contiene además una
+prueba del teorema fuente para desplazamiento fijo \(1/2\).
+Los detalles de formalización y reproducibilidad se concentran en la
+Sección~\ref{sec:formalization}. Todas las conclusiones se refieren al tamaño
+de una representación exacta de \(K\); no afirman dificultad del problema
+de emparejamiento de peso máximo.

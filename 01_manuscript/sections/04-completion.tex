@@ -1,0 +1,232 @@
+\section{Additive cubic completion}\label{sec:completion}
+
+The next result is independent of the selector construction. Its augmentation
+uses the classical distant-edge switching idea of Erd\H{o}s and Sachs
+\cite[proof of Satz 1]{ErdosSachs1963}. The protected core and one exterior
+cycle preserve the additional structure required for the matching-face
+embedding.
+
+\begin{theorem}[Additive completion]\label{thm:completion}
+Let \(G\) be a finite simple 2-connected graph of even order \(N_0\), with
+degrees two or three and girth at least an integer \(g\ge4\). Suppose that
+at least two vertices have degree two. Then \(G\) is a subgraph of a
+finite simple cubic, 2-connected graph \(H\) satisfying
+\begin{equation}\label{eq:additive-order}
+\boxed{|V(H)|=N_0+2^g,\qquad \girth(H)\ge g.}
+\end{equation}
+There is a fixed perfect matching \(P_0\) on the new vertices such that
+every perfect matching \(m\) of \(G\) extends to \(m\cup P_0\) in \(H\).
+If \(G\) has a perfect matching, then \(\PM(G)\) is affinely isomorphic
+to an exposed face of each of \(\PM(H)\) and \(\MM(H)\).
+\end{theorem}
+
+The core need not be induced in \(H\). In particular, the construction
+may add edges between core vertices. The fixed embedded matchings use
+none of those new edges.
+
+\subsection{Protected edges}
+
+Put \(m=2^g\). Add a disjoint cycle \(C_m\), with opposite vertices \(p,q\).
+Choose distinct degree-two vertices \(u,v\) of \(G\), and add \(up\) and
+\(vq\). Call this spanning graph \(B\). All edges of \(B\) will be
+\emph{protected}: no later operation removes them.
+
+The graph \(B\) is 2-connected. After a core vertex is deleted, the
+remaining core is connected and at least one attachment survives.
+After an exterior vertex is deleted, the remaining cycle is a path and
+at least one attachment survives. In either case the whole remaining
+graph is connected.
+
+The graph \(B\) also has girth at least \(g\). A cycle inside the core
+already has that length. The exterior cycle has length \(m\ge g\).
+Any cycle using an attachment uses both and traverses an exterior
+\(p\)-to-\(q\) arc of length \(m/2\ge g\).
+Fix an alternating perfect matching \(P_0\) of \(C_m\).
+
+\begin{figure}[htbp]
+\centering
+\input{figures/reservoir.tex}
+\caption{\small\itshape The protected spanning graph, schematically.
+The shaded region represents the entire core, not a single cycle.
+Distinct deficient vertices \(u,v\) are attached to opposite vertices
+\(p,q\) of one exterior cycle. Each exterior \(p\)-to-\(q\) arc has
+\(2^{g-1}\) edges. All core, attachment, and cycle edges survive every
+augmentation.}
+\label{fig:reservoir}
+\end{figure}
+
+Let \(W\) be the vertices of protected degree two. Additional edges will
+always form a matching \(R\) on \(W\), disjoint from the protected edges.
+The current graph is
+\[
+J=B\cup R.
+\]
+A vertex of \(W\) not covered by \(R\) is called deficient. Its current
+degree is two; all other vertices have degree three.
+
+\subsection{A remote vertex always exists}
+
+\begin{lemma}[Remote-vertex count]\label{lem:remote}
+Suppose that \(J=B\cup R\) is simple and has girth at least \(g\), and let
+\(a,b\) be distinct deficient vertices. There is an exterior vertex
+\(w\notin\{p,q\}\) with
+\[
+\operatorname{dist}_J(a,w)\ge g-1,
+\]
+such that, if \(w\) has a partner \(y\) in \(R\), then
+\[
+\operatorname{dist}_J(b,y)\ge g-1.
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(B_J(z,r)\) denote a closed graph ball. At a degree-two center,
+maximum degree three gives the breadth-first bound
+\begin{equation}\label{eq:ball-bound}
+|B_J(z,r)|\le1+2+2^2+\cdots+2^r=2^{r+1}-1.
+\end{equation}
+Collisions between search paths only decrease this bound.
+For a vertex set \(T\), let
+\[
+R(T)=\{y:xy\in R\text{ for some }x\in T\}.
+\]
+The partner map is injective on covered vertices. Since \(b\) belongs
+to its own ball and is uncovered,
+\[
+|R(B_J(b,g-2))|
+\le |B_J(b,g-2)|-1
+\le 2^{g-1}-2.
+\]
+The forbidden set
+\[
+F=B_J(a,g-2)\cup R(B_J(b,g-2))\cup\{p,q\}
+\]
+therefore satisfies
+\[
+|F|\le(2^{g-1}-1)+(2^{g-1}-2)+2=2^g-1.
+\]
+The exterior cycle has \(2^g\) vertices, so it contains a vertex
+\(w\notin F\). The two asserted distance conditions are exactly the
+two ball exclusions.
+\end{proof}
+
+The missing center \(b\) in the matching image supplies one unit of
+slack in the strict count. No disjointness of the forbidden sets is
+required.
+
+\subsection{Safe augmentation}
+
+\begin{lemma}[One augmentation]\label{lem:augmentation}
+Under the hypotheses of Lemma~\ref{lem:remote}, the matching \(R\) can
+be replaced by a matching \(R'\) that covers exactly two additional
+vertices, retains all protected edges in \(B\cup R'\), and preserves
+simplicity and girth at least \(g\).
+\end{lemma}
+
+\begin{proof}
+Choose \(w\) as in Lemma~\ref{lem:remote}. If \(w\) is deficient, add
+\(aw\). Its endpoints are distinct and nonadjacent, and every new cycle
+has length at least \(\operatorname{dist}_J(a,w)+1\ge g\).
+The possibility \(w=b\) is allowed.
+
+Otherwise \(w\) has a unique partner \(y\) in \(R\). Replace
+\begin{equation}\label{eq:switch}
+wy\quad\text{by}\quad aw,\ by.
+\end{equation}
+The four endpoints are distinct: \(a,b\) are uncovered, whereas \(w,y\)
+are covered. Both added edges are new, because their old distances are
+at least \(g-1\ge3\). The matching invariant is preserved.
+
+A new cycle that uses exactly one added edge has length at least \(g\).
+If it uses both, deleting the two new edges leaves two old paths in
+\(J-wy\). There are two possible pairings of their endpoints.
+
+If the paths join \(a\) to \(b\) and \(w\) to \(y\), their lengths are
+at least \(1\) and \(g-1\), respectively. Indeed, the latter path
+together with the old edge \(wy\) would be a cycle in \(J\). The new
+cycle has length at least \(g+2\).
+
+If the paths join \(a\) to \(y\) and \(b\) to \(w\), the old edge \(wy\)
+and the two distance conditions imply
+\[
+\operatorname{dist}_J(a,y)\ge g-2,\qquad
+\operatorname{dist}_J(b,w)\ge g-2.
+\]
+The new cycle then has length at least \(2(g-2)+2=2g-2\ge g\).
+Thus every case preserves the girth bound.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/augmentation.tex}
+\caption{\small\itshape The switch in \eqref{eq:switch}, shown schematically.
+The deficient vertices \(a,b\) become covered. The removable matching
+edge \(wy\) is replaced by \(aw,by\); protected edges are unchanged.
+The conditions below the panels refer to distances in the old graph
+\(J\). The proof also treats cycles containing both new edges.}
+\label{fig:augmentation}
+\end{figure}
+
+\subsection{Termination and the exposed face}
+
+\begin{proof}[Proof of Theorem~\ref{thm:completion}]
+The number of degree-two vertices in any degree-two-or-three graph of
+even order is even, by the degree sum. Thus, whenever a deficit remains,
+there are two distinct deficient vertices. Lemmas~\ref{lem:remote}
+and~\ref{lem:augmentation} apply.
+
+If the input core has \(d\) degree-two vertices, the initial number of
+deficits in \(B\) is
+\[
+(d-2)+(2^g-2)=d+2^g-4.
+\]
+Every augmentation reduces this number by exactly two. The construction
+therefore terminates after exactly
+\begin{equation}\label{eq:operation-count}
+\frac{d+2^g-4}{2}
+\end{equation}
+operations. The vertex set never changes. The final graph is cubic,
+simple, and of girth at least \(g\). Since it contains the protected
+2-connected spanning graph \(B\), it is 2-connected.
+
+The alternating exterior matching \(P_0\) is protected. Hence every
+perfect matching \(m\) of the core extends to \(m\cup P_0\).
+For the face assertion, assume that such a matching exists and put
+\[
+E_{\mathrm{keep}}=E(G)\cup P_0,\qquad N=N_0+2^g.
+\]
+Every matching \(M\) of \(H\) satisfies
+\[
+\chi^M(E_{\mathrm{keep}})\le |M|\le N/2.
+\]
+Equality holds exactly for the perfect matchings using only
+\(E_{\mathrm{keep}}\). Each exterior vertex must then use its unique
+available \(P_0\) edge, and the core edges form a perfect matching of
+\(G\). Consequently
+\begin{equation}\label{eq:completion-face}
+\MM(H)\cap\{x:x(E_{\mathrm{keep}})=N/2\}
+=\conv\{\chi^{m\cup P_0}:m\text{ perfect in }G\}.
+\end{equation}
+The same equality holds with \(\PM(H)\) in place of \(\MM(H)\).
+Both are exposed faces. Projection onto \(E(G)\) and extension by the
+fixed exterior coordinates are inverse affine maps.
+The face in \(\MM(H)\) is proper, since the empty matching has value zero.
+\end{proof}
+
+\begin{corollary}[Completed selector host]\label{cor:host}
+For every even \(n\ge4\) and integer \(g\ge4\), there is a simple cubic,
+2-connected graph \(H_{n,g}\) of order
+\begin{equation}\label{eq:host-order}
+N=N_0(g)+2^g
+\end{equation}
+and girth at least \(g\). There is an exposed face of \(\MM(H_{n,g})\)
+affinely isomorphic to \(\PM(K_n)\). Every base perfect matching \(m\)
+has a distinguished embedded perfect matching \(\widehat m\), consisting
+of its unique core extension and the fixed exterior matching \(P_0\).
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:completion} to the core in
+Lemma~\ref{lem:selector} with spacing \eqref{eq:spacing}, and compose
+its face isomorphism with Corollary~\ref{cor:core-affine}.
+\end{proof}

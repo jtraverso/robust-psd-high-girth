@@ -1,0 +1,233 @@
+\section{Completación cúbica aditiva}\label{sec:completion}
+
+El resultado siguiente es independiente de la construcción de selectores.
+Su operación de aumento usa la idea clásica de intercambio de aristas
+distantes de Erd\H{o}s y Sachs \cite[demostración del Satz 1]{ErdosSachs1963}.
+El núcleo protegido y un solo ciclo exterior preservan la estructura
+adicional necesaria para la inclusión de la cara de emparejamientos.
+
+\begin{theorem}[Completación aditiva]\label{thm:completion}
+Sea \(G\) un grafo finito simple 2-conexo de orden par \(N_0\), con grados
+dos o tres y cintura al menos un entero \(g\ge4\). Supóngase que al menos
+dos vértices tienen grado dos. Entonces \(G\) es subgrafo de un grafo
+finito simple cúbico y 2-conexo \(H\) que satisface
+\begin{equation}\label{eq:additive-order}
+\boxed{|V(H)|=N_0+2^g,\qquad \girth(H)\ge g.}
+\end{equation}
+Existe un emparejamiento perfecto fijo \(P_0\) sobre los vértices nuevos,
+tal que cada emparejamiento perfecto \(m\) de \(G\) se extiende a \(m\cup P_0\)
+en \(H\). Si \(G\) tiene un emparejamiento perfecto, entonces \(\PM(G)\)
+es afínmente isomorfo a una cara expuesta tanto de \(\PM(H)\) como de
+\(\MM(H)\).
+\end{theorem}
+
+El núcleo no necesita ser inducido en \(H\). En particular, se pueden
+añadir aristas entre vértices del núcleo. Los emparejamientos incluidos
+fijos no usan ninguna de esas aristas nuevas.
+
+\subsection{Aristas protegidas}
+
+Sea \(m=2^g\). Se añade un ciclo disjunto \(C_m\) con vértices opuestos
+\(p,q\). Se eligen vértices distintos \(u,v\) de grado dos de \(G\)
+y se añaden \(up\) y \(vq\). Se llama \(B\) a este grafo generador.
+Todas las aristas de \(B\) serán \emph{protegidas}: ninguna operación
+posterior las elimina.
+
+El grafo \(B\) es 2-conexo. Tras eliminar un vértice del núcleo, este
+permanece conexo y sobrevive al menos un enlace. Tras eliminar un vértice
+exterior, el ciclo restante es un camino y sobrevive al menos un enlace.
+En ambos casos el grafo restante completo es conexo.
+
+El grafo \(B\) también tiene cintura al menos \(g\). Un ciclo dentro del
+núcleo ya tiene esa longitud. El ciclo exterior tiene longitud \(m\ge g\).
+Todo ciclo que use un enlace usa ambos y recorre un arco exterior
+de \(p\) a \(q\) de longitud \(m/2\ge g\).
+Fijamos un emparejamiento perfecto alternado \(P_0\) de \(C_m\).
+
+\begin{figure}[htbp]
+\centering
+\input{figures-es/reservoir.tex}
+\caption{\small\itshape Esquema del grafo generador protegido.
+La región sombreada representa el núcleo completo, no un solo ciclo.
+Los vértices deficientes distintos \(u,v\) se unen a vértices opuestos
+\(p,q\) de un ciclo exterior. Cada arco exterior de \(p\) a \(q\) tiene
+\(2^{g-1}\) aristas. Todas las aristas del núcleo, enlaces y ciclo
+sobreviven a cada aumento.}\label{fig:reservoir}
+\end{figure}
+
+Sea \(W\) el conjunto de vértices de grado protegido dos. Las aristas
+adicionales siempre formarán un emparejamiento \(R\) sobre \(W\), disjunto
+de las aristas protegidas. El grafo actual es
+\[
+J=B\cup R.
+\]
+Un vértice de \(W\) no cubierto por \(R\) se llama deficiente.
+Su grado actual es dos; todos los demás vértices tienen grado tres.
+
+\subsection{Siempre existe un vértice distante}
+
+\begin{lemma}[Conteo de vértices distantes]\label{lem:remote}
+Supóngase que \(J=B\cup R\) es simple y tiene cintura al menos \(g\),
+y sean \(a,b\) vértices deficientes distintos. Existe un vértice exterior
+\(w\notin\{p,q\}\) con
+\[
+\operatorname{dist}_J(a,w)\ge g-1,
+\]
+tal que, si \(w\) tiene pareja \(y\) en \(R\), entonces
+\[
+\operatorname{dist}_J(b,y)\ge g-1.
+\]
+\end{lemma}
+
+\begin{proof}
+Sea \(B_J(z,r)\) una bola cerrada del grafo. En un centro de grado dos,
+el grado máximo tres da la cota de búsqueda en anchura
+\begin{equation}\label{eq:ball-bound}
+|B_J(z,r)|\le1+2+2^2+\cdots+2^r=2^{r+1}-1.
+\end{equation}
+Las colisiones de caminos de búsqueda solo disminuyen la cota.
+Para un conjunto de vértices \(T\), sea
+\[
+R(T)=\{y:xy\in R\text{ para algún }x\in T\}.
+\]
+La aplicación que asigna parejas es inyectiva en los vértices cubiertos.
+Como \(b\) pertenece a su propia bola y no está cubierto,
+\[
+|R(B_J(b,g-2))|
+\le |B_J(b,g-2)|-1
+\le 2^{g-1}-2.
+\]
+Por tanto, el conjunto prohibido
+\[
+F=B_J(a,g-2)\cup R(B_J(b,g-2))\cup\{p,q\}
+\]
+satisface
+\[
+|F|\le(2^{g-1}-1)+(2^{g-1}-2)+2=2^g-1.
+\]
+El ciclo exterior tiene \(2^g\) vértices, por lo que contiene
+\(w\notin F\). Las dos condiciones de distancia son precisamente
+las dos exclusiones de bolas.
+\end{proof}
+
+La ausencia del centro \(b\) en la imagen por el emparejamiento aporta
+una unidad de holgura en el conteo estricto. No se exige que los
+conjuntos prohibidos sean disjuntos.
+
+\subsection{Aumento seguro}
+
+\begin{lemma}[Un aumento]\label{lem:augmentation}
+Bajo las hipótesis del Lema~\ref{lem:remote}, puede sustituirse \(R\)
+por un emparejamiento \(R'\) que cubre exactamente dos vértices adicionales,
+retiene todas las aristas protegidas en \(B\cup R'\) y preserva la
+simplicidad y la cintura al menos \(g\).
+\end{lemma}
+
+\begin{proof}
+Elíjase \(w\) como en el Lema~\ref{lem:remote}. Si \(w\) es deficiente,
+se añade \(aw\). Sus extremos son distintos y no adyacentes, y todo ciclo
+nuevo tiene longitud al menos \(\operatorname{dist}_J(a,w)+1\ge g\).
+Se permite que \(w=b\).
+
+En otro caso, \(w\) tiene una única pareja \(y\) en \(R\). Se sustituye
+\begin{equation}\label{eq:switch}
+wy\quad\text{por}\quad aw,\ by.
+\end{equation}
+Los cuatro extremos son distintos: \(a,b\) no están cubiertos, mientras
+\(w,y\) sí. Las dos aristas añadidas son nuevas, pues sus distancias
+anteriores son al menos \(g-1\ge3\). Se preserva el invariante del
+emparejamiento.
+
+Un ciclo nuevo que use exactamente una arista añadida tiene longitud
+al menos \(g\). Si usa ambas, eliminarlas deja dos caminos antiguos
+en \(J-wy\). Hay dos formas posibles de emparejar sus extremos.
+
+Si unen \(a\) con \(b\) y \(w\) con \(y\), sus longitudes son al menos
+\(1\) y \(g-1\), respectivamente: el segundo camino junto con \(wy\)
+formaría un ciclo en \(J\). El nuevo ciclo tiene longitud al menos \(g+2\).
+
+Si unen \(a\) con \(y\) y \(b\) con \(w\), la arista antigua \(wy\)
+y las dos condiciones de distancia implican
+\[
+\operatorname{dist}_J(a,y)\ge g-2,\qquad
+\operatorname{dist}_J(b,w)\ge g-2.
+\]
+El ciclo nuevo tiene entonces longitud al menos \(2(g-2)+2=2g-2\ge g\).
+Así, todos los casos preservan la cota de cintura.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\input{figures-es/augmentation.tex}
+\caption{\small\itshape Esquema del intercambio de \eqref{eq:switch}.
+Los vértices deficientes \(a,b\) pasan a estar cubiertos.
+La arista removible \(wy\) se sustituye por \(aw,by\); las aristas
+protegidas permanecen. Las condiciones bajo los paneles se refieren a
+distancias en el grafo antiguo \(J\). La demostración trata también
+ciclos que contienen ambas aristas nuevas.}\label{fig:augmentation}
+\end{figure}
+
+\subsection{Terminación y cara expuesta}
+
+\begin{proof}[Demostración del Teorema~\ref{thm:completion}]
+El número de vértices de grado dos en cualquier grafo de grados dos o tres
+y orden par es par, por la suma de grados. Siempre que quede un déficit,
+hay dos vértices deficientes distintos. Se aplican los
+Lemas~\ref{lem:remote} y~\ref{lem:augmentation}.
+
+Si el núcleo tiene \(d\) vértices de grado dos, el número inicial de
+déficits en \(B\) es
+\[
+(d-2)+(2^g-2)=d+2^g-4.
+\]
+Cada aumento reduce ese número exactamente en dos. La construcción
+termina, por tanto, después de exactamente
+\begin{equation}\label{eq:operation-count}
+\frac{d+2^g-4}{2}
+\end{equation}
+operaciones. El conjunto de vértices no cambia. El grafo final es cúbico,
+simple y tiene cintura al menos \(g\). Contiene al grafo generador
+protegido 2-conexo \(B\), por lo que es 2-conexo.
+
+El emparejamiento exterior alternado \(P_0\) está protegido. Cada
+emparejamiento perfecto \(m\) del núcleo se extiende a \(m\cup P_0\).
+Para la afirmación sobre caras, supóngase que existe un emparejamiento así y sea
+\[
+E_{\mathrm{keep}}=E(G)\cup P_0,\qquad N=N_0+2^g.
+\]
+Todo emparejamiento \(M\) de \(H\) satisface
+\[
+\chi^M(E_{\mathrm{keep}})\le |M|\le N/2.
+\]
+Hay igualdad exactamente para los emparejamientos perfectos que usan
+solo \(E_{\mathrm{keep}}\). Cada vértice exterior debe entonces usar su
+única arista disponible de \(P_0\), y las aristas del núcleo forman un
+emparejamiento perfecto de \(G\). Por consiguiente,
+\begin{equation}\label{eq:completion-face}
+\MM(H)\cap\{x:x(E_{\mathrm{keep}})=N/2\}
+=\conv\{\chi^{m\cup P_0}:m\text{ perfecto en }G\}.
+\end{equation}
+La misma igualdad vale con \(\PM(H)\) en lugar de \(\MM(H)\).
+Ambas son caras expuestas. La proyección sobre \(E(G)\) y la extensión
+por coordenadas exteriores fijas son aplicaciones afines inversas.
+La cara de \(\MM(H)\) es propia, pues el emparejamiento vacío tiene valor cero.
+\end{proof}
+
+\begin{corollary}[Grafo anfitrión selector completado]\label{cor:host}
+Para todo \(n\ge4\) par y \(g\ge4\) entero, existe un grafo simple cúbico
+y 2-conexo \(H_{n,g}\) de orden
+\begin{equation}\label{eq:host-order}
+N=N_0(g)+2^g
+\end{equation}
+y cintura al menos \(g\). Existe una cara expuesta de \(\MM(H_{n,g})\)
+afínmente isomorfa a \(\PM(K_n)\). Todo emparejamiento perfecto base \(m\)
+tiene un emparejamiento perfecto incluido distinguido \(\widehat m\),
+formado por su extensión única al núcleo y el emparejamiento exterior
+fijo \(P_0\).
+\end{corollary}
+
+\begin{proof}
+Se aplica el Teorema~\ref{thm:completion} al núcleo del
+Lema~\ref{lem:selector} con el espaciado \eqref{eq:spacing} y se compone
+su isomorfismo de caras con el Corolario~\ref{cor:core-affine}.
+\end{proof}

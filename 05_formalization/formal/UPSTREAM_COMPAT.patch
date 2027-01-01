@@ -1,0 +1,155 @@
+--- original/OAI/Combinatorics/BooleanFunctions/Walsh.lean
++++ upstream-compat/OAI/Combinatorics/BooleanFunctions/Walsh.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/AffineSums.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/AffineSums.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/DeterminantNormalization.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/DeterminantNormalization.lean
+@@ -1,4 +1,11 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import OAI.Combinatorics.MatchingPSD.CellAverages
++import PSDHighGirth.UpstreamImports
++import Mathlib.Analysis.Calculus.LocalExtr.Basic
++import Mathlib.Analysis.Calculus.Deriv.Polynomial
++import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/DiagonalCone.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/DiagonalCone.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ import OAI.Combinatorics.MatchingPSD.PSDCompression
+ import OAI.Combinatorics.MatchingPSD.PSDTopology
+ import OAI.Combinatorics.MatchingPSD.MatrixBounds
+--- original/OAI/Combinatorics/MatchingPSD/MatrixBounds.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/MatrixBounds.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import OAI.Combinatorics.MatchingPSD.BitTests
++import PSDHighGirth.UpstreamImports
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/Model.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/Model.lean
+@@ -1,4 +1,12 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import Mathlib.LinearAlgebra.Matrix.PosDef
++import Mathlib.LinearAlgebra.Matrix.Trace
++import Mathlib.Analysis.SpecialFunctions.Pow.Real
++import Mathlib.Order.Lattice.Nat
++import Mathlib.Data.Finset.Card
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/OrthogonalCone.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/OrthogonalCone.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ import OAI.Combinatorics.MatchingPSD.DiagonalCone
+ 
+ namespace OAI
+--- original/OAI/Combinatorics/MatchingPSD/PSDCompression.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/PSDCompression.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ import OAI.Combinatorics.MatchingPSD.PSDEvaluation
+ 
+ namespace OAI
+--- original/OAI/Combinatorics/MatchingPSD/PSDDuality.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/PSDDuality.lean
+@@ -1,6 +1,9 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports and local proof of evaluationCone_convex adapted; theorem statements unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ import OAI.Combinatorics.MatchingPSD.OrthogonalCone
+-import OAI.Combinatorics.MatchingPSD.DeterminantNormalization
+ 
+ namespace OAI
+ 
+@@ -10,8 +13,11 @@
+ variable {I R : Type*} [Fintype I] [Fintype R] [DecidableEq R]
+ 
+ omit [Fintype I] in
+-lemma evaluationCone_convex (B : I → Matrix R R ℝ) : Convex ℝ (evaluationCone B) :=
+-  PerfectMatchingPSD.convex_posSemidef.linear_image (evaluation B)
++lemma evaluationCone_convex (B : I → Matrix R R ℝ) : Convex ℝ (evaluationCone B) := by
++  have h : Convex ℝ {A : Matrix R R ℝ | A.PosSemidef} := by
++    intro A hA C hC a b ha hb _
++    exact (hA.smul ha).add (hC.smul hb)
++  exact h.linear_image (evaluation B)
+ 
+ omit [Fintype I] in
+ lemma evaluationCone_zero (B : I → Matrix R R ℝ) : 0 ∈ evaluationCone B :=
+--- original/OAI/Combinatorics/MatchingPSD/PSDEvaluation.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/PSDEvaluation.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ 
+ namespace OAI
+ 
+--- original/OAI/Combinatorics/MatchingPSD/PSDTopology.lean
++++ upstream-compat/OAI/Combinatorics/MatchingPSD/PSDTopology.lean
+@@ -1,4 +1,8 @@
++/- Compatibility adaptation of OpenAI Math, commit
++   a2bbc6fd79ca59f967fa6599169d1e688ca75185 (Apache-2.0).
++   Modified file (2027-01-01): Imports adapted for the pinned toolchain; declaration bodies unchanged.
++   See the package LICENSE, NOTICE.md and UPSTREAM_COMPAT_MANIFEST.json. -/
+-import Mathlib
++import PSDHighGirth.UpstreamImports
+ import OAI.Combinatorics.MatchingPSD.PSDEvaluation
+ 
+ namespace OAI

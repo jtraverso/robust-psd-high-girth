@@ -1,0 +1,143 @@
+\Needspace{13\baselineskip}
+\section{Imágenes PSD potenciadas y una relajación más gruesa}\label{sec:consequences}
+
+\subsection{Coordenadas intrínsecas de arista}
+
+Para un grafo \(H\) y un exponente real \(r\ge2\), se define la imagen
+PSD dispersa potenciada directamente en sus coordenadas de arista:
+\begin{equation}\label{eq:powered-body}
+\mathcal Q_r(H)=
+\left\{
+\bigl(|Y_{uv}|^r\bigr)_{uv\in E(H)}:
+\begin{array}{l}
+Y\in\mathbb S^{V(H)},\quad I+Y\succeq0,\\
+Y_{uu}=0\quad(u\in V(H)),\\
+Y_{uv}=0\quad(u\ne v,\ uv\notin E(H))
+\end{array}
+\right\}.
+\end{equation}
+Las coordenadas indexadas por no aristas están ausentes del espacio
+ambiente. Para \(H\) libre de triángulos, la identidad con el politopo
+de emparejamientos del Artículo II~\cite{Traverso2026PaperII} da
+\begin{equation}\label{eq:powered-identity}
+\conv\mathcal Q_r(H)=\MM(H)\qquad(r\ge2).
+\end{equation}
+
+\begin{corollary}[Imágenes PSD potenciadas]\label{cor:powered}
+Para todo \(r\ge2\), los Teoremas~\ref{thm:central},
+\ref{thm:accuracy}, \ref{thm:common} y~\ref{thm:fast-common},
+y el Corolario~\ref{cor:fixed-girth}, siguen siendo válidos si sus
+inclusiones se escriben como
+\[
+\conv\mathcal Q_r(H)\subseteq K
+\subseteq(1+\eps)\conv\mathcal Q_r(H),
+\]
+con los mismos anfitriones, errores y cotas inferiores. El espacio
+ambiente es \(\R^{E(H)}\), y se mide el orden del levantamiento
+del mismo modo que antes.
+\end{corollary}
+
+\begin{proof}
+Todos los anfitriones tienen cintura al menos cuatro, por lo que
+son libres de triángulos. Se sustituye \eqref{eq:powered-identity}
+en el teorema correspondiente. La identidad ya está expresada en el
+espacio intrínseco de aristas, así que la sustitución no requiere
+coordenadas adicionales ni otra dimensión de levantamiento.
+\end{proof}
+
+La aplicación \(Y\mapsto(|Y_{uv}|^r)_{uv\in E(H)}\) de
+\eqref{eq:powered-body} es no lineal. Las conclusiones conciernen a los
+órdenes de levantamientos PSD afines de conjuntos convexos que aproximan
+su envolvente convexa.
+
+\subsection{La relajación de grado}
+
+Los mismos grafos admiten una descripción lineal pequeña a una precisión
+más gruesa. Para un grafo \(H\), sea
+\begin{equation}\label{eq:degree-body}
+D(H)=\{x\in\R^{E(H)}:
+x_e\ge0\ (e\in E(H)),\
+x(\delta_H(v))\le1\ (v\in V(H))\}.
+\end{equation}
+
+\begin{proposition}[Una relajación de grado a escala de cintura]\label{prop:degree}
+Si \(H\) es un grafo simple finito de cintura al menos un entero \(g\ge2\),
+entonces
+\begin{equation}\label{eq:degree-sandwich}
+\boxed{\MM(H)\subseteq D(H)
+\subseteq\left(1+\frac{1}{g-1}\right)\MM(H).}
+\end{equation}
+La descripción \eqref{eq:degree-body} usa \(|E(H)|+|V(H)|\)
+desigualdades. Para un grafo cúbico de \(N\) vértices, ese número es
+\(5N/2\).
+\end{proposition}
+
+\begin{proof}
+Todo vector de emparejamiento satisface las desigualdades de no
+negatividad y grado, lo que prueba la primera inclusión.
+Para la segunda, sea \(x\in D(H)\) y \(y=((g-1)/g)x\).
+El teorema del politopo de emparejamientos de Edmonds~\cite{Edmonds1965}
+afirma que las desigualdades de grado, no negatividad y conjunto impar
+\[
+z(E_H[U])\le\frac{|U|-1}{2}
+\qquad(|U|\text{ impar})
+\]
+describen \(\MM(H)\). La no negatividad y las desigualdades de grado
+valen para \(y\). Fijemos un conjunto impar \(U\).
+
+Si \(|U|<g\), el grafo inducido \(H[U]\) no tiene ciclos. Es un bosque,
+por lo que tiene una bipartición \(U=A\mathbin{\dot\cup}B\).
+Sumar las desigualdades de grado en cualquiera de las partes da
+\[
+x(E_H[U])\le\min\{|A|,|B|\}
+\le\frac{|U|-1}{2}.
+\]
+Las aristas que salen de \(U\) no invalidan estas estimaciones, pues
+sus coordenadas son no negativas. Como \(0\le(g-1)/g\le1\), la misma
+desigualdad de conjunto impar vale para \(y\).
+
+Si \(|U|\ge g\), sumar las desigualdades de grado sobre \(U\) da
+\[
+2x(E_H[U])\le |U|.
+\]
+Por tanto,
+\[
+2y(E_H[U])
+\le\frac{g-1}{g}|U|
+\le |U|-1.
+\]
+Se verifican así todas las desigualdades de conjunto impar. El teorema
+de Edmonds da \(y\in\MM(H)\), así que \(x\in(g/(g-1))\MM(H)\),
+como se quería.
+
+Hay una desigualdad de no negatividad por arista y una de grado
+por vértice. En un grafo cúbico, la suma de grados da
+\(2|E(H)|=3N\), luego \(|E(H)|+N=5N/2\).
+\end{proof}
+
+\begin{corollary}[Dos escalas de precisión en los mismos anfitriones]\label{cor:accuracy-gap}
+Cada familia de anfitriones de los Teoremas~\ref{thm:accuracy},
+\ref{thm:common} y~\ref{thm:fast-common} tiene una relajación de grado
+con \(5N/2\) desigualdades lineales explícitas y error relativo
+\(O(1/\log N)\). Sobre los mismos anfitriones, toda aproximación
+a la precisión inversamente polinomial fija correspondiente satisface
+la cota PSD inferior de ese teorema.
+Ambos enunciados se aplican también a las envolventes convexas de
+\eqref{eq:powered-identity}.
+\end{corollary}
+
+\begin{proof}
+Para un anfitrión de cintura objetivo \(g\ge\log_2N-1\), con \(N>4\),
+\[
+\frac{1}{g-1}\le\frac{1}{\log_2N-2}
+=O(1/\log N).
+\]
+La Proposición~\ref{prop:degree} proporciona la descripción lineal
+y el error enunciados. Se aplica el teorema de cota inferior
+correspondiente a error \(N^{-a}\) y luego el
+Corolario~\ref{cor:powered} para las imágenes PSD potenciadas.
+\end{proof}
+
+Para cada \(a>0\) fijo, el error \(N^{-a}\) es menor, para \(N\) suficientemente grande, que
+\(1/\log N\). Las dos conclusiones conciernen, por tanto, a escalas
+de precisión distintas. No determinan la transición entre ellas.

@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "client_date": "2027-01-01",
+  "publication_status": "Preprint 1.0",
+  "status": "FORMAL EXECUTION PASS — independent GitHub-hosted replay",
+  "scope": "28 numbered statements mapped to the audited source tree. The publication changes the title blocks, documentation and cross-platform file ordering in the inventory checker. Lean source bytes are unchanged.",
+  "path_base": "package root",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "release_commit": "470d5ce1400764999581fd26d5d72b00d990b0f4"
+  },
+  "mathlib_revision": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "build": {
+    "command": "./lakew build PSDHighGirth",
+    "cwd": "05_formalization/formal",
+    "exit_code": 0,
+    "jobs": 3829,
+    "log": "04_integrity/independent-replay/logs/aggregate-build.log",
+    "sha256": "133aab5bc89c2ff473f201aa990ab32d8cdb84880640e440dace9e1ca4c5ad04"
+  },
+  "kernel_audit": {
+    "command": "./lakew env lean Audit.lean",
+    "cwd": "05_formalization/formal",
+    "exit_code": 0,
+    "declarations": 3337,
+    "theorem_declarations": 2736,
+    "count_note": "The theorem count includes private and compiler-generated auxiliary proofs, not independent new results.",
+    "namespaces": [
+      "PSDHighGirth",
+      "OAI",
+      "MatchingPolytope",
+      "PSDEdmonds"
+    ],
+    "private_declarations_included": true,
+    "definitions_included": true,
+    "unsafe_declarations_rejected": true,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "additional_axioms": [],
+    "log": "04_integrity/independent-replay/logs/axiom-audit-1.log",
+    "sha256": "d534f6bfd5733ba178837832b58ba8fc81762173ac78192cb7e4d8aa319c0345"
+  },
+  "source_integrity": {
+    "record": "05_formalization/formal/SOURCE_INTEGRITY.json",
+    "sha256": "195704bbc312dbd3de12cb362901110fa21e4189304f61331abef9fc848ac18b",
+    "log": "04_integrity/independent-replay/logs/source-integrity.log",
+    "log_sha256": "4eae11a6c013dc42f6c0979e80f023393fab6e916fec6eb64024b6356b05b0b8",
+    "project_modules": 150,
+    "active_dependency_modules": 23,
+    "compatibility_modules": {
+      "upstream-compat": 11,
+      "paperii-compat": 12
+    },
+    "active_lean_files": 173,
+    "original_openai_files_verified": 80,
+    "original_paperii_files_verified": 25,
+    "pinned_original_files_verified": 105,
+    "paths_relative_to": "05_formalization"
+  },
+  "execution_record": {
+    "path": "04_integrity/independent-replay/REBUILD_RECEIPT.json",
+    "sha256": "bf35a2eb57458199d02e0d90b8ee76aef031d642859bfde242eb807c1a6f2a89"
+  },
+  "manuscript_wrappers": [
+    {
+      "module": "PSDHighGirth.ManuscriptCentral",
+      "declaration": "PSDHighGirth.Manuscript.central_barrier_inverse_order",
+      "purpose": "Literal 1/N approximation and sqrt(N/log N) form of the central theorem."
+    },
+    {
+      "module": "PSDHighGirth.ManuscriptSource",
+      "declaration": "PSDHighGirth.ManuscriptSourceAudit.actual_factor_order_exponential",
+      "purpose": "Exponential lower bound for arbitrary real PSD factors of the explicitly expanded shifted odd-cut/perfect-matching matrix."
+    }
+  ],
+  "semantic_correspondence": {
+    "record": "02_validation/MANUSCRIPT-COVERAGE.md",
+    "theorem_map": "05_formalization/THEOREM_MAP.md",
+    "boundary": "Compilation and axiom auditing do not by themselves establish equivalence of prose and formal statements; consult the separate statement correspondence and semantic reviews."
+  },
+  "no_unproved_research_inputs": true,
+  "certo_output_is_not_a_proof_premise": true,
+  "source_shift_certified": "1/2",
+  "independent_kernel_implementation_claimed": false,
+  "outside_claimed_scope": [
+    "Positive-shift source for every rho in (0,1)",
+    "Constant-error hardness",
+    "Sharp transition up to inverse logarithmic error",
+    "Uniformity for an accuracy exponent tending to zero with graph order",
+    "Priority and novelty determination",
+    "The other six research routes in the original note"
+  ],
+  "new_checked_endpoints": [
+    "PSDHighGirth.ExactPerfectMatching.exact_perfect_matching_exponential",
+    "PSDHighGirth.FixedGirth.fixed_girth_inverse_order",
+    "PSDHighGirth.FastCommonFamily.universal_family",
+    "PSDHighGirth.FastCommonFamily.family_order_tends_to_infinity",
+    "PSDHighGirth.FastCommonFamily.every_polynomial",
+    "PSDHighGirth.FastCommonConsequences.fast_common_intrinsic",
+    "PSDHighGirth.FastCommonConsequences.fixed_girth_intrinsic"
+  ],
+  "fresh_project_build": true,
+  "pinned_dependency_cache_reused": true,
+  "external_independent_review_claimed": false,
+  "version": "1.0",
+  "independent_execution_environment": true,
+  "formal_source_commit": "6dded0957cc3cbaa48e0368e6ef1166bc523ef7f",
+  "independent_replay": {
+    "run_id": 53201307523,
+    "job_id": 164748865404,
+    "artifact_id": 18426182981,
+    "archive": "04_integrity/independent-replay/original-artifact.zip",
+    "archive_sha256": "38e2462e2cd2b9663431d23378554a34ecb6fb6ad6a788a47bf1914c1496e44b",
+    "audit_matches_baseline_byte_for_byte": true,
+    "new_proof_changes_after_replay": false
+  }
+}

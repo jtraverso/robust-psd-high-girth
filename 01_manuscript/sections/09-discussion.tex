@@ -1,0 +1,27 @@
+\section{Further questions}\label{sec:discussion}
+
+The additive completion makes the cost of enforcing exact degree three
+independent of the number of core deficits. The remaining size cost in
+the present construction is the selector order
+\(N_0=\Theta(n^2g)\). At logarithmic girth, this cost produces the factor
+\(\sqrt{\log N}\) in the denominator of the main exponent.
+Proposition~\ref{prop:parameter-ceiling} explains why changing only the
+balancing parameter does not remove that factor within the current
+selector and test system. Removing the loss by this route would require a
+different selector encoding or different valid tests; rebalancing these
+same uniformly spaced selectors is insufficient.
+
+The accuracy scale is a second question. Theorems~\ref{thm:accuracy}
+and~\ref{thm:common} establish difficulty at every fixed
+inverse-polynomial error. Proposition~\ref{prop:degree} gives a
+linear-size relaxation at error \(O(1/\log N)\) on the same hosts.
+The behavior between these scales remains open. In particular, this
+paper does not determine the sharp approximation threshold or prove
+a lower bound at constant error.
+
+Finally, Theorem~\ref{thm:fast-common} improves the common-family rate
+by slowing the growth of the girth parameter. The quadratic choice in
+Theorem~\ref{thm:common} remains a simpler example. Neither rate is
+asserted to be optimal among graph families chosen before the accuracy
+exponent. This quantifier question is separate from optimizing a family
+for one fixed value of \(a\).

@@ -1,0 +1,209 @@
+{
+  "repository": "jtraverso/edmonds-matching-polytope",
+  "commit": "77e713e7bc10c748ca9b82ef9815560de33c54c6",
+  "original_file_count": 25,
+  "active_file_count": 12,
+  "archive_only_file_count": 13,
+  "files": [
+    {
+      "path": "MatchingPolytope/Defs.lean",
+      "original_git_blob": "c7b88e54941f4a2c03ecc901f0be5fe8f0bffa13",
+      "original_sha256": "b0592adc601a2204dfcf8154adc4f9c4096021bdc49d6e30ec044a246c479e88",
+      "status": "active compiled dependency",
+      "compat_sha256": "0461373cbdc16f481b2ec8a3631da718307daccd71245b68937f86678c00c08e",
+      "changes": "imports and prominent modification notice; proof text unchanged"
+    },
+    {
+      "path": "MatchingPolytope/Glue.lean",
+      "original_git_blob": "9ef390ee78395f65adde7e45f07e60096636f479",
+      "original_sha256": "2a705f03a8da10e0359a237b0aa496bb29ee6e24407bc63137971cf3e9d7f2be",
+      "status": "active compiled dependency",
+      "compat_sha256": "2a705f03a8da10e0359a237b0aa496bb29ee6e24407bc63137971cf3e9d7f2be",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/Induction.lean",
+      "original_git_blob": "3bc70a9867144b5ed4e91f5bd23eeb7de280787f",
+      "original_sha256": "a3098a65e3d742b2c4dd400cce532051901ba72818bb3efe310e244d43681718",
+      "status": "active compiled dependency",
+      "compat_sha256": "a3098a65e3d742b2c4dd400cce532051901ba72818bb3efe310e244d43681718",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/Matching.lean",
+      "original_git_blob": "d277de537574f1574725ac241871af8585092a35",
+      "original_sha256": "c6b88b1e6d97c5b33997e28235ef7f2c25cba43c588004d2e9f10ceed57db44f",
+      "status": "active compiled dependency",
+      "compat_sha256": "c6b88b1e6d97c5b33997e28235ef7f2c25cba43c588004d2e9f10ceed57db44f",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/Multigraph.lean",
+      "original_git_blob": "305975b72f32a45b559b5b3906f2c3bf9057c852",
+      "original_sha256": "2f0cd6b6513a63c95329deffca4e54451ce95cd09333a3642696729a6c1fdb3e",
+      "status": "active compiled dependency",
+      "compat_sha256": "b2d0f57b0282c956fd17f3038a8221258b34e3a3139a3520b3a95127f890b94f",
+      "changes": "imports and prominent modification notice; proof text unchanged"
+    },
+    {
+      "path": "MatchingPolytope/PSDAdaptiveBound.lean",
+      "original_git_blob": "fa3b379bc847fefa030d4554a7dd8b0419e9529d",
+      "original_sha256": "c704eb4393f53094c8577a9d67bf5a3bc7b9bd14243805968b4d5f4081170a0a",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDAudit.lean",
+      "original_git_blob": "71a7bacf7308a16ccb7fc20e6d01883cdc467ceb",
+      "original_sha256": "2c9ac719d7e113f6ee0c9677e390d736116a760e303e70dbfcfca721d4eb5546",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDBaselineAudit.lean",
+      "original_git_blob": "c00b0bddff1979cadb780e2606a35ecf85b164ef",
+      "original_sha256": "bd5bb8b6ef4b13030f976e2bf0b5e5865012fe6087102644b9a7457658be4ce0",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDBlossom.lean",
+      "original_git_blob": "e0e08c444cf3ab051c569aff6b764474fa5a8f12",
+      "original_sha256": "dac83a191fa2023ff5c5fcf4a7df8a930088b32d073fea89792dafd58898fca5",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDBlossomRank.lean",
+      "original_git_blob": "c119d53fec4cc6245c3607c6e9dc9e6bd38c3f5f",
+      "original_sha256": "834ab0e70d655ee6243f84a42f59b1828a1e5a475df45361c237fc414d0e3493",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDClassification.lean",
+      "original_git_blob": "868261322ea5ee377740d55d9adf91785b9ca0a2",
+      "original_sha256": "b684badea177efca095306d4db0cf125446f8235eb03a0ccce38271474cb5721",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDConsequences.lean",
+      "original_git_blob": "32588e63579b5c682b58da60af87fe678bf9c194",
+      "original_sha256": "6679293b47f0bf7a704a2fae4a1a620eda40fd1d695edb9a2556a538134f3cae",
+      "status": "active compiled dependency",
+      "compat_sha256": "6679293b47f0bf7a704a2fae4a1a620eda40fd1d695edb9a2556a538134f3cae",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/PSDDegreeOne.lean",
+      "original_git_blob": "bfbd3711984cf228e38c0a96ee24f30b14b5335c",
+      "original_sha256": "97bc88eccd25e43b4fba4c4ccdf93ea7de67bc485ca49d856b9ff71462c50cea",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDEdmonds.lean",
+      "original_git_blob": "cf5e4f9f43fd9eb6b36952c3490e2e3494c1abd4",
+      "original_sha256": "50573664a84e5bd26ec860d2fd9a96666b506f01620ef48aa10fd5fe9820cfef",
+      "status": "active compiled dependency",
+      "compat_sha256": "50573664a84e5bd26ec860d2fd9a96666b506f01620ef48aa10fd5fe9820cfef",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/PSDFrobenius.lean",
+      "original_git_blob": "58ee3b12e4d2f428bb0b82947456c027ddacb7be",
+      "original_sha256": "d05678af8103711bc8203e9b5409d0942cd2c41aec2252b5558ce6930ffe457d",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDInertia.lean",
+      "original_git_blob": "8996cce2da0f328a12e97daf20605c16c95ba4d2",
+      "original_sha256": "60d8de5fb65ec8517993d9ed8f501387c8deb2c8ae533de17ce769c5150a3284",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDMatrix.lean",
+      "original_git_blob": "56c8064a2f91480addcafb1d655f170770291a3e",
+      "original_sha256": "adfd11424c9a516c5898fb2530e24e7761229a13fd18dbca9a66c7cd7a867f9b",
+      "status": "active compiled dependency",
+      "compat_sha256": "adfd11424c9a516c5898fb2530e24e7761229a13fd18dbca9a66c7cd7a867f9b",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/PSDMoments.lean",
+      "original_git_blob": "baa9f8fe1808b6166f17f876866bbe6774313539",
+      "original_sha256": "73d065dac253f144ae3fe4b143f19669736ef4080c68d38adeeb0523f9f691dd",
+      "status": "active compiled dependency",
+      "compat_sha256": "5e48de3c558dc247ca3c5362d8e4eecfd39fa3232a36eab65a78d6781a3c1569",
+      "changes": "imports and prominent modification notice; proof text unchanged"
+    },
+    {
+      "path": "MatchingPolytope/PSDPowers.lean",
+      "original_git_blob": "a4c290a20ed1f3d53c00e21ea73512b9126cb6e8",
+      "original_sha256": "767c7361592691ac6742150253a9747650590fb1f5aa5ec5d9577b1b9c8d6d86",
+      "status": "active compiled dependency",
+      "compat_sha256": "767c7361592691ac6742150253a9747650590fb1f5aa5ec5d9577b1b9c8d6d86",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/PSDRawPath.lean",
+      "original_git_blob": "6a8cf9d306cd53efcf080a1ec9a432d73479f2b0",
+      "original_sha256": "9b0f14b3d8676a8db387189c7bfd16d2e00866a1999c3d9d6fcaffbd1e695f62",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDSharpness.lean",
+      "original_git_blob": "61a10a7608796833020537e151e1a538c1379200",
+      "original_sha256": "dc2309b42560df9c656c2615e5e19308d25e56909b8651c7981f1075e5d81eae",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDStarClassification.lean",
+      "original_git_blob": "48d6a3d4dc1b4fc841981d6498a692dfcdd29959",
+      "original_sha256": "2ac29772abd888c82081a9aac0869f6c9a9b3839456f11c33b54e47e294903c3",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PSDStarSufficiency.lean",
+      "original_git_blob": "b1e2f0e7bb1374275048698b79e7a21b2c58d367",
+      "original_sha256": "da9c53ced8fc98431ef1d9b59c26cdad5343e87d0f9abf9b6f767ec1b9fbde95",
+      "status": "archived original only; not in active import closure",
+      "compat_sha256": null,
+      "changes": "No active copy; immutable original retained."
+    },
+    {
+      "path": "MatchingPolytope/PerfectMatchingPolytope.lean",
+      "original_git_blob": "6919318e32109f0b359dd14e55475d5a1b0b9eb2",
+      "original_sha256": "c3eb5521a6b139c7e2df9fed789086911d5592877719bbe88ff3a5f7fb0beefc",
+      "status": "active compiled dependency",
+      "compat_sha256": "c3eb5521a6b139c7e2df9fed789086911d5592877719bbe88ff3a5f7fb0beefc",
+      "changes": "none"
+    },
+    {
+      "path": "MatchingPolytope/Shrink.lean",
+      "original_git_blob": "73762c7818494beb47343c407f45140a44a3ed4c",
+      "original_sha256": "64753d7577fb8d4c63cb5429ccf568cb2fdbeb712e73f0885097136372b88594",
+      "status": "active compiled dependency",
+      "compat_sha256": "64753d7577fb8d4c63cb5429ccf568cb2fdbeb712e73f0885097136372b88594",
+      "changes": "none"
+    }
+  ]
+}

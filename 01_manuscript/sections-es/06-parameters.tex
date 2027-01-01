@@ -1,0 +1,389 @@
+\section{Equilibrio de los parámetros}\label{sec:parameters}
+
+La construcción tiene dos costos: el núcleo selector tiene orden
+\(N_0(g)=\Theta(n^2g)\) y el ciclo exterior tiene orden \(2^g\).
+La cota inferior fuente es exponencial en \(n\). Esta sección elige \(g\)
+para que el presupuesto de aproximación permita el mayor tamaño fuente
+con la cintura logarítmica requerida.
+
+\subsection{Una familia para cada precisión prescrita}
+
+Fijemos \(a>0\) y sea
+\[
+b=\min\{a,1\}.
+\]
+Para cada \(n\ge4\) par, sea \(g=g(n,b)\) el menor entero \(g\ge4\) para el cual
+\begin{equation}\label{eq:balance-choice}
+2^{bg}\ge N_0(g).
+\end{equation}
+Tal entero existe: con \(n\) fijo, el Lema~\ref{lem:selector-size}
+acota \(N_0(g)\) por una función lineal de \(g\), mientras \(2^{bg}\)
+crece exponencialmente.
+
+\begin{lemma}[Tamaño equilibrado]\label{lem:balance}
+Para esta elección de \(g\), sean \(X=2^g\) y \(N=N_0(g)+X\).
+Entonces
+\begin{equation}\label{eq:balance-bounds}
+N_0(g)\le X^b<2N_0(g),
+\qquad
+X<N\le2X.
+\end{equation}
+Además,
+\begin{equation}\label{eq:balance-budget}
+g\ge\log_2N-1,
+\qquad
+N^{-a}N_0(g)\le1.
+\end{equation}
+Cuando \(n\) tiende a infinito a través de enteros pares,
+\begin{equation}\label{eq:source-size}
+n=\Theta_b\!\left(\frac{N^{b/2}}{\sqrt{\log N}}\right).
+\end{equation}
+Una dirección explícita de esta estimación es
+\begin{equation}\label{eq:source-size-explicit}
+n\ge
+\sqrt{\frac{\log 2}{2}}\,
+\frac{N^{b/2}}{\sqrt{\log N}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Para \(g=4\), el núcleo tiene orden \(n(2n-3)\ge20\), mientras
+\(2^{4b}\le16\). Así, el \(g\) mínimo es mayor que cuatro.
+La minimalidad y la monotonía del orden del núcleo dan
+\[
+N_0(g)\le2^{bg}
+<2^bN_0(g-1)\le2N_0(g).
+\]
+Como \(b\le1\), también \(N_0(g)\le X^b\le X\).
+Se siguen las cotas de orden en \eqref{eq:balance-bounds}.
+En particular, \(N\le2^{g+1}\), que prueba la desigualdad de escala de cintura.
+Como \(a\ge b\) y \(N\ge X\ge1\),
+\[
+N^a\ge X^a\ge X^b\ge N_0(g).
+\]
+Este es el presupuesto de aproximación requerido.
+
+El primer par de cotas implica
+\[
+N^b=\Theta_b(N_0(g))=\Theta_b(n^2g).
+\]
+El segundo par da \(g=\log_2N+O(1)\). Ambas estimaciones prueban
+\eqref{eq:source-size}. Para la cota inferior explícita, usamos
+\(2^b\le2\) y el Lema~\ref{lem:selector-size}:
+\[
+N^b\le2^bX^b<4N_0(g)\le2n^2g
+<\frac{2}{\log 2}\,n^2\log N.
+\]
+Reordenar demuestra \eqref{eq:source-size-explicit}.
+\end{proof}
+
+\begin{proof}[Demostración de los Teoremas~\ref{thm:accuracy} y~\ref{thm:central}]
+Para cada \(n\) par suficientemente grande, se elige el anfitrión
+\(H_{n,g(n,b)}\) del Corolario~\ref{cor:host}. Es simple, cúbico y
+2-conexo. Su cintura es al menos \(g\ge\log_2N-1\), por el
+Lema~\ref{lem:balance}. Su orden tiende a infinito porque
+\(N\ge N_0(g)\ge n\).
+
+Sea \(\eps=N^{-a}\). El presupuesto de \eqref{eq:balance-budget}
+permite aplicar el Corolario~\ref{cor:host-exponential} a todo
+conjunto entre las inclusiones prescritas. Con \(\beta>0\) del
+Teorema~\ref{thm:source},
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1.
+\]
+Para \(n\) suficientemente grande, el lado derecho es al menos
+\(2^{\beta n/2}\). La ecuación~\eqref{eq:source-size-explicit} da
+\begin{equation}\label{eq:balanced-final}
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge
+2^{\,c\,N^{b/2}/\sqrt{\log N}},
+\qquad
+c=\frac{\beta}{2}\sqrt{\frac{\log 2}{2}}>0.
+\end{equation}
+Esto prueba el Teorema~\ref{thm:accuracy}. La constante se puede elegir
+independientemente de \(a\); la familia se elige usando \(b\).
+Para todo \(a\ge1\), \(b=1\), por lo que se usa la misma familia.
+Equivalentemente, su garantía a error \(1/N\) se aplica a todo
+error menor \(N^{-a}\).
+Por último, fijar \(a=1\) en \eqref{eq:balanced-final} da
+\(N^{1/2}/\sqrt{\log N}=\sqrt{N/\log N}\), lo que prueba el
+Teorema~\ref{thm:central}.
+\end{proof}
+
+El equilibrio también determina con más precisión la cintura objetivo.
+
+\begin{proposition}[Escala crítica]\label{prop:critical-scale}
+Para \(0<b\le1\) fijo, la elección mínima en \eqref{eq:balance-choice}
+satisface
+\begin{equation}\label{eq:critical-girth}
+g=\frac{2}{b}\log_2 n+
+  \frac{1}{b}\log_2\log_2 n+O_b(1).
+\end{equation}
+El orden completado satisface
+\begin{equation}\label{eq:critical-order}
+N=\Theta_b\!\bigl(n^{2/b}(\log n)^{1/b}\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Por \eqref{eq:balance-bounds} y el Lema~\ref{lem:selector-size},
+\(2^{bg}=\Theta(n^2g)\). Tomar logaritmos de base dos da
+\begin{equation}\label{eq:critical-log}
+bg=2\log_2n+\log_2g+O(1).
+\end{equation}
+Esto implica primero \(g=\Omega_b(\log n)\), pues \(g\ge4\).
+Para una cota superior, se usa
+\(\log_2g\le (b/2)g+C_b\), donde \(C_b\) depende solo de \(b\).
+Sustituir en \eqref{eq:critical-log} da \(g=O_b(\log n)\).
+Por tanto,
+\[
+\log_2g=\log_2\log_2n+O_b(1).
+\]
+Sustituir nuevamente en \eqref{eq:critical-log} prueba
+\eqref{eq:critical-girth}. Exponenciar esta estimación y usar
+\(2^g<N\le2^{g+1}\) demuestra \eqref{eq:critical-order}.
+\end{proof}
+
+\subsection{Cintura objetivo fija}
+
+\begin{corollary}[Cintura objetivo fija]\label{cor:fixed-girth}
+Para todo entero \(g\ge4\), existen una constante \(c_g>0\) y grafos
+simples finitos, cúbicos y 2-conexos \(H\) arbitrariamente grandes,
+de orden \(N\) y cintura al menos \(g\), tales que
+\[
+\MM(H)\subseteq K\subseteq(1+N^{-1})\MM(H)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{c_g\sqrt N}.
+\]
+\end{corollary}
+
+\begin{proof}
+Se mantiene \(g\) fijo y se hace tender a infinito el orden fuente par \(n\).
+El selector y la completación aditiva dan
+\[
+N=N_0(n,g)+2^g,
+\qquad N_0(n,g)\le n^2g/2,
+\qquad N\le(g+2^g)n^2.
+\]
+Para \(\eps=1/N\), el presupuesto \(\eps N_0\le1\) es automático.
+El Corolario~\ref{cor:host-exponential} da
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{\beta n}-1\), que es
+al menos \(2^{\beta n/2}\) para \(n\) suficientemente grande. Basta tomar
+\[
+c_g=\frac{\beta}{2\sqrt{g+2^g}}>0.
+\]
+Los órdenes de los anfitriones no están acotados, pues \(N\ge n\).
+\end{proof}
+
+El corolario aísla el costo de exigir cintura logarítmica en esta
+construcción. Para \(g\) fijo, el orden del selector es \(\Theta_g(n^2)\);
+elegir \(g=\Theta(\log N)\) introduce el factor \(\sqrt{\log N}\)
+en el denominador de la cota del tamaño fuente. Tomar \(g=4\) ya hace
+que los anfitriones sean libres de triángulos, como requiere la identidad
+del Artículo II.
+
+\subsection{Una familia para todas las precisiones fijas}
+
+Un ciclo exterior mayor permite fijar la familia antes de elegir
+el exponente de precisión. Para \(k\ge0\), se toma
+\begin{equation}\label{eq:common-parameters}
+h=k+4,\qquad n_k=2^h,\qquad g_k=h^2,
+\end{equation}
+y \(J_k=H_{n_k,g_k}\). Escribimos
+\[
+C_k=N_0(g_k),\qquad V_k=C_k+2^{h^2}.
+\]
+Aquí \(C_k\) se evalúa con tamaño fuente \(n_k\).
+Estas elecciones no dependen de \(a\).
+
+\begin{lemma}[Estimaciones de la familia común]\label{lem:common-limits}
+Para cada \(k\ge0\),
+\begin{equation}\label{eq:common-order}
+2^{h^2}<V_k\le2^{h^2+1},
+\qquad
+g_k\ge\log_2V_k-1.
+\end{equation}
+Cuando \(k\) tiende a infinito,
+\begin{equation}\label{eq:common-limits}
+\frac{C_k}{2^{h^2}}\longrightarrow0,
+\qquad
+\log_2V_k-h^2\longrightarrow0.
+\end{equation}
+Para todo \(a>0\) fijo,
+\begin{equation}\label{eq:common-budget-limit}
+V_k^{-a}C_k\longrightarrow0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+El Lema~\ref{lem:selector-size} da
+\[
+\frac{1}{9}\,2^{2h}h^2\le C_k
+\le\frac{1}{2}\,2^{2h}h^2.
+\]
+Para enteros \(h\ge4\), la desigualdad elemental \(h^2/2\le2^h\) da
+\[
+C_k\le2^{3h}\le2^{h^2}.
+\]
+Esto prueba \eqref{eq:common-order}. Para los límites, la cota más
+fina del núcleo da
+\[
+0\le\frac{C_k}{2^{h^2}}
+\le\frac{h^2}{2}\,2^{2h-h^2}\longrightarrow0.
+\]
+El resto logarítmico es
+\[
+\log_2V_k-h^2
+=\log_2\!\left(1+\frac{C_k}{2^{h^2}}\right),
+\]
+que tiende a cero por continuidad. Finalmente, \(V_k\ge2^{h^2}\)
+implica, para \(a>0\) fijo,
+\[
+0\le V_k^{-a}C_k
+\le\frac{h^2}{2}\,2^{2h-ah^2}\longrightarrow0.
+\]
+El término cuadrático negativo domina los términos lineales y logarítmicos
+del exponente.
+\end{proof}
+
+\begin{proof}[Demostración del Teorema~\ref{thm:common}]
+Los anfitriones \(J_k\) son simples, cúbicos y 2-conexos. Sus órdenes
+tienden a infinito y \eqref{eq:common-order} da la cota de cintura.
+Se fija \(a>0\) solo después de elegir esta familia.
+La ecuación~\eqref{eq:common-budget-limit} da \(V_k^{-a}C_k\le1\)
+para \(k\) suficientemente grande. Como \(n_k\) también tiende a infinito,
+el Corolario~\ref{cor:host-exponential} da
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge2^{\beta 2^h}-1
+\ge2^{(\beta/2)2^h}
+\]
+para \(k\) suficientemente grande. Por otra parte, \eqref{eq:common-order} implica
+\[
+2^{\sqrt{\log_2V_k}}
+\le2^{\sqrt{h^2+1}}\le2^{h+1}.
+\]
+Por tanto,
+\[
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)
+\ge2^{\,c_0\,2^{\sqrt{\log_2V_k}}},
+\qquad c_0=\beta/4>0.
+\]
+La constante \(c_0\) es independiente de \(a\). Solo el umbral
+para \(k\) depende del exponente de precisión.
+\end{proof}
+
+\begin{corollary}[Complejidad superpolinomial]\label{cor:superpolynomial}
+Para todo \(a>0\) y \(d>0\) fijos, todos los miembros suficientemente
+grandes de la familia común satisfacen
+\[
+\MM(J_k)\subseteq K\subseteq(1+V_k^{-a})\MM(J_k)
+\quad\Longrightarrow\quad
+\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge V_k^d.
+\]
+\end{corollary}
+
+\begin{proof}
+Sea \(u=\sqrt{\log_2V_k}\), que tiende a infinito.
+La comparación deseada de logaritmos es \(c_0 2^u\ge d u^2\).
+Vale para \(k\) suficientemente grande porque \(2^u/u^2\) tiende a infinito.
+Se aplica el Teorema~\ref{thm:common}.
+\end{proof}
+
+\subsection{Una familia común más rápida}
+
+\begin{proof}[Demostración del Teorema~\ref{thm:fast-common}]
+Para \(h=k+8\), se elige orden fuente \(n_h=2^h\), cintura objetivo
+\(g_h=h\lceil\log_2h\rceil\) y anfitrión completado \(F_k\) antes de
+fijar el exponente de precisión. Escribimos \(W_k=C_h+2^{g_h}\), donde
+\(C_h=N_0(n_h,g_h)\). Como \(g_h\le h^2\le2^h\) para \(h\ge8\),
+la estimación del núcleo da
+\[
+C_h\le 2^{3h}.
+\]
+También \(g_h\ge3h\), así que
+\[
+2^{g_h}<W_k\le2^{g_h+1}.
+\]
+Esto da la cintura logarítmica requerida y \(W_k\to\infty\).
+Para cada \(a>0\) fijo y todo \(h\) suficientemente grande,
+\(a\lceil\log_2h\rceil\ge3\), y entonces
+\[
+W_k^{-a}C_h\le2^{3h-ag_h}\le1.
+\]
+Por ello el Corolario~\ref{cor:host-exponential} da
+\(\xc_{\mathrm{psd}}^{\mathrm{aff}}(K)\ge2^{c2^h}\) para \(h\) suficientemente grande,
+con un \(c>0\) fijo.
+
+Resta expresar el exponente en términos del orden del anfitrión.
+Sea \(M=\log_2W_k\). Para \(h\ge8\),
+\[
+h\le g_h\le M\le h(\log_2h+1)+1
+\le\tfrac32h\log_2h.
+\]
+Como \(\log_2M\ge\log_2h>0\),
+\[
+\frac{M}{2\log_2M}\le\frac34h,
+\qquad
+W_k^{1/(2\log_2\log_2W_k)}\le2^{3h/4}.
+\]
+Finalmente, \(2^{3h/4}\le c2^h\) para \(h\) suficientemente grande;
+por ejemplo, basta \(h\ge4\log_2(1/c)\).
+Sustituir en la cota de transferencia prueba la tasa enunciada.
+La sucesión de anfitriones se eligió antes de \(a\); solo su umbral
+depende de \(a\).
+\end{proof}
+
+\subsection{El límite de la elección de parámetros actual}
+
+La pérdida logarítmica tiene una interpretación precisa para esta
+construcción. El enunciado siguiente se refiere al tamaño fuente
+accesible mediante los selectores y tests afines especificados.
+
+\begin{proposition}[Un techo para los parámetros actuales]\label{prop:parameter-ceiling}
+Sean \(a>0\), \(b=\min\{a,1\}\) y \(H_{n,g}\) un anfitrión selector
+completado con \(n\ge4\) par, \(g\ge4\) y orden \(N\).
+Supóngase que
+\[
+g\ge\log_2N-1
+\]
+y todos los tests \eqref{eq:test} con \(\rho=1/2\) son no negativos
+sobre \((1+N^{-a})\MM(H_{n,g})\). Entonces
+\begin{equation}\label{eq:parameter-ceiling}
+N_0(g)\le\frac52N^b,
+\qquad
+n\le\sqrt{45\log 2}\,
+       \frac{N^{b/2}}{\sqrt{\log N}}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+La cardinalidad impar retenida máxima satisface \(s_*\ge n/4\).
+También \(L\ge5\) y \(s_*\ge1\), así que \(Ls_*\ge5\).
+En consecuencia,
+\[
+N_0=nL\le4Ls_*\le5(Ls_*-1)=5D.
+\]
+Por la Proposición~\ref{prop:exact-budget}, la validez de los tests
+fuerza \(N^{-a}D\le1/2\). Así, \(N_0\le(5/2)N^a\).
+Combinar con \(N_0\le N\) prueba la primera desigualdad de
+\eqref{eq:parameter-ceiling}.
+
+La cota inferior del núcleo da
+\[
+n^2g\le9N_0\le\frac{45}{2}N^b.
+\]
+Aquí \(N\ge2^g\ge16\). Por tanto, la escala logarítmica supuesta implica
+\[
+g\ge\log_2N-1\ge\frac{\log N}{2\log 2}.
+\]
+Combinar las dos últimas expresiones y tomar raíces cuadradas prueba
+la segunda desigualdad.
+\end{proof}
+
+Juntas, \eqref{eq:source-size} y \eqref{eq:parameter-ceiling} muestran que
+la elección equilibrada alcanza la escala de tamaño fuente disponible
+salvo factores constantes. Esta es una restricción del argumento de
+selectores y tests actual. No es una cota superior de complejidad de
+extensión PSD, ni excluye una cota inferior más fuerte obtenida con
+otros selectores u otros tests válidos.

@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=0.94cm,y=0.85cm,
+  vertex/.style={circle,fill=white,draw=black,inner sep=1.8pt},
+  port/.style={circle,fill=white,draw=inkblue,line width=0.8pt,inner sep=2.4pt}]
+\draw[gray!60,line width=0.7pt] (1,0)--(9,0);
+\foreach \a/\b in {1/2,3/4,6/7,8/9}
+  \draw[inkblue,line width=2.2pt] (\a,0)--(\b,0);
+\draw[gray!70,dashed] (1,0)--(1,1.15);
+\draw[warmred,line width=1.7pt] (5,0)--(5,1.15);
+\draw[gray!70,dashed] (9,0)--(9,1.15);
+\foreach \j in {1,...,9}{
+  \node[vertex] at (\j,0) {};
+  \node[font=\small,below=4pt] at (\j,0) {\(\j\)};
+}
+\foreach \j in {1,5,9}\node[port] at (\j,0) {};
+\node[font=\small,above] at (5,1.15) {chosen external edge};
+\node[font=\small,above] at (1,1.15) {port};
+\node[font=\small,above] at (9,1.15) {port};
+\draw[decorate,decoration={brace,mirror,amplitude=4pt},gray!80]
+ (1,-0.6)--(4,-0.6) node[midway,below=6pt,font=\small,text=black!70] {even path};
+\draw[decorate,decoration={brace,mirror,amplitude=4pt},gray!80]
+ (6,-0.6)--(9,-0.6) node[midway,below=6pt,font=\small,text=black!70] {even path};
+\end{tikzpicture}

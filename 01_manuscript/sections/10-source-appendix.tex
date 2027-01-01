@@ -1,0 +1,145 @@
+\appendix
+\section{The internal half-shift source proof}\label{app:source-proof}
+
+The fixed-shift statement is the strongest source input in the paper.
+This appendix records the structure and quantitative contradiction of
+its local formal proof. The mathematical statement retains its
+attribution to \cite{OpenAI2026Shifted}. The local proof follows the
+source manuscript's parity obstruction, matching realization, and
+Fourier-square smoothing strategy, specialized to the shift \(1/2\),
+with explicit finite constructions and checked estimates in Lean.
+The selected upstream scope is
+described separately in \cite{OpenAI2026Scope}. The companion supplies
+the finite channel, matrix, and incidence lemmas used below. No claim
+about all positive shifts is made for this formalization.
+
+\subsection{A fixed finite layout}
+
+Write \(A_n=A_n(1/2)\). The argument first fixes constants independent
+of the even source order \(n\):
+\[
+\ell=2^{99},\qquad
+\omega=(64\ell^4)^{1000},\qquad
+\theta=(\ell\omega^2 2^{\ell-1})^{-1}.
+\]
+A proved channel-existence result supplies a finite radius \(R\ge100\)
+for this positive \(\theta\). Put \(\kappa=4R+100\), and define
+\[
+T=2\left\lfloor\frac{n}{2\kappa}\right\rfloor,
+\qquad u=\frac{n\bmod 2\kappa}{2}.
+\]
+There are \(T\) cells and \(2u\) remaining vertices, with
+\(\kappa T+2u=n\). The cell size \(\kappa\) is fixed and finite.
+A sufficient threshold is
+\[
+n\ge2\kappa\max\{1000,12(\kappa+1)+2\}.
+\]
+It ensures
+\[
+T\ge1000,\quad T\ge12(\kappa+1)+2,\quad
+n+1\le(\kappa+1)(T+2),\quad T\ge\frac{n}{2\kappa}.
+\]
+The proof needs the existence of this finite radius; it does not
+compute a useful numerical value of the exponential constant.
+
+\subsection{From matching slack to a parity function}
+
+Suppose that \(A_n\) has real PSD factors of order \(s\le2^T\).
+Determinant normalization preserves their pairings and gives row and
+column factors with
+\[
+\tr P_S\le n+1,\qquad \tr Q_m\le s.
+\]
+This step makes no symmetry or rank-one assumption.
+
+The proof constructs an expanding bipartite incidence of degree \(100\)
+on the \(T\) cells from \(100\) permutations. Incidences, including
+parallel incidences, are retained separately. Every cell subset \(W\)
+satisfies
+\[
+|\delta(W)|\ge\min\{|W|,T-|W|\}.
+\]
+Assign Boolean charges with odd total parity. Each cell has \(99\)
+free port bits, and its remaining bit is determined by its charge.
+An assignment \(y\in(\{0,1\}^{99})^T\) has a number \(d(y)\) of
+inconsistent incidence edges. Odd total parity implies \(d(y)\ge1\).
+
+Concrete local channels turn these assignments into actual odd vertex
+cuts and perfect matchings of the complete graph on the layout. The
+remaining vertices are paired. On the channel support, the matching
+crossing count is exactly \(d(y)\). Thus the averaged factor pairing
+is, for every channel parameter, the same function
+\[
+f(y)=d(y)-\tfrac12,\qquad \tfrac12\le f(y)\le n.
+\]
+This exact identity connects the parity construction to the ordinary
+matching matrix in Theorem~\ref{thm:source}.
+
+\subsection{A functional positive on low-degree squares}
+
+Set \(D_*=\lfloor T/1000\rfloor\). The block degree of a Fourier
+character is the number of cells on which it depends. The expanding
+incidence and the odd charge determine a linear functional \(\Phi\)
+on all real functions on the assignment cube with
+\[
+\Phi(1)=1,\qquad
+\Phi(h^2)\ge0\ \ (\deg_{\mathrm{block}}h\le D_*),
+\qquad \Phi(f)=-\tfrac12,
+\]
+and
+\[
+|\Phi(h)|\le\ell^T\|h\|_\infty.
+\]
+For a Fourier character, the weight is zero unless its incidence
+pattern is a cut and its block degree is at most \(2D_*\). Otherwise the weight
+is the product of the charge signs on the small side of that cut.
+Expansion identifies this side in the range used by the construction.
+
+The moment matrix is indexed by Fourier patterns of block degree at
+most \(D_*\). Each pattern uses at most \(99D_*\) incidence edges.
+The inequality \(6\cdot99D_*<T\) gives consistency among the three
+small cut sides in a moment-matrix triangle. Each nonzero cut-coset
+block is consequently a rank-one sign Gram matrix, proving positivity
+on the required squares. Each completed incidence disagreement has
+functional value zero; therefore \(\Phi(f)=-1/2\).
+There is no conflict with \(f\ge1/2\): the functional is positive only
+on the specified low-degree squares.
+
+\subsection{Smoothing, truncation, and contradiction}
+
+The local channels have the required uniform marginals and scalar
+variance at most \(\theta\). The choice of constants gives
+\[
+\ell\omega^2 2^{\ell-1}\theta=1.
+\]
+In particular, the non-strict bound required by the smoothing lemma holds.
+The matrix-square smoothing argument selects a channel parameter and
+gives a Fourier-square representation of the smoothed factors. Pairing
+with the PSD column factors and truncating terms above block degree
+\(D_*\) produces finitely many real functions \(g_i\), each of degree
+at most \(D_*\), such that
+\[
+\left\|f-\sum_i g_i^2\right\|_\infty
+\le 2B\delta+B\delta^2,
+\qquad B=n+1,\quad\delta=(4\ell)^{-T}.
+\]
+The estimate uses the assumed bound \(s\le2^T\), the normalized
+traces, and the exact matching realization. The large Fourier weight
+\(\omega\) controls the discarded terms; a tail-energy estimate and
+Cauchy--Schwarz give the displayed uniform error.
+
+Applying \(\Phi\) to that error gives
+\[
+\left|\Phi\!\left(f-\sum_i g_i^2\right)\right|
+\le \ell^T(2B\delta+B\delta^2)
+\le3(\kappa+1)(T+2)4^{-T}<\tfrac12.
+\]
+The last inequality follows from \(T\ge12(\kappa+1)+2\).
+But \(\Phi(f)=-1/2\) and \(\Phi(\sum_i g_i^2)\ge0\), a
+contradiction. Hence no PSD factorization has order at most \(2^T\).
+Since \(T\ge n/(2\kappa)\), this proves an exponential bound with
+the absolute constant \(\beta=1/(2\kappa)>0\).
+
+The companion's source-chain review records the module-by-module map,
+exact terminal statements, and limits of the semantic review:
+\path{02_validation/SOURCE-CHAIN-REVIEW.md}.
